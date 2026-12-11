@@ -1,24 +1,19 @@
-KODY ACADEMY — EVERY-OPENING RECALL UPDATE
+KODY ACADEMY — WHAT’S NEW RELEASE
 
-WHAT CHANGED
-- On every app launch, unresolved mistakes from CTFL, SDET and field labs appear before the learning path.
-- Up to five previously failed questions are asked per opening. There is no gate if the mistake bank is empty.
-- An interrupted opening recall resumes on the next launch. Another launch after completing it starts a fresh recall if mistakes remain.
-- Returning to an installed app after 30 seconds in the background also triggers the gate, if mistakes remain.
-- The home header's music note now correctly toggles background music on/off.
-- Background music is mixed lower than sound effects; music ducks during interactions and celebrations.
-- All interactive clicks play UI sounds when sound effects are enabled.
-- Enhanced success feedback and lesson/field lab completion animations.
-- Tutorial replay remains available in Profile / Settings and backup.
+Changes
+- Adds a three-page “What’s New” walkthrough after this update.
+- Shows once per browser installation when the user next opens the updated site.
+- Existing first-install onboarding remains unchanged and appears first for brand-new users.
+- After the release walkthrough, any mandatory recall of previously missed questions continues normally.
+- Preserves the course, streak modes, sound, feedback, centered three-tab navigation, and saved progress.
 
-HOW TO DEPLOY
-1. Export your progress backup from Profile before updating.
-2. Extract this ZIP, then upload index.html, manifest.webmanifest, service-worker.js and the lowercase icons/ folder to the ROOT of the GitHub Pages repository.
-3. Commit changes; confirm GitHub Pages publishes the new version.
-4. Close and reopen the installed PWA. You may need one additional reload to activate the updated service worker.
-5. Do NOT clear site storage if you want to retain progress.
+Install on GitHub Pages
+1. Back up your progress from Profile before deploying.
+2. Extract this ZIP. Upload the contents of this directory to the root of your existing kody_academy repository (not a surrounding folder).
+3. Keep the icons folder spelled lowercase: icons/.
+4. Ensure index.html, manifest.webmanifest, and service-worker.js are at repository root.
+5. Commit and allow GitHub Pages to publish. Open the installed PWA again.
+6. View the three update slides, or use Skip. The walkthrough will not repeat on subsequent opens of this release.
 
-IMPORTANT
-- Browsers may require a first tap before audible music starts.
-- The app does not bypass device media-volume settings or silent-mode restrictions.
-- Your progress still uses the existing 'ctfl_quest_offline_v1' localStorage key.
+Do not clear Chrome's site data; that could erase progress.
+Note: The tour is tracked in localStorage per browser/site origin. It is distinct from the saved course progress.

@@ -314,6 +314,187 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 .kody-home-music{display:flex;align-items:center;justify-content:center;gap:8px}
 @media(prefers-reduced-motion:reduce){.feedback.good,.sdet-feedback:not(.bad),.choice.correct,.finish,.kody-done,.sdet-finish,.kody-celebrate{animation:none!important}}
 
+/* Kody Academy · progressive curriculum, distraction-free lessons and milestone animation */
+.kody-goal-card{margin:21px 0 25px;border:1px solid #dcf4ce;border-radius:26px;background:linear-gradient(150deg,#fff 5%,#f5ffe9 100%);box-shadow:0 12px 28px rgba(38,110,15,.065);padding:19px}
+.kody-goal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.kody-goal-head h3{font-size:22px;line-height:1.15;color:#21372a;margin:5px 0 5px}
+.kody-goal-head p{font-size:13px;color:#627c67;line-height:1.5;margin:0}
+.kody-goal-flame{border-radius:18px;min-width:85px;background:#e8ffd5;display:flex;flex-direction:column;align-items:center;padding:12px;color:#328915}
+.kody-goal-flame strong{font-size:32px;line-height:1}
+.kody-goal-flame span{font-size:11px;font-weight:900}
+.kody-goal-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.kody-goal-option{min-width:0;background:white;border:2px solid #e5eede;box-shadow:0 4px 0 #e1edda;color:#425641;border-radius:18px;padding:12px 5px;display:flex;flex-direction:column;align-items:center;gap:4px;transition:transform .15s,border-color .15s,background .15s}
+.kody-goal-option.selected{background:#e5ffc9;border-color:#74e52c;box-shadow:0 4px 0 #6cda29}
+.kody-goal-option:active{transform:translateY(3px)}
+.kody-goal-mark{font-size:21px;font-weight:900;color:#43a80c;line-height:1}
+.kody-goal-option strong{font-size:13px;line-height:1.2}
+.kody-goal-option small{font-size:11px;font-weight:750;color:#7a8b75}
+.kody-goal-progress{padding-top:16px}
+.kody-goal-progress>div:first-child{display:flex;justify-content:space-between;gap:8px;font-size:12px;margin-bottom:9px}
+.kody-goal-progress b{color:#39792b}.kody-goal-progress span{color:#708a70;text-align:right}
+.kody-chapter-stack{display:grid;gap:13px;margin-bottom:22px}
+.kody-chapter{background:#fff;border:1px solid #e7f2e3;border-radius:22px;box-shadow:0 8px 0 #edf5e8;overflow:hidden;transition:box-shadow .2s}
+.kody-chapter-toggle{width:100%;border:0;background:transparent;text-align:left;padding:16px;display:flex;align-items:center;gap:12px}
+.kody-chapter-number{display:grid;place-items:center;background:#effbe6;color:#369316;font-weight:1000;font-size:19px;flex:0 0 42px;height:42px;border-radius:15px}
+.kody-chapter-name{min-width:0;flex:1}.kody-chapter-name small{display:block;color:#8f9e90;font-size:10px;letter-spacing:.8px;font-weight:900}
+.kody-chapter-name strong{display:block;color:#23314a;font-size:16px;line-height:1.24;margin:3px 0}
+.kody-chapter-name em{display:block;font-style:normal;color:#72836f;font-size:12px;line-height:1.4}
+.kody-chapter-chevron{color:#377f24;font-size:26px;font-weight:1000;transition:transform .2s}
+.kody-chapter-chevron.open{transform:rotate(180deg)}
+.kody-chapter-items{padding:8px 12px 18px;background:#fafff7;border-top:1px solid #edf4e7;display:grid;gap:9px;animation:kodyUnfold .23s ease both}
+@keyframes kodyUnfold{from{opacity:.5;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.kody-chapter-items .kody-track-step{margin:0;max-width:100%}
+.app.kody-focus{max-width:870px!important;display:block!important;padding:0 12px 0!important;margin:0 auto!important;min-height:100dvh}
+.app.kody-focus .content{width:100%;max-width:none;min-width:0;margin:0 auto;padding-bottom:24px!important}
+.app.kody-focus .lesson-screen{max-width:780px;margin:0 auto}
+.kody-focus .lesson-screen>.back-row,.kody-focus .lesson-screen>.sdet-topback{display:none!important}
+.kody-lesson-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;background:rgba(250,255,247,.97);backdrop-filter:blur(9px);padding:16px 10px;border-bottom:1px solid #e9f1e6;margin-bottom:20px}
+.kody-lesson-exit{border:0;background:transparent;color:#707d8f;font-size:36px;line-height:1;width:42px;height:42px;flex:0 0 42px}
+.kody-lesson-progress{height:9px;border-radius:999px;background:#e8eee3;overflow:hidden;flex:1}
+.kody-lesson-progress>span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#67de25,#adfa42);transition:width .3s ease}
+.kody-lesson-counter{font-weight:900;color:#587a48;min-width:40px;text-align:right;font-size:12px}
+.kody-screen{background:#fafff9;border-radius:24px;min-height:92dvh;display:flex;flex-direction:column}
+.kody-lesson-main{flex:1;max-width:730px;width:100%;margin:0 auto;padding:12px 22px 30px;display:flex;flex-direction:column;align-items:flex-start;animation:kodyPage .25s ease both}
+@keyframes kodyPage{from{opacity:.4;transform:translateY(10px)}to{opacity:1;transform:none}}
+.kody-lesson-caption{font-size:12px;font-weight:850;color:#749464;letter-spacing:.4px}
+.kody-lesson-visual{display:flex;align-self:center;justify-content:center;align-items:center;height:240px;width:100%;background:radial-gradient(circle,#eafeda 0%,transparent 72%);margin:5px 0 12px}
+.kody-lesson-visual .mascot{transform:scale(1.2)}
+.kody-lesson-eyebrow{font-size:12px;letter-spacing:1px;color:#43991c;font-weight:1000}
+.kody-lesson-main h2,.kody-question-review h2{font-size:clamp(26px,5vw,38px);line-height:1.16;letter-spacing:-.5px;color:#1e3043;margin:10px 0 14px}
+.kody-lesson-text{color:#3c4c62;font-size:clamp(17px,2.8vw,20px);line-height:1.65;white-space:pre-line;margin:0 0 16px}
+.kody-lesson-hint{border-left:4px solid #7def36;background:#effbdf;border-radius:6px 16px 16px 6px;color:#47733a;padding:15px 18px;line-height:1.6;width:100%;font-size:15px}
+.kody-lesson-hint p{margin:6px 0 0;color:#485a46}
+.kody-learning-tips{padding:16px 0;font-size:14px;color:#84917e}
+.kody-lesson-footer{display:flex;gap:12px;align-items:center;position:sticky;bottom:0;background:rgba(255,255,255,.98);padding:15px 12px 24px;box-shadow:0 -6px 25px rgba(45,78,28,.06);margin-top:auto;z-index:6}
+.kody-lesson-footer button{min-height:56px;border-radius:17px;font-size:16px;font-weight:900}
+.kody-lesson-back{flex:0 0 32%;color:#5a7456;border:2px solid #e1eae0;background:#fff;box-shadow:0 4px 0 #e6eee4}
+.kody-lesson-back:disabled{opacity:.35}
+.kody-lesson-next{flex:1;color:#1e3525;border:2px solid #58cd14;background:linear-gradient(180deg,#a4fa4d,#77e81c);box-shadow:0 5px 0 #48bf11}
+.kody-question-nav{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:10px 0 15px;color:#82907d;font-size:12px}
+.kody-question-nav button{border:1px solid #e2eddf;border-radius:12px;padding:10px 12px;background:#fff;color:#467b33;font-weight:800}
+.kody-question-nav button:disabled{opacity:.35}
+.kody-question-review{flex:1;padding:20px 16px;animation:kodyPage .2s ease both}
+.kody-review-options{display:grid;gap:10px;margin:18px 0}
+.kody-review-choice{border:2px solid #e3eade;border-radius:14px;padding:12px;color:#394d41;font-size:15px;background:#fff}
+.kody-review-choice.right{background:#e4ffc8;border-color:#75e935;color:#2d8422;font-weight:900}
+.kody-review-choice.wrong{background:#fff1e7;border-color:#f9c0aa}
+.kody-sheet-scrim{position:fixed;inset:0;z-index:2200;background:rgba(20,34,42,.35);display:flex;align-items:flex-end;animation:kodyFade .18s ease both}
+.kody-feedback-sheet{width:100%;max-width:760px;margin:0 auto;border-radius:34px 34px 0 0;background:#fff;min-height:47dvh;max-height:86dvh;overflow-y:auto;padding:14px 23px max(25px,env(safe-area-inset-bottom));box-shadow:0 -20px 70px rgba(12,32,38,.16);animation:kodySheetUp .3s cubic-bezier(.2,.9,.25,1) both}
+.kody-feedback-sheet.success{background:linear-gradient(180deg,#f2ffe5,#fff 32%)}
+.kody-feedback-sheet.error{background:linear-gradient(180deg,#fff5ef,#fff 35%)}
+.kody-sheet-handle{width:58px;height:6px;border-radius:999px;background:#dfe8dc;margin:0 auto 16px}
+.kody-sheet-hero{display:flex;align-items:center;gap:13px}
+.kody-sheet-hero .mascot{width:85px!important;min-width:85px;transform:scale(.95)}
+.kody-sheet-tag{font-size:12px;font-weight:1000;letter-spacing:.7px;color:#378918}
+.kody-feedback-sheet.error .kody-sheet-tag{color:#d26939}
+.kody-sheet-hero h2{font-size:clamp(26px,5.5vw,34px);line-height:1.1;color:#203447;margin:7px 0}
+.kody-sheet-hero p{font-size:13px;color:#7a897c;margin:0}
+.kody-sheet-answer{margin:17px 0 14px;color:#506257;font-size:15px;line-height:1.5}
+.kody-sheet-answer>b{color:#263e38;font-size:13px;text-transform:uppercase;letter-spacing:.7px}
+.kody-sheet-answer>p{margin:4px 0 13px}
+.kody-sheet-trap{background:rgba(216,238,205,.6);border-radius:15px;padding:13px;margin-top:10px}
+.kody-sheet-trap b{color:#387b2c}.kody-sheet-trap p{margin:5px 0 0}
+.kody-sheet-continue{border:0;width:100%;border-radius:18px;background:linear-gradient(180deg,#9cf92f,#6de51d);color:#233b2f;box-shadow:0 6px 0 #53c314;font-size:19px;font-weight:1000;padding:16px;min-height:58px}
+.kody-milestone{position:fixed;inset:0;z-index:2300;display:flex;align-items:center;justify-content:center;overflow:auto;background:radial-gradient(ellipse at 50% 25%,#e3ffd0,#fafff7 60%);padding:20px}
+.kody-milestone-inner{max-width:550px;min-height:70vh;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;gap:16px;animation:kodyStagePop .38s cubic-bezier(.22,.88,.3,1.2) both}
+.kody-milestone-spark{color:#7deb21;font-size:70px;animation:kodySpin 2s ease-in-out infinite alternate}
+.kody-milestone-robot{flex:1;max-height:320px;display:flex;align-items:center;justify-content:center;width:100%;background:radial-gradient(circle,#dbffc4,transparent 70%)}
+.kody-milestone-robot .mascot{transform:scale(1.7)}
+.kody-milestone h2{font-size:clamp(32px,7vw,52px);letter-spacing:-1px;line-height:1.05;color:#213a29;margin:5px 0}
+.kody-milestone p{color:#536b56;font-size:19px;max-width:480px;line-height:1.5;margin:0}
+.kody-milestone-award{color:#478e32;background:#eaffdf;border:1px solid #c9f3b2;padding:13px 18px;border-radius:17px;font-weight:900}
+.kody-milestone .kody-sheet-continue{max-width:500px;margin:16px 0}
+@keyframes kodyStagePop{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}
+@keyframes kodySheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@keyframes kodyFade{from{opacity:0}to{opacity:1}}
+@keyframes kodySpin{from{transform:rotate(-10deg) scale(.9)}to{transform:rotate(10deg) scale(1.1)}}
+@media(max-width:480px){.kody-goal-card{padding:15px}.kody-goal-options{gap:6px}.kody-goal-option strong{font-size:12px}.kody-goal-head h3{font-size:20px}.kody-goal-head p{font-size:12px}.kody-chapter-name strong{font-size:14px}.kody-chapter-number{flex-basis:36px;height:36px;font-size:16px}.kody-lesson-main{padding:4px 15px 20px}.kody-lesson-visual{height:185px}.kody-lesson-main h2{font-size:28px}.kody-lesson-text{font-size:17px}.kody-feedback-sheet{padding:12px 18px 30px}.kody-sheet-hero .mascot{width:66px!important;min-width:66px}.kody-sheet-hero h2{font-size:27px}.kody-milestone-robot .mascot{transform:scale(1.15)}.kody-milestone-robot{max-height:235px}}
+@media(prefers-reduced-motion:reduce){.kody-milestone *,.kody-feedback-sheet,.kody-chapter-items,.kody-lesson-main{animation:none!important;transition:none!important}}
+
+/* Kody lesson coaching, recall context, and streamlined navigation */
+.kody-fieldnote{background:linear-gradient(145deg,#fcfff7,#f2ffe9);border:1px solid #d7edca;border-radius:24px;box-shadow:0 12px 28px rgba(43,102,24,.07);padding:18px;margin:22px 0;color:#22344c}
+.kody-fieldnote.compact{margin:14px 0;padding:14px;border-radius:20px}
+.kody-fieldnote-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.kody-fieldnote-head .mascot{width:54px!important;height:54px!important;min-width:54px;flex:0 0 54px}
+.kody-fieldnote-head .mascot img{width:100%;height:100%;object-fit:contain}
+.kody-fieldnote-kicker{font-size:10px;letter-spacing:.9px;color:#368d1a;font-weight:950}
+.kody-fieldnote-head h3{font-size:17px;margin:2px 0 0;line-height:1.2}
+.kody-fieldnote-part{padding:12px 0;border-top:1px solid #dcefd5}
+.kody-fieldnote-part b{display:block;font-size:13px;color:#286b12}
+.kody-fieldnote-part p{font-size:14px;line-height:1.5;color:#4a5f5b;margin:5px 0 0;overflow-wrap:anywhere}
+.kody-fieldnote-quote{font-size:13px;color:#3b7741;font-weight:800;line-height:1.5;margin:8px 0 2px}
+.kody-recall-scenario{background:#f5ffe9;border:1px solid #caedb5;border-left:4px solid #61c923;border-radius:18px;padding:14px 16px;margin:12px 0 18px}
+.kody-recall-scenario>span{font-size:10px;font-weight:950;letter-spacing:.7px;color:#367d1a}
+.kody-recall-scenario p{font-size:15px;color:#2e4653;line-height:1.48;margin:7px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.kody-recall-scenario small{color:#57745f;font-size:12px}
+.kody-recall-context .kody-question h3{white-space:pre-wrap;overflow-wrap:anywhere}
+.kody-feedback-sheet .kody-sheet-answer{max-height:50vh;overflow:auto;overscroll-behavior:contain}
+.kody-feedback-sheet .kody-fieldnote{margin:12px 0 3px}
+.mobile-nav{justify-content:center!important;gap:12px!important}
+.mobile-nav>button{flex:0 1 132px!important;min-width:0!important;max-width:160px!important}
+@media(max-width:480px){.mobile-nav{gap:8px!important}.mobile-nav>button{flex:1 1 0!important}.kody-fieldnote{margin:16px 0;padding:15px}.kody-fieldnote.compact{padding:12px}.kody-recall-scenario{padding:12px}}
+
+
+/* Center the three-tab mobile navigation (Learn · Exams · Profile). */
+@media (max-width:680px) {
+  .mobile-nav {
+    left:50%!important;
+    right:auto!important;
+    transform:translateX(-50%)!important;
+    width:min(calc(100% - 20px),460px)!important;
+    display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    justify-content:center!important;
+    justify-items:stretch!important;
+    align-items:stretch!important;
+    gap:7px!important;
+    padding:9px 10px!important;
+  }
+  .mobile-nav > button {
+    display:flex!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    text-align:center!important;
+    align-items:center!important;
+    justify-content:center!important;
+    flex-direction:column!important;
+  }
+}
+
+
+/* One-time release walkthrough; separate from the first-install welcome tutorial. */
+.kwn-backdrop{position:fixed;inset:0;z-index:2600;background:rgba(20,33,30,.42);backdrop-filter:blur(9px);display:flex;justify-content:center;align-items:center;padding:16px;padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(16px,env(safe-area-inset-bottom))}
+.kwn-panel{position:relative;width:min(100%,480px);max-height:calc(100dvh - 36px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;background:linear-gradient(155deg,#ffffff,#f7fff2);border:1px solid #e8f4e0;border-radius:30px;padding:20px;box-shadow:0 25px 80px rgba(15,48,25,.3);animation:kwnEnter .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes kwnEnter{from{opacity:0;transform:translateY(18px) scale(.965)}to{opacity:1;transform:translateY(0) scale(1)}}
+.kwn-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.kwn-dots{display:flex;gap:7px;justify-content:center;flex:1}
+.kwn-dots span{height:9px;width:26px;border-radius:30px;background:#dce9d4;transition:background .2s}
+.kwn-dots span.on{background:#6be617}
+.kwn-skip,.kwn-back{border:0;border-radius:13px;padding:10px 13px;font-weight:900;color:#36563b;background:#edf8e6;cursor:pointer}
+.kwn-back{min-width:54px}
+.kwn-hero{display:flex;justify-content:center;align-items:center;gap:8px;margin:8px auto 12px;min-height:165px}
+.kwn-hero .mascot{width:min(40%,145px)!important;height:155px!important;flex:none}
+.kwn-hero .mascot img{max-height:150px!important;object-fit:contain!important}
+.kwn-symbol{height:90px;width:100px;border-radius:28px;background:linear-gradient(155deg,#e7fbd8,#c7f3a9);display:grid;place-items:center;color:#2f8b13;box-shadow:0 9px 0 #9fda7c,0 18px 25px #b9e9a844}
+.kwn-symbol svg{height:50px;width:50px;stroke:currentColor}
+.kwn-label{font-size:11px;letter-spacing:1.6px;color:#2d8925;text-transform:uppercase;font-weight:950;text-align:center}
+.kwn-title{font-weight:1000;letter-spacing:-1.2px;font-size:clamp(29px,7.7vw,39px);line-height:1.13;text-align:center;margin:7px 0 10px;color:#19342a}
+.kwn-desc{font-size:15px;line-height:1.45;color:#5d7065;text-align:center;margin:0 auto 14px;max-width:390px}
+.kwn-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:15px 0}
+.kwn-flow span{border:1px solid #d6eacb;border-radius:16px;background:#fff;padding:11px 5px;text-align:center;color:#365b3b;font-weight:900;font-size:13px}
+.kwn-flow span:nth-child(1){background:#e9ffda;border-color:#bdeda8;color:#247e13}
+.kwn-list{margin:12px 0;display:grid;gap:9px}
+.kwn-detail{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #e4f0db;padding:12px 13px;border-radius:18px;box-shadow:0 5px 18px #304c1a08}
+.kwn-detail .mark{width:31px;height:31px;flex:none;border-radius:11px;background:#e3fad8;color:#278e16;display:grid;place-items:center;font-weight:1000;font-size:17px}
+.kwn-detail b{font-size:14px;color:#244535;display:block}
+.kwn-detail p{font-size:13px;color:#607165;margin:3px 0 0;line-height:1.4}
+.kwn-note{border-radius:18px;background:#e9f8df;color:#376238;font-size:13px;padding:13px 15px;margin:12px 0 4px;line-height:1.45}
+.kwn-footer{position:sticky;bottom:-20px;display:flex;gap:9px;background:linear-gradient(180deg,#f9fff400,#f9fff4 28%);padding:16px 0 0}
+.kwn-next{flex:1;border:0;border-radius:17px;background:linear-gradient(180deg,#9af82d,#60dc08);box-shadow:0 6px 0 #43a80a;color:#173923;padding:14px;font-weight:1000;font-size:17px;cursor:pointer}
+@media(max-width:360px){.kwn-panel{padding:15px;border-radius:24px}.kwn-hero{min-height:125px}.kwn-hero .mascot{height:128px!important}.kwn-hero .mascot img{max-height:126px!important}.kwn-symbol{height:75px;width:80px}.kwn-symbol svg{height:41px;width:41px}.kwn-detail{padding:10px 11px}.kwn-flow span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.kwn-panel{animation:none}}
+
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="64x64" href="icons/kody-favicon-64.png">
@@ -553,6 +734,8 @@ const dayKey=(date=new Date())=>`${date.getFullYear()}-${String(date.getMonth()+
 const tomorrowOffset=n=>Date.now()+n*864e5;
 const defaultProgress=()=>({version:1,xp:0,completed:{},stats:{},dayMap:{},settings:{sound:true,volume:1,music:true,musicVolume:1,examMinutes:60},examHistory:[],exam:null,sdet:{stats:{},completed:{}},started:Date.now()});
 function load(){try{const raw=JSON.parse(localStorage.getItem(STORAGE_KEY));if(!raw||!raw.version)return defaultProgress();return {...defaultProgress(),...raw,completed:raw.completed||{},stats:raw.stats||{},dayMap:raw.dayMap||{},settings:{...defaultProgress().settings,...raw.settings},examHistory:Array.isArray(raw.examHistory)?raw.examHistory:[]};}catch(e){return defaultProgress();}}
+const KODY_WHATS_NEW_KEY='kody_release_tutorial_20261210_v1';
+let kodyWhatsNewPage=(()=>{try{return localStorage.getItem(KODY_WHATS_NEW_KEY)==='done'?0:1;}catch(e){return 1;}})();
 let p=load(),screen={type:'tab',tab:'home'},session=null,lastExam=null,expandedChapter=1,calendarOffset=0,modal=null,audioCtx=null,clockID=null,toastID=null,onboardingStep=(localStorage.getItem(ONBOARDING_KEY)==='done'?0:1);
 // The music state is independent of lesson / daily-review progress.
 if(typeof p.settings.music!=='boolean')p.settings.music=true;
@@ -624,7 +807,7 @@ function onboardingHtml(){
  if(onboardingStep===1){
   body=`<section class="onboard-slide" aria-label="Tutorial slide 1"><div class="onboard-glow"></div><div class="onboard-hero">${robot('')}</div><div style="text-align:center"><span class="onboard-badge">CTFL + SDET learning coach</span><h2 class="onboard-title">Meet Kody</h2><p class="onboard-subtitle">One app for certification, test engineering, and interview readiness</p><p class="onboard-copy">Kody Academy helps you master testing, automation, OOP, SQL, APIs, and interview skills in one guided path.</p></div><div class="onboard-grid"><div class="onboard-card">${onboardingIcon('learn')}<div><b>Learn step by step</b><span>Short lessons build understanding before you move on.</span></div></div><div class="onboard-card">${onboardingIcon('practice')}<div><b>Practice with purpose</b><span>Questions and labs reinforce the concepts you actually studied.</span></div></div><div class="onboard-card">${onboardingIcon('exam')}<div><b>Build real mastery</b><span>Finish the path, unlock the assessments, and prove what you know.</span></div></div></div>`;
  }else if(onboardingStep===2){
-  body=`<section class="onboard-slide" aria-label="Tutorial slide 2"><div style="text-align:center"><span class="onboard-badge">One progressive path</span><h2 class="onboard-title" style="font-size:clamp(34px,5.2vw,56px)">How Kody teaches</h2><p class="onboard-copy">You learn, apply, review, and prove mastery in the right order instead of jumping randomly between topics.</p></div><div class="onboard-hero" style="min-height:190px">${robot('')}</div><div class="onboard-path"><div class="onboard-step">${onboardingIcon('learn')}<strong>Learn</strong></div><div class="onboard-step">${onboardingIcon('map')}<strong>Apply</strong></div><div class="onboard-step">${onboardingIcon('practice')}<strong>Review</strong></div><div class="onboard-step active">${onboardingIcon('exam')}<strong>Master</strong></div></div><div class="onboard-mini-grid"><div class="onboard-mini">${onboardingIcon('learn')}<div><b>Short lessons</b><span>Clear concepts in simple English.</span></div></div><div class="onboard-mini">${onboardingIcon('map')}<div><b>Applied labs</b><span>Use the theory in realistic scenarios.</span></div></div><div class="onboard-mini">${onboardingIcon('practice')}<div><b>Daily recall</b><span>Practice runs only on your first open each day.</span></div></div><div class="onboard-mini">${onboardingIcon('exam')}<div><b>Final assessments</b><span>Unlocked after you complete the guided track.</span></div></div></div></section>`;
+  body=`<section class="onboard-slide" aria-label="Tutorial slide 2"><div style="text-align:center"><span class="onboard-badge">One progressive path</span><h2 class="onboard-title" style="font-size:clamp(34px,5.2vw,56px)">How Kody teaches</h2><p class="onboard-copy">You learn, apply, review, and prove mastery in the right order instead of jumping randomly between topics.</p></div><div class="onboard-hero" style="min-height:190px">${robot('')}</div><div class="onboard-path"><div class="onboard-step">${onboardingIcon('learn')}<strong>Learn</strong></div><div class="onboard-step">${onboardingIcon('map')}<strong>Apply</strong></div><div class="onboard-step">${onboardingIcon('practice')}<strong>Review</strong></div><div class="onboard-step active">${onboardingIcon('exam')}<strong>Master</strong></div></div><div class="onboard-mini-grid"><div class="onboard-mini">${onboardingIcon('learn')}<div><b>Short lessons</b><span>Clear concepts in simple English.</span></div></div><div class="onboard-mini">${onboardingIcon('map')}<div><b>Applied labs</b><span>Use the theory in realistic scenarios.</span></div></div><div class="onboard-mini">${onboardingIcon('practice')}<div><b>Opening recall</b><span>Practice your previous mistakes every time you open the app.</span></div></div><div class="onboard-mini">${onboardingIcon('exam')}<div><b>Final assessments</b><span>Unlocked after you complete the guided track.</span></div></div></div></section>`;
  }else{
   body=`<section class="onboard-slide" aria-label="Tutorial slide 3"><div class="onboard-hero" style="min-height:200px">${robot('')}</div><div style="text-align:center"><span class="onboard-badge">Study science, not guesswork</span><h2 class="onboard-title">Why this works</h2><p class="onboard-subtitle">Active recall beats passive review</p><p class="onboard-copy">Kody uses active recall, spaced repetition, interleaving, and immediate feedback so you remember more and fix mistakes faster.</p></div><div class="onboard-mini-grid"><div class="onboard-mini">${onboardingIcon('practice')}<div><b>Active recall</b><span>Answer from memory, not from familiarity.</span></div></div><div class="onboard-mini">${onboardingIcon('learn')}<div><b>Spaced repetition</b><span>Return to concepts over time, when it matters.</span></div></div><div class="onboard-mini">${onboardingIcon('map')}<div><b>Interleaving</b><span>Mix related skills so you can choose the right tool.</span></div></div><div class="onboard-mini">${onboardingIcon('exam')}<div><b>Immediate feedback</b><span>See why an answer works or fails right away.</span></div></div></div><div class="onboard-compare"><div class="tick">✓</div><div><b>Better than passive rereading, highlighting, or random drilling</b><span>You retrieve knowledge, revisit it over time, and correct misunderstandings fast. That is why the learning sticks.</span></div></div></section>`;
  }
@@ -733,10 +916,15 @@ function sdetNext(){const ss=sdetSession;if(!ss||!ss.checked)return;if(ss.at<ss.
 function sdetFinish(){const ss=sdetSession;if(!ss)return sdetHome();const t=sdetStats(),m=ss.id==='all'?null:SDET_BY_ID[ss.id],x=m?sdetModuleStats(m):null;return `<div class="lesson-screen"><div class="sdet-finish">${robot('small')}<div class="eyebrow">SDET PRACTICE COMPLETE</div><h2>${ss.correct===ss.ids.length?'Strong recall. Test it again later.':'Review the distinctions you missed.'}</h2><div class="score">${ss.correct} / ${ss.ids.length}</div><p>${ss.missed.length?ss.missed.length+' questions will be prioritized in future practice.':'You answered every question correctly in this round.'}</p><div class="sdet-callout">${esc(studyQuote('finish',ss.correct,ss.ids.length))}</div>${x?`<div class="sdet-keyline" style="justify-content:center">${sdetPill(x.tried+' / '+x.total+' questions covered')}${sdetPill(x.pct+'% module coverage')}</div>`:`<div class="sdet-keyline" style="justify-content:center">${sdetPill(t.visited+' / '+t.total+' study questions attempted')}</div>`}<div class="sdet-big-actions"><button class="sdet-btn" data-action="${m?'sdetOpen':'nav'}" data-arg="${m?m.id:'interview'}">${m?'Review lesson':'All modules'}</button><button class="sdet-btn primary" data-action="sdetStart" data-arg="${ss.id}|next">Practice next 10 →</button></div></div></div>`;}
 function sdetProfileSummary(){const x=sdetStats();return `<div class="section-heading"><h3>Interview prep progress</h3><span>Separate from CTFL</span></div><div class="stat-grid"><div class="stat"><strong>${x.visited}/${x.total}</strong><small>QUESTIONS COVERED</small></div><div class="stat"><strong>${x.done}/${SDET_MODULES.length}</strong><small>MODULES COVERED</small></div></div><button class="sdet-btn" data-action="nav" data-arg="interview" style="width:100%;margin-top:10px">Continue SDET Interview Prep →</button>`;}
 
-function render(scroll=false){if(p.exam&&examSeconds()===0) {submitExam(true);return;}const inner=screen.type==='sdetStudy'?sdetStudy(screen.id):screen.type==='sdetQuiz'?sdetQuestion():screen.type==='sdetFinish'?sdetFinish():screen.type==='session'?renderSession():screen.type==='exam'?renderExam():screen.type==='examResult'?examResult():screen.tab==='home'?home():screen.tab==='path'?path():screen.tab==='review'?reviewHome():screen.tab==='interview'?sdetHome():screen.tab==='exam'?examHome():profile();$('root').innerHTML=`<div class="app">${renderSidebar()}<main class="content" id="main">${inner}</main>${renderRight()}</div>${mobileNav()}${modalHtml()}${onboardingHtml()}`;
+function render(scroll=false){if(p.exam&&examSeconds()===0) {submitExam(true);return;}const inner=screen.type==='sdetStudy'?sdetStudy(screen.id):screen.type==='sdetQuiz'?sdetQuestion():screen.type==='sdetFinish'?sdetFinish():screen.type==='session'?renderSession():screen.type==='exam'?renderExam():screen.type==='examResult'?examResult():screen.tab==='home'?home():screen.tab==='path'?path():screen.tab==='review'?reviewHome():screen.tab==='interview'?sdetHome():screen.tab==='exam'?examHome():profile();$('root').innerHTML=`<div class="app">${renderSidebar()}<main class="content" id="main">${inner}</main>${renderRight()}</div>${mobileNav()}${modalHtml()}${onboardingHtml()}${kodyWhatsNewHtml()}`;
  const volume=$('volume');if(volume){volume.addEventListener('input',e=>{p.settings.volume=clamp(Number(e.target.value)/100,0,1);save();});}
  const musicVolume=$('musicVolume');if(musicVolume){musicVolume.addEventListener('input',e=>{p.settings.musicVolume=clamp(Number(e.target.value)/100,0,1);kodyMusic.volume=.22*p.settings.musicVolume;save();if(p.settings.music&&kodyMusic.paused)startKodyMusic();});}
- const file=$('importFile');if(file){file.addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{const o=JSON.parse(await f.text());if(o.version!==1||!o.completed||!o.stats||!o.settings||typeof o.xp!=='number'||!Array.isArray(o.examHistory))throw Error('Invalid backup');const clean=defaultProgress();clean.xp=clamp(o.xp,0,100000000);clean.started=Number(o.started)||Date.now();clean.completed=Object.fromEntries(Object.entries(o.completed).filter(([k,v])=>allLessonIds.has(k)&&Number.isFinite(Number(v))));clean.dayMap=Object.fromEntries(Object.entries(o.dayMap||{}).filter(([k,v])=>/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number.isFinite(Number(v))));clean.stats=Object.fromEntries(Object.entries(o.stats).filter(([k,v])=>allQuestionIds.has(k)&&v&&typeof v==='object').map(([k,v])=>[k,{attempts:clamp(+v.attempts||0,0,100000),correct:clamp(+v.correct||0,0,+v.attempts||0),streak:clamp(+v.streak||0,0,100000),interval:clamp(+v.interval||0,0,100),due:+v.due||0,last:+v.last||0,lastCorrect:typeof v.lastCorrect==='boolean'?v.lastCorrect:undefined}]));clean.settings.sound=!!o.settings.sound;clean.settings.volume=clamp(Number(o.settings.volume??1),0,1);clean.settings.music=o.settings.music===undefined?p.settings.music:!!o.settings.music;clean.settings.musicVolume=clamp(Number(o.settings.musicVolume??p.settings.musicVolume??1),0,1);clean.settings.examMinutes=o.settings.examMinutes===75?75:60;clean.examHistory=o.examHistory.filter(x=>x&&Array.isArray(x.results)&&typeof x.score==='number').slice(0,12);clean.sdet=sdetClean(o.sdet||{});clean.track={labs:Object.fromEntries(Object.entries(o.track?.labs||{}).filter(([id,t])=>KODY_LAB_BY_ID[id]&&Number.isFinite(+t))),labStats:Object.fromEntries(Object.entries(o.track?.labStats||{}).filter(([id,v])=>/^[a-z]+:[0-9]+$/.test(id)&&v&&typeof v==='object')),sdetMastery:Object.fromEntries(Object.entries(o.track?.sdetMastery||{}).filter(([id,val])=>!!SDET_Q_BY_ID[id]&&typeof val==='boolean')),sdetExams:Array.isArray(o.track?.sdetExams)?o.track.sdetExams.slice(0,8):[],sdetExam:null};clean.daily=o.daily&&o.daily.date===dayKey()&&['active','none','done'].includes(o.daily.state)?o.daily:{date:dayKey(),state:'none',queue:[],index:0,correct:0,selected:null,checked:false,missed:[]};p=clean;save();if(p.settings.music)startKodyMusic();else kodyMusic.pause();screen={type:'tab',tab:'profile'};render(true);notify('Backup restored successfully.');}catch(error){notify('This is not a valid CTFL Quest backup.');}e.target.value='';});}
+ const file=$('importFile');if(file){file.addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{const o=JSON.parse(await f.text());if(o.version!==1||!o.completed||!o.stats||!o.settings||typeof o.xp!=='number'||!Array.isArray(o.examHistory))throw Error('Invalid backup');const clean=defaultProgress();clean.xp=clamp(o.xp,0,100000000);clean.started=Number(o.started)||Date.now();clean.completed=Object.fromEntries(Object.entries(o.completed).filter(([k,v])=>allLessonIds.has(k)&&Number.isFinite(Number(v))));clean.dayMap=Object.fromEntries(Object.entries(o.dayMap||{}).filter(([k,v])=>/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number.isFinite(Number(v))));clean.stats=Object.fromEntries(Object.entries(o.stats).filter(([k,v])=>allQuestionIds.has(k)&&v&&typeof v==='object').map(([k,v])=>[k,{attempts:clamp(+v.attempts||0,0,100000),correct:clamp(+v.correct||0,0,+v.attempts||0),streak:clamp(+v.streak||0,0,100000),interval:clamp(+v.interval||0,0,100),due:+v.due||0,last:+v.last||0,lastCorrect:typeof v.lastCorrect==='boolean'?v.lastCorrect:undefined}]));clean.settings.sound=!!o.settings.sound;clean.settings.volume=clamp(Number(o.settings.volume??1),0,1);clean.settings.music=o.settings.music===undefined?p.settings.music:!!o.settings.music;clean.settings.musicVolume=clamp(Number(o.settings.musicVolume??p.settings.musicVolume??1),0,1);clean.settings.examMinutes=o.settings.examMinutes===75?75:60;clean.examHistory=o.examHistory.filter(x=>x&&Array.isArray(x.results)&&typeof x.score==='number').slice(0,12);clean.sdet=sdetClean(o.sdet||{});clean.track={labs:Object.fromEntries(Object.entries(o.track?.labs||{}).filter(([id,t])=>KODY_LAB_BY_ID[id]&&Number.isFinite(+t))),labStats:Object.fromEntries(Object.entries(o.track?.labStats||{}).filter(([id,v])=>/^[a-z]+:[0-9]+$/.test(id)&&v&&typeof v==='object')),sdetMastery:Object.fromEntries(Object.entries(o.track?.sdetMastery||{}).filter(([id,val])=>!!SDET_Q_BY_ID[id]&&typeof val==='boolean')),sdetExams:Array.isArray(o.track?.sdetExams)?o.track.sdetExams.slice(0,8):[],sdetExam:null,
+ goalMode:[1,3,5].includes(Number(o.track?.goalMode))?Number(o.track.goalMode):1,
+ goalHistory:Object.fromEntries(Object.entries(o.track?.goalHistory||{}).filter(([k,v])=>/^\d{4}-\d{2}-\d{2}$/.test(k)&&[1,3,5].includes(Number(v)))),
+ combos:{correct:Math.max(0,Number(o.track?.combos?.correct)||0),incorrect:Math.max(0,Number(o.track?.combos?.incorrect)||0)},
+ chapterCelebrations:Object.fromEntries(Object.entries(o.track?.chapterCelebrations||{}).filter(([id,v])=>/^[1-6]$/.test(id)&&v===true)),
+ essentialCursor:Math.max(0,Number(o.track?.essentialCursor)||0)};clean.daily=o.daily&&o.daily.date===dayKey()&&['active','none','done'].includes(o.daily.state)?o.daily:{date:dayKey(),state:'none',queue:[],index:0,correct:0,selected:null,checked:false,missed:[]};p=clean;save();if(p.settings.music)startKodyMusic();else kodyMusic.pause();screen={type:'tab',tab:'profile'};render(true);notify('Backup restored successfully.');}catch(error){notify('This is not a valid CTFL Quest backup.');}e.target.value='';});}
  if(scroll)window.scrollTo({top:0,behavior:'instant'});
 }
 function go(tab){if(!['home','path','review','interview','exam','profile'].includes(tab))return;screen={type:'tab',tab};session=null;modal=null;render(true);}
@@ -886,7 +1074,7 @@ function kodyDailyView(){const d=p.daily;if(!d||d.state!=='active')return kodyDa
 function kodyDailyDoneView(){const d=p.daily;return `<div class="kody-center"><div class="kody-done kody-lesson-result">${robot('small')}<div class="kody-eyebrow">OPENING RECALL COMPLETE</div><h2>Recall is a skill you build.</h2><strong>${d.correct}/${d.queue.length}</strong><p>${d.missed.length?`${d.missed.length} missed concept${d.missed.length===1?'':'s'} will take priority in your next opening.`:'Excellent retention. Your mistake bank is clear. Keep progressing.'}</p><div class="kody-quote">${esc(studyQuote('finish',d.correct,d.queue.length))}</div><button class="sdet-btn primary" data-action="kodyBackHome">Continue learning →</button></div></div>`;}
 function kodyStepCard(step,i){const done=kodyComplete(step),current=i===kodyActive(),locked=!done&&!current;return `<button class="kody-track-step ${done?'done':current?'current':'locked'}" data-action="kodyStep" data-arg="${i}" ${locked?'disabled':''}><span class="kody-step-icon">${done?'✓':current?'⚡':'🔒'}</span><span><small>${i+1}/${KODY_TRACK.length} · ${kodyType(step)}</small><strong>${esc(kodyStepName(step))}</strong></span><span class="kody-step-next">${done?'↺':current?'→':''}</span></button>`;}
 function kodyRoadmap(){const current=kodyActive(),done=KODY_TRACK.length===current;return `${topbar('Your learning journey','ONE PROGRESSIVE PATH · CTFL + SDET + LABS')}<div class="kody-hero"><div><span class="kody-eyebrow">ONE TRACK. NO RANDOM DRILLS.</span><h2>${done?'Your learning track is complete!':'Mastery is built one mission at a time.'}</h2><p>Understand the concept, apply it in realistic work, pass its lesson checkpoint, and continue. The final exams unlock only after every required step.</p></div>${robot('small')}</div><div class="kody-overview"><b>${current} / ${KODY_TRACK.length} steps complete</b>${progressBar(current/KODY_TRACK.length*100)}</div>${KODY_STAGES.map((stage,index)=>{const first=KODY_TRACK.findIndex(x=>x.stageIndex===index),steps=KODY_TRACK.slice(first,first+stage.items.length),finished=steps.filter(kodyComplete).length;return `<section class="kody-stage"><div class="kody-stage-title"><div><small>WORLD ${index+1} · ${finished}/${steps.length} COMPLETE</small><h3>${esc(stage.name)}</h3><p>${esc(stage.sub)}</p></div><span>${finished===steps.length?'✓':finished?'◉':'•'}</span></div><div class="kody-stage-list">${steps.map((s,i)=>kodyStepCard(s,first+i)).join('')}</div></section>`;}).join('')}<div class="kody-quote">Your best next lesson is the one that fills your next knowledge gap.</div>`;}
-function kodyHome(){const active=kodyActive(),s=kodyCurrent(),t=calendarModel(calendarOffset);return `<div class="kody-home">${topbar('Kody Academy','CTFL CERTIFICATION + SDET MASTERY')}<section class="kody-feature"><div><span class="featured-tag">${s?esc(kodyType(s)):'READY FOR FINAL ASSESSMENT'}</span><h2>${s?esc(kodyStepName(s)):'Learning track complete'}</h2><p>${s?'One connected study path: theory, applied labs, and course checkpoints.':'Your CTFL mock and SDET readiness assessment are unlocked.'}</p><button class="featured-cta" data-action="${s?'kodyStep':'nav'}" data-arg="${s?active:'exam'}">${s?'Continue your mission':'Open final exams'} <span>→</span></button></div>${robot('small')}</section><div class="kody-overview"><div class="kody-overview-top"><b>${active} / ${KODY_TRACK.length} steps completed</b><span>${Math.round(active/KODY_TRACK.length*100)}%</span></div>${progressBar(active/KODY_TRACK.length*100)}</div>${motivation('home')}<div class="section-heading"><h3>Next checkpoints</h3><span>Follow the green route</span></div><div class="kody-preview">${KODY_TRACK.slice(Math.min(active,KODY_TRACK.length-3),Math.min(active+4,KODY_TRACK.length)).map((x,i)=>kodyStepCard(x,Math.min(active,KODY_TRACK.length-3)+i)).join('')}</div><button class="sdet-btn kody-wide" data-action="nav" data-arg="path">View the complete learning path →</button><div class="section-heading"><h3>Monthly study calendar</h3><span>${t.activeDays} active days</span></div>${studyCalendar('home',calendarOffset)}<div class="kody-quote"><b>OPENING RECALL RULE</b><p>${p.daily?.state==='active'?'Finish your mistake recall before continuing.':kodyDailyCandidates().length?`You have ${kodyDailyCandidates().length} unresolved mistake(s). They will appear next time you open the app.`:'Your mistake bank is clear. Mistakes from new lessons will return on the next opening.'}</p>A mistake-recall gate appears each time you reopen the app while errors remain.${p.daily?.date===dayKey()&&p.daily.state==='active'?'<button class="sdet-btn primary kody-wide" data-action="kodyResumeDaily">Resume opening recall →</button>':''}</div></div>`;}
+function kodyHome(){const active=kodyActive(),s=kodyCurrent(),t=calendarModel(calendarOffset);return `<div class="kody-home">${topbar('Kody Academy','CTFL CERTIFICATION + SDET MASTERY')}<section class="kody-feature"><div><span class="featured-tag">${s?esc(kodyType(s)):'READY FOR FINAL ASSESSMENT'}</span><h2>${s?esc(kodyStepName(s)):'Learning track complete'}</h2><p>${s?'One connected study path: theory, applied labs, and course checkpoints.':'Your CTFL mock and SDET readiness assessment are unlocked.'}</p><button class="featured-cta" data-action="${s?'kodyStep':'nav'}" data-arg="${s?active:'exam'}">${s?'Continue your mission':'Open final exams'} <span>→</span></button></div>${robot('small')}</section><div class="kody-overview"><div class="kody-overview-top"><b>${active} / ${KODY_TRACK.length} steps completed</b><span>${Math.round(active/KODY_TRACK.length*100)}%</span></div>${progressBar(active/KODY_TRACK.length*100)}</div>${motivation('home')}<div class="section-heading"><h3>Next checkpoints</h3><span>Follow the green route</span></div><div class="kody-preview">${KODY_TRACK.slice(Math.min(active,KODY_TRACK.length-3),Math.min(active+4,KODY_TRACK.length)).map((x,i)=>kodyStepCard(x,Math.min(active,KODY_TRACK.length-3)+i)).join('')}</div><button class="sdet-btn kody-wide" data-action="nav" data-arg="path">View the complete learning path →</button><div class="section-heading"><h3>Monthly study calendar</h3><span>${t.activeDays} active days</span></div>${studyCalendar('home',calendarOffset)}<div class="kody-quote"><b>OPENING RECALL RULE</b><p>${p.daily?.state==='active'?'Finish your mistake recall before continuing.':kodyFailedOnlyCandidates().length?`You have ${kodyDailyCandidates().length} unresolved mistake(s). They will appear next time you open the app.`:'Your mistake bank is clear. Your next opening will review important concepts from completed lessons.'}</p>A recall gate appears on every opening after you have completed study material. Every question must be answered correctly to continue.${p.daily?.date===dayKey()&&p.daily.state==='active'?'<button class="sdet-btn primary kody-wide" data-action="kodyResumeDaily">Resume opening recall →</button>':''}</div></div>`;}
 function kodyReadLesson(id){const l=LESSONS.find(x=>x.id===id),ch=CHAPTERS[l.c-1];return `<div class="lesson-screen"><button class="sdet-topback" data-action="nav" data-arg="path">← Unified path</button><div class="sdet-lesson-intro"><div><div class="eyebrow">COMPLETED · CTFL CHAPTER ${ch.id}</div><h2>${esc(l.title)}</h2><p>Read the explanation again. Knowledge checks cannot be freely restarted after completion.</p></div>${robot('small')}</div><div class="learning-block"><div class="learning-body"><div class="info-grid"><div class="info-card wide"><b>WHAT</b><p>${esc(l.what)}</p></div><div class="info-card"><b>WHY</b><p>${esc(l.why)}</p></div><div class="info-card"><b>WHEN</b><p>${esc(l.when)}</p></div><div class="info-card wide"><b>HOW</b><p>${esc(l.how)}</p></div></div><div class="example"><b>WORKPLACE EXAMPLE</b>${esc(l.example)}</div><div class="pitfall"><b>EXAM TRAP</b>${esc(l.trap)}</div></div></div><button class="sdet-btn primary kody-wide" data-action="nav" data-arg="path">Return to the path →</button></div>`;}
 function kodySdetStudy(id){const m=SDET_BY_ID[id];if(!m)return kodyRoadmap();const x=sdetModuleStats(m),done=!!sdetState().completed[id];return `<div class="lesson-screen"><button class="sdet-topback" data-action="nav" data-arg="path">← Unified learning path</button><div class="sdet-lesson-intro"><div><div class="eyebrow">${m.origin==='added'?'ADDED TRAINING':esc(m.pages)+' · SOURCE MATERIAL'} · ${done?'COMPLETED':'YOUR CURRENT MISSION'}</div><h2>${esc(m.title)}</h2><p>${esc(m.description)}</p></div>${robot('small')}</div><div class="sdet-callout"><b>Understand → apply → assess.</b> Open each topic, say the explanation aloud, and use its scenario to test the rule. Your checkpoint covers the entire module in batches.</div><div class="sdet-topics">${m.items.map((item,i)=>`<details class="sdet-topic" ${i===0?'open':''}><summary><span class="topic-num">${i+1}</span><span>${esc(item.name)}</span></summary><div class="topic-detail"><b>WHAT IT IS / HOW IT WORKS</b><p>${esc(item.detail)}</p><div class="topic-scenario"><b>WHEN YOU USE IT · QA SCENARIO</b>${esc(item.scenario)}</div></div></details>`).join('')}</div><div class="sdet-study-footer"><small>${x.tried}/${x.total} knowledge checks recorded · ${x.pct}% coverage</small><button class="sdet-btn primary" data-action="${done?'nav':'kodyModuleCheck'}" data-arg="${done?'path':id}">${done?'Back to track':'Start integrated checkpoint →'}</button></div>${motivation('lesson')}</div>`;}
 let kodyLabSession=null,kodySdetMockResult=null;
@@ -917,8 +1105,8 @@ sdetCheck=function(){const ss=sdetSession;if(!ss||ss.checked||ss.choice===null)r
 const kodyOriginalProfile=profile,kodyOriginalRender=render,kodyOriginalAct=act,kodyOriginalGo=go,kodyOriginalSdetStart=sdetStart,kodyOriginalRenderRight=renderRight;
 home=kodyHome;path=kodyRoadmap;examHome=kodyExams;profile=kodyProfile;sdetStudy=kodySdetStudy;sdetFinish=kodySdetFinish;
 mobileNav=function(){return `<nav class="mobile-nav" aria-label="Main navigation">${[['home','learn','Learn'],['path','map','Journey'],['exam','exam','Exams'],['profile','profile','Profile']].map(([id,ic,name])=>`<button data-action="nav" data-arg="${id}" class="${screen.type==='tab'&&screen.tab===id?'active':''}"><span>${SVG_ICONS[ic]}</span>${name}</button>`).join('')}</nav>`;};
-renderSidebar=function(){return `<aside class="sidebar"><div class="brand"><div class="logo">${robot('smol')}</div><div>Kody <span style="color:var(--blue)">Academy</span><small>YOUR TESTING MASTERY PATH</small></div></div><nav class="menu">${navButton('home','learn','Learn')}${navButton('path','map','Journey')}${navButton('exam','exam','Final assessments')}${navButton('profile','profile','Profile')}</nav><div class="side-note"><b>✦ MISTAKE RECALL</b>Every app opening checks your mistake bank. Resolve failed questions before progressing through the learning path.</div></aside>`;};
-renderRight=function(){const active=kodyActive(),d=p.daily;return `<aside class="right"><div class="panel"><h4 class="mini-title">YOUR PROGRESS</h4><div style="font-size:29px;font-weight:950;color:#319b0f">${active}<span style="font-size:14px;color:#87939d"> / ${KODY_TRACK.length}</span></div>${progressBar(active/KODY_TRACK.length*100)}<p class="tiny">Required lessons, knowledge checks and field labs.</p></div><div class="panel"><h4 class="mini-title">OPENING RECALL</h4><p class="tiny">${d?.state==='active'?'Recall must be finished before progress.':kodyDailyCandidates().length?`${kodyDailyCandidates().length} mistakes remain for your next opening.`:'No unresolved mistakes right now.'}</p><div class="achievement"><span>🔁</span> Missed questions first</div><div class="achievement"><span>🎓</span> Previous mistakes across CTFL, SDET and labs</div><div class="achievement"><span>🔒</span> No random on-demand drills</div></div><div class="panel">${robot('smol')}<div class="kody-quote">${esc(studyQuote('home'))}</div></div></aside>`;};
+renderSidebar=function(){return `<aside class="sidebar"><div class="brand"><div class="logo">${robot('smol')}</div><div>Kody <span style="color:var(--blue)">Academy</span><small>YOUR TESTING MASTERY PATH</small></div></div><nav class="menu">${navButton('home','learn','Learn')}${navButton('path','map','Journey')}${navButton('exam','exam','Final assessments')}${navButton('profile','profile','Profile')}</nav><div class="side-note"><b>✦ MISTAKE RECALL</b>Every opening runs required recall from missed questions, or essential completed concepts when no mistakes remain. Resolve each answer to progress.</div></aside>`;};
+renderRight=function(){const active=kodyActive(),d=p.daily;return `<aside class="right"><div class="panel"><h4 class="mini-title">YOUR PROGRESS</h4><div style="font-size:29px;font-weight:950;color:#319b0f">${active}<span style="font-size:14px;color:#87939d"> / ${KODY_TRACK.length}</span></div>${progressBar(active/KODY_TRACK.length*100)}<p class="tiny">Required lessons, knowledge checks and field labs.</p></div><div class="panel"><h4 class="mini-title">OPENING RECALL</h4><p class="tiny">${d?.state==='active'?'Recall must be finished before progress.':kodyFailedOnlyCandidates().length?`${kodyDailyCandidates().length} mistakes remain for your next opening.`:'No unresolved mistakes; essential concept review is ready.'}</p><div class="achievement"><span>🔁</span> Missed questions first</div><div class="achievement"><span>🎓</span> Previous mistakes across CTFL, SDET and labs</div><div class="achievement"><span>🔒</span> No random on-demand drills</div></div><div class="panel">${robot('smol')}<div class="kody-quote">${esc(studyQuote('home'))}</div></div></aside>`;};
 render=function(scroll=false){if(['kodyDaily','kodyDailyDone','kodyLab','kodyLabDone','kodyRead','kodySdetMock','kodySdetResult'].includes(screen.type)){
  let inner=screen.type==='kodyDaily'?kodyDailyView():screen.type==='kodyDailyDone'?kodyDailyDoneView():screen.type==='kodyLab'?kodyLabView():screen.type==='kodyLabDone'?kodyLabFinish():screen.type==='kodyRead'?kodyReadLesson(screen.id):screen.type==='kodySdetMock'?kodySdetExamView():kodySdetResult();
  $('root').innerHTML=`<div class="app">${renderSidebar()}<main class="content" id="main">${inner}</main>${renderRight()}</div>${screen.type==='kodyDaily'||screen.type==='kodyLab'||screen.type==='kodySdetMock'?'':mobileNav()}${modalHtml()}`;
@@ -982,12 +1170,374 @@ function kodyReward(text,major=false){
 let kodyHiddenAt=0;
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden){kodyHiddenAt=Date.now();return;}
- if(kodyHiddenAt&&Date.now()-kodyHiddenAt>=30000&&onboardingStep===0){
+ if(kodyHiddenAt&&Date.now()-kodyHiddenAt>=2500&&onboardingStep===0){
   if(p.daily?.state==='active'){screen={type:'kodyDaily'};render(true);}
   else {kodyOpenDay();if(p.daily?.state==='active')render(true);}
  }
  kodyHiddenAt=0;
 });
+
+/* Kody Academy • curriculum chapters, lesson journey, mastery feedback and streak goals.
+   Maintains the original storage key and opening recall engine. */
+const kodyUIExpanded=new Set([Math.max(0,KODY_TRACK[kodyActive()]?.stageIndex||0)]);
+let kodyAnswerSheet=null,kodyMilestone=null,kodyQueuedMilestone=null,kodyQueuedAdvance=null;
+let kodySdetPage=0,kodySdetPageId='',kodyReadPage=0;
+
+function kodyGoalTarget(){const n=Number(kodyState().goalMode);return n===3||n===5?n:1;}
+function kodyCountLessons(date=dayKey()){
+ let n=0;
+ const dateOf=v=>Number(v)>1e12?dayKey(new Date(Number(v))):null;
+ for(const t of Object.values(p.completed||{}))if(dateOf(t)===date)n++;
+ for(const t of Object.values(sdetState().completed||{}))if(dateOf(t)===date)n++;
+ return n;
+}
+function kodyDayGoal(date){return Number(kodyState().goalHistory?.[date])||1;}
+function kodyTrackLessonDay(){const st=kodyState();st.goalHistory||={};const date=dayKey();if(!st.goalHistory[date])st.goalHistory[date]=kodyGoalTarget();save();}
+function kodyLessonStreak(){let d=new Date();const key=dayKey(d);if(kodyCountLessons(key)<kodyDayGoal(key))d.setDate(d.getDate()-1);let n=0;
+ while(n<3650){const k=dayKey(d);if(kodyCountLessons(k)<kodyDayGoal(k))break;n++;d.setDate(d.getDate()-1);}return n;}
+streak=kodyLessonStreak;
+function kodyGoalUI(){const target=kodyGoalTarget(),completed=kodyCountLessons(),pct=Math.min(100,completed/target*100);return `<section class="kody-goal-card" aria-label="Choose daily study intensity"><div class="kody-goal-head"><div><span class="kody-eyebrow">DAILY LESSON GOAL</span><h3>Choose your pace</h3><p>Only first-time lesson completions extend your streak. Opening recall and labs don't count.</p></div><div class="kody-goal-flame"><strong>${streak()}</strong><span>day streak</span></div></div><div class="kody-goal-options">${[[1,'Normal','1 lesson'],[3,'Aggressive','3 lessons'],[5,'Hardcore','5 lessons']].map(([n,name,count])=>`<button type="button" class="kody-goal-option ${target===n?'selected':''}" data-action="kodyGoal" data-arg="${n}" aria-pressed="${target===n}"><span class="kody-goal-mark">${target===n?'✓':'○'}</span><strong>${name}</strong><small>${count}/day</small></button>`).join('')}</div><div class="kody-goal-progress"><div><b>${Math.min(completed,target)}/${target} lessons today</b><span>${pct>=100?'Daily goal achieved!':`${target-completed} to reach your goal`}</span></div>${progressBar(pct)}</div></section>`;}
+function kodyChapterAccordions(){return `<div class="section-heading"><h3>All chapters</h3><span>Tap a chapter to view lessons</span></div><div class="kody-chapter-stack">${KODY_STAGES.map((stage,index)=>{
+ const first=KODY_TRACK.findIndex(x=>x.stageIndex===index),steps=KODY_TRACK.slice(first,first+stage.items.length),finished=steps.filter(kodyComplete).length;
+ const open=kodyUIExpanded.has(index);return `<section class="kody-chapter"><button class="kody-chapter-toggle" type="button" data-action="kodyToggleStage" data-arg="${index}" aria-expanded="${open}" aria-controls="kody-stage-${index}"><span class="kody-chapter-number">${String(index+1).padStart(2,'0')}</span><span class="kody-chapter-name"><small>CHAPTER ${index+1} · ${finished}/${steps.length} COMPLETE</small><strong>${esc(stage.name.replace(/^\d+\s*·\s*/,''))}</strong><em>${esc(stage.sub)}</em></span><span class="kody-chapter-chevron ${open?'open':''}">⌄</span></button>${open?`<div class="kody-chapter-items" id="kody-stage-${index}">${steps.map((s,i)=>kodyStepCard(s,first+i)).join('')}</div>`:''}</section>`;}).join('')}</div>`;}
+const kodyPrevHome=kodyHome;
+kodyHome=function(){const base=kodyPrevHome();const start=base.indexOf('<div class="section-heading"><h3>Next checkpoints');const end=base.indexOf('<div class="section-heading"><h3>Monthly study calendar',start);
+ if(start<0||end<0)return base+kodyGoalUI()+kodyChapterAccordions();
+ return base.slice(0,start)+kodyGoalUI()+kodyChapterAccordions()+base.slice(end);
+};home=kodyHome;
+const kodyPrevProfile=kodyProfile;
+kodyProfile=function(){let base=kodyPrevProfile();const anchor='<div class="section-heading"><h3>Unified learning progress</h3>';
+ if(base.includes(anchor))base=base.replace(anchor,kodyGoalUI()+anchor);else base=kodyGoalUI()+base;return base;};profile=kodyProfile;
+
+function kodyLessonExit(){return `<button class="kody-lesson-exit" type="button" data-action="kodyLessonExit" aria-label="Leave lesson">×</button>`;}
+function kodyLessonProgress(current,total){return `<div class="kody-lesson-progress" aria-label="Screen ${current} of ${total}"><span style="width:${Math.max(2,Math.min(100,current/Math.max(1,total)*100))}%"></span></div>`;}
+function kodyCtflConcepts(l){return [
+ {label:'WHAT IT IS',title:'Understand the concept',text:l.what,tip:'Explain this term without looking at the definition.'},
+ {label:'WHY IT MATTERS',title:'Connect it to quality',text:l.why,tip:'What could go wrong if your team ignores this idea?'},
+ {label:'WHEN TO USE IT',title:'Choose the right moment',text:l.when,tip:'Imagine a real project: when would you apply this?'},
+ {label:'HOW IT WORKS',title:'Learn the process',text:l.how,tip:'Summarize the steps in your own words.'},
+ {label:'REAL-WORLD EXAMPLE',title:'Apply your knowledge',text:l.example,tip:'Can you create a different example?'},
+ {label:'COMMON EXAM TRAP',title:'Spot the distinction',text:l.trap,tip:'What tempting wrong answer would you reject?'}
+ ];}
+function kodyCtflTheoryUI(l,page,review=false){const concepts=kodyCtflConcepts(l),c=concepts[Math.min(Math.max(0,page),concepts.length-1)],n=concepts.length;
+ return `<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(page+1,n)}<span class="kody-lesson-counter">${page+1}/${n}</span></header><div class="kody-lesson-main"><div class="kody-lesson-caption">${review?'REVIEW · ':'CTFL · '} ${esc(l.title)}</div><div class="kody-lesson-visual">${robot('small')}</div><span class="kody-lesson-eyebrow">${page+1} · ${c.label}</span><h2>${esc(c.title)}</h2><p class="kody-lesson-text">${esc(c.text)}</p><div class="kody-lesson-hint">✦ ${esc(c.tip)}</div></div><footer class="kody-lesson-footer"><button class="kody-lesson-back" data-action="${review?'kodyReadPrev':'kodyTheoryPrev'}" ${page===0?'disabled':''}>← Back</button><button class="kody-lesson-next" data-action="${review?'kodyReadNext':'kodyTheoryNext'}">${page===n-1?(review?'Finish review':'Start questions'):'Skip / Forward'} →</button></footer></div>`;}
+const kodyPrevIntro=renderLessonIntro;
+renderLessonIntro=function(){if(session?.mode!=='lesson')return kodyPrevIntro();const l=LESSONS.find(x=>x.id===session.lid);if(!l)return kodyPrevIntro();return kodyCtflTheoryUI(l,session.lessonPage||0,false);};
+const kodyPrevSessionRender=renderSession;
+function kodyQuestionHeader(current,total){return `<header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(current,total)}<span class="kody-lesson-counter">${current}/${total}</span></header><div class="kody-question-nav"><button data-action="kodyQuestionBack">← Back</button><span>Answer to unlock the next question</span><button data-action="kodyQuestionForward" disabled>Forward →</button></div>`;}
+function kodyReadOnlyQuestion(q,ans,current,total,backAction,forwardAction){const correct=ans?.selected===q.answer;return `<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(current,total)}<span class="kody-lesson-counter">${current}/${total}</span></header><div class="kody-question-review"><div class="kody-lesson-eyebrow">REVIEWING AN ANSWER</div><h2>${esc(q.text)}</h2><div class="kody-review-options">${q.options.map((opt,i)=>`<div class="kody-review-choice ${i===q.answer?'right':i===ans?.selected?'wrong':''}">${String.fromCharCode(65+i)}. ${esc(opt)}${i===q.answer?' ✓':''}</div>`).join('')}</div><p><b>${correct?'Correct reasoning.':'Review the distinction.'}</b> ${esc(q.why)}</p><div class="kody-lesson-hint">${esc(q.wrong||'')}</div></div><footer class="kody-lesson-footer"><button class="kody-lesson-back" data-action="${backAction}">← Back</button><button class="kody-lesson-next" data-action="${forwardAction}">Forward →</button></footer></div>`;}
+renderSession=function(){if(session?.mode!=='lesson'||session.phase==='learn'||session.phase==='finish')return kodyPrevSessionRender();
+ if(Number.isInteger(session.historyAt)&&session.historyAt>=0){const q=session.items[session.historyAt],a=session.answerHistory?.[session.historyAt];return kodyReadOnlyQuestion(q,a,session.historyAt+1,session.items.length,'kodyHistoryBack','kodyHistoryNext');}
+ const html=kodyPrevSessionRender();return html.replace(/<div class="back-row">[\s\S]*?<\/div>/,kodyQuestionHeader(session.at+1,session.items.length));};
+const kodyPrevRead=kodyReadLesson;
+kodyReadLesson=function(id){const l=LESSONS.find(x=>x.id===id);return l?kodyCtflTheoryUI(l,kodyReadPage,true):kodyPrevRead(id);};
+const kodyPrevSdet=kodySdetStudy;
+kodySdetStudy=function(id){const m=SDET_BY_ID[id];if(!m)return kodyPrevSdet(id);
+ if(kodySdetPageId!==id){kodySdetPageId=id;kodySdetPage=0;}
+ const i=Math.min(kodySdetPage,m.items.length-1),topic=m.items[i],done=!!sdetState().completed[id];
+ return `<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(i+1,m.items.length)}<span class="kody-lesson-counter">${i+1}/${m.items.length}</span></header><div class="kody-lesson-main"><div class="kody-lesson-caption">${done?'COMPLETED · ':'SDET · '}${esc(m.title)}</div><div class="kody-lesson-visual">${robot('small')}</div><div class="kody-lesson-eyebrow">CONCEPT ${i+1} · ${esc(m.title)}</div><h2>${esc(topic.name)}</h2><p class="kody-lesson-text">${esc(topic.detail)}</p><div class="kody-lesson-hint"><b>QA SCENARIO</b><p>${esc(topic.scenario)}</p></div><div class="kody-learning-tips">Understand what it is, when you use it, and why it matters before continuing.</div></div><footer class="kody-lesson-footer"><button class="kody-lesson-back" data-action="kodyTopicPrev" ${i===0?'disabled':''}>← Back</button><button class="kody-lesson-next" data-action="kodyTopicNext">${i===m.items.length-1?(done?'Finish review':'Start checkpoint'):'Skip / Forward'} →</button></footer></div>`;};sdetStudy=kodySdetStudy;
+
+function kodySdetHeader(current,total){return `<header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(current,total)}<span class="kody-lesson-counter">${current}/${total}</span></header><div class="kody-question-nav"><button data-action="kodySdetQuestionBack">← Back</button><span>Finish the current checkpoint to move ahead</span><button disabled>Forward →</button></div>`;}
+const kodyPrevSdetQuestion=sdetQuestion;
+sdetQuestion=function(){if(sdetSession?.historyAt>=0){const ss=sdetSession,q=SDET_Q_BY_ID[ss.ids[ss.historyAt]],a=ss.answerHistory?.[ss.historyAt];return kodyReadOnlyQuestion({...q,options:q.opts,answer:q.correct},a,ss.historyAt+1,ss.ids.length,'kodySdetHistoryBack','kodySdetHistoryNext');}
+ const html=kodyPrevSdetQuestion();return html.replace(/<button class="sdet-topback"[\s\S]*?<\/button>/,kodySdetHeader((sdetSession?.at||0)+1,sdetSession?.ids?.length||1));};
+const kodyPrevLabView=kodyLabView;
+kodyLabView=function(){if(kodyLabSession?.historyAt>=0){const ss=kodyLabSession,q=KODY_LAB_BY_ID[ss.id].questions[ss.historyAt],a=ss.answerHistory?.[ss.historyAt];return kodyReadOnlyQuestion({...q,options:q.opts,answer:q.correct},a,ss.historyAt+1,KODY_LAB_BY_ID[ss.id].questions.length,'kodyLabHistoryBack','kodyLabHistoryNext');}
+ const html=kodyPrevLabView();if(!kodyLabSession)return html;
+ return html.replace('<div class="lesson-screen">',`<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(kodyLabSession.index+1,KODY_LAB_BY_ID[kodyLabSession.id].questions.length)}<span class="kody-lesson-counter">${kodyLabSession.index+1}/${KODY_LAB_BY_ID[kodyLabSession.id].questions.length}</span></header><div class="kody-question-nav"><button data-action="kodyLabQuestionBack">← Back</button><span>Decision must be checked to move forward</span><button disabled>Forward →</button></div>`);};
+
+function kodyFocusScreen(){return ['session','sdetStudy','sdetQuiz','sdetFinish','kodyRead','kodyLab','kodyLabDone','kodyDaily','kodyDailyDone'].includes(screen.type);}
+function kodyFeedbackMarkup(){const f=kodyAnswerSheet;if(!f)return '';
+ return `<div class="kody-sheet-scrim" role="presentation"><section class="kody-feedback-sheet ${f.correct?'success':'error'}" role="dialog" aria-modal="true" aria-label="Answer feedback"><div class="kody-sheet-handle"></div><div class="kody-sheet-hero">${robot('smol')}<div><div class="kody-sheet-tag">${f.correct?'✓ ANSWER CORRECT':'↺ LET’S LEARN FROM THIS'}</div><h2>${f.correct?'Excellent work!':'Almost there!'}</h2><p>${f.correct?'Your reasoning is getting stronger.': 'A missed answer is evidence for your next improvement.'}</p></div></div><div class="kody-sheet-answer"><b>Correct answer</b><p>${esc(f.answer)}</p><b>Why it works</b><p>${esc(f.explanation)}</p>${f.wrong?`<div class="kody-sheet-trap"><b>Remember</b><p>${esc(f.wrong)}</p></div>`:''}</div><button class="kody-sheet-continue" data-action="kodySheetContinue">${f.nextLabel||'Continue'} →</button></section></div>`;}
+function kodyMilestoneMarkup(){const m=kodyMilestone;if(!m)return '';
+ const isWarning=m.kind==='mistakes';return `<div class="kody-milestone" role="dialog" aria-modal="true" aria-label="Achievement"><div class="kody-milestone-inner"><div class="kody-milestone-spark">${isWarning?'✧':'✦'}</div><div class="kody-milestone-robot">${robot('small')}</div><span class="kody-lesson-eyebrow">${m.kicker||'KODY ACADEMY'}</span><h2>${esc(m.title)}</h2><p>${esc(m.description)}</p>${m.kind==='chapter'?`<div class="kody-milestone-award">★ Chapter badge earned ★</div>`:`<div class="kody-milestone-award">${isWarning?'Your next correct answer starts a new streak.':'Great momentum — keep understanding, not guessing.'}</div>`}<button data-action="kodyMilestoneDone" class="kody-sheet-continue">${m.kind==='chapter'?'See chapter results':'Continue learning'} →</button></div></div>`;}
+function kodyRecordCombo(right){const t=kodyState();t.combos||={correct:0,incorrect:0};if(right){t.combos.correct++;t.combos.incorrect=0;if(t.combos.correct%5===0)kodyQueuedMilestone={kind:'combo',title:`${t.combos.correct} correct in a row!`,kicker:'BRILLIANT REASONING',description:'You are recognizing the distinctions that matter. Keep applying them without hints.'};}
+ else {t.combos.incorrect++;t.combos.correct=0;if(t.combos.incorrect%5===0)kodyQueuedMilestone={kind:'mistakes',title:'Five mistakes. Five insights.',kicker:'KEEP GROWING',description:'These answers show exactly what to revisit. Understanding the explanations is progress.'};}save();}
+function kodyAnswerSnapshot(action){let q,selected,correct,answer,explanation,wrong,nextAction,nextLabel;
+ if(action==='checkAnswer'&&screen.type==='session'&&session?.phase==='question'&&!session.answered&&session.selected!==null){q=session.items[session.at];selected=session.selected;correct=q.answer;answer=q.options[correct];explanation=q.why;wrong=q.wrong;nextAction='nextQuestion';nextLabel=session.at===session.items.length-1?'See results':'Next question';session.answerHistory||={};session.answerHistory[session.at]={selected};}
+ else if(action==='sdetCheck'&&screen.type==='sdetQuiz'&&sdetSession&&!sdetSession.checked&&sdetSession.choice!==null){q=SDET_Q_BY_ID[sdetSession.ids[sdetSession.at]];selected=sdetSession.choice;correct=q.correct;answer=q.opts[correct];explanation=q.why;wrong=q.wrong;nextAction='sdetNext';nextLabel=sdetSession.at===sdetSession.ids.length-1?'See results':'Next question';sdetSession.answerHistory||={};sdetSession.answerHistory[sdetSession.at]={selected};}
+ else if(action==='kodyLabCheck'&&kodyLabSession&&!kodyLabSession.checked&&kodyLabSession.selected!==null){q=KODY_LAB_BY_ID[kodyLabSession.id].questions[kodyLabSession.index];selected=kodyLabSession.selected;correct=q.correct;answer=q.opts[correct];explanation=q.why;wrong='Connect the decision to the scenario evidence.';nextAction='kodyLabNext';nextLabel=kodyLabSession.index===KODY_LAB_BY_ID[kodyLabSession.id].questions.length-1?'Complete lab':'Next decision';kodyLabSession.answerHistory||={};kodyLabSession.answerHistory[kodyLabSession.index]={selected};}
+ else if(action==='kodyDailyCheck'&&p.daily?.state==='active'&&!p.daily.checked&&p.daily.selected!==null){q=kodyDailyPrompt(p.daily.queue[p.daily.index]);selected=p.daily.selected;correct=q.correct;answer=q.opts[correct];explanation=q.why;wrong=q.wrong;nextAction='kodyDailyNext';nextLabel=p.daily.index===p.daily.queue.length-1?'Finish recall':'Next question';}
+ else return null;
+ return {correct:selected===correct,answer:String(answer||''),explanation:String(explanation||''),wrong:String(wrong||''),nextAction,nextLabel};
+}
+
+// Require real recall mastery: wrong items return at the end of the opening quiz.
+// If the mistake bank is empty, review essential material from completed lessons.
+const kodyFailedOnlyCandidates=kodyDailyCandidates;
+kodyDailyCandidates=function(){const mistakes=kodyFailedOnlyCandidates();if(mistakes.length)return mistakes;
+ const pool=[];
+ for(const q of QUESTIONS){if(p.completed[q.l])pool.push({kind:'ctfl',id:q.id,priority:q.level==='K3'?0:1,due:p.stats[q.id]?.due||0,last:p.stats[q.id]?.last||0});}
+ for(const m of SDET_MODULES){if(!sdetState().completed[m.id])continue;for(const q of m.questions)pool.push({kind:'sdet',id:q.id,priority:q.level==='K3'?1:2,due:sdetState().stats[q.id]?.due||0,last:sdetState().stats[q.id]?.last||0});}
+ for(const lab of KODY_LABS){if(!kodyState().labs[lab.id])continue;for(let i=0;i<lab.questions.length;i++){const id=lab.id+':'+i,st=kodyState().labStats[id];pool.push({kind:'lab',id,priority:1,due:st?.due||0,last:st?.last||0});}}
+ pool.sort((a,b)=>a.priority-b.priority||a.last-b.last||a.id.localeCompare(b.id));
+ const position=(kodyState().essentialCursor||0)%Math.max(1,pool.length);
+ return Array.from({length:Math.min(5,pool.length)},(_,i)=>pool[(position+i)%pool.length]).map(q=>({kind:q.kind,id:q.id}));
+};
+const kodyPrevOpenDay=kodyOpenDay;
+kodyOpenDay=function(){const wasActive=p.daily?.state==='active',hasMistakes=kodyFailedOnlyCandidates().length>0;kodyPrevOpenDay();
+ if(p.daily?.state==='active'&&!wasActive){p.daily.baseCount=p.daily.queue.length;p.daily.origin=hasMistakes?'mistakes':'essential';save();}
+};
+const kodyPrevDailyView=kodyDailyView;
+kodyDailyView=function(){let output=kodyPrevDailyView();if(p.daily?.origin==='essential')output=output.replace('Clear your mistakes before continuing.','Strengthen what you already know.').replace('Resolve your previously missed questions to unlock your learning path. Your answers update the mistake bank.','Recall key concepts from completed lessons before continuing. Every question must be answered correctly to pass.');
+ else output=output.replace('Resolve your previously missed questions to unlock your learning path. Your answers update the mistake bank.','Resolve your previously missed questions before continuing. Wrong answers return for another attempt, with explanations to guide you.');return output;};
+const kodyPrevDailyDone=kodyDailyDoneView;
+kodyDailyDoneView=function(){let output=kodyPrevDailyDone();const d=p.daily;if(!d)return output;
+ return output.replace(`${d.correct}/${d.queue.length}`,`${d.correct}/${d.baseCount||d.correct}`).replace(/\d+ missed concept(?:s)? will take priority in your next opening\./,'You corrected these mistakes and can continue learning.').replace('Excellent retention. Your mistake bank is clear. Keep progressing.','Excellent recall. Keep applying what you know in your next lesson.');};
+
+const kodyBeforeUIRender=render;
+render=function(scroll=false){kodyBeforeUIRender(scroll);const root=$('root');if(!root)return;
+ if(kodyFocusScreen()){const app=root.querySelector('.app');if(app)app.classList.add('kody-focus');root.querySelectorAll('.mobile-nav,.sidebar,.right').forEach(x=>x.remove());}
+ if(kodyAnswerSheet)root.insertAdjacentHTML('beforeend',kodyFeedbackMarkup());
+ if(kodyMilestone)root.insertAdjacentHTML('beforeend',kodyMilestoneMarkup());
+};
+const kodyBeforeUIAct=act;
+act=function(action,arg){
+ if(action==='kodyGoal'){const val=Number(arg);if(![1,3,5].includes(val))return;const st=kodyState();st.goalMode=val;st.goalHistory||={};st.goalHistory[dayKey()]=val;save();play('tap');render();return;}
+ if(action==='kodyToggleStage'){const n=Number(arg);if(kodyUIExpanded.has(n))kodyUIExpanded.delete(n);else kodyUIExpanded.add(n);render();return;}
+ if(action==='kodyLessonExit'){kodyAnswerSheet=null;kodyMilestone=null;session=null;sdetSession=null;kodyLabSession=null;go('path');return;}
+ if(action==='kodyTheoryPrev'){if(session){session.lessonPage=Math.max(0,(session.lessonPage||0)-1);render(true);}return;}
+ if(action==='kodyTheoryNext'){if(!session||session.mode!=='lesson')return;const n=kodyCtflConcepts(LESSONS.find(l=>l.id===session.lid)).length;if((session.lessonPage||0)<n-1){session.lessonPage=(session.lessonPage||0)+1;play('slide');render(true);}else{kodyBeforeUIAct('beginQuestions');}return;}
+ if(action==='kodyQuestionBack'){if(!session)return;if(session.at>0){session.historyAt=session.at-1;render(true);}else{session.phase='learn';session.lessonPage=5;render(true);}return;}
+ if(action==='kodyQuestionForward')return;
+ if(action==='kodyHistoryBack'){if(session?.historyAt>0){session.historyAt--;render(true);}else if(session){session.historyAt=null;session.phase='learn';session.lessonPage=5;render(true);}return;}
+ if(action==='kodyHistoryNext'){if(!session)return;session.historyAt=session.historyAt+1>=session.at?null:session.historyAt+1;render(true);return;}
+ if(action==='kodyReadPrev'){kodyReadPage=Math.max(0,kodyReadPage-1);render(true);return;}
+ if(action==='kodyReadNext'){if(kodyReadPage<5){kodyReadPage++;render(true);}else go('path');return;}
+ if(action==='kodyTopicPrev'){kodySdetPage=Math.max(0,kodySdetPage-1);render(true);return;}
+ if(action==='kodyTopicNext'){const id=screen.id,m=SDET_BY_ID[id];if(!m)return;if(kodySdetPage<m.items.length-1){kodySdetPage++;render(true);}else if(sdetState().completed[id])go('path');else kodyBeforeUIAct('kodyModuleCheck',id);return;}
+ if(action==='kodySdetQuestionBack'){if(sdetSession?.at>0){sdetSession.historyAt=sdetSession.at-1;render(true);}else if(sdetSession){screen={type:'sdetStudy',id:sdetSession.id};kodySdetPage=SDET_BY_ID[sdetSession.id].items.length-1;render(true);}return;}
+ if(action==='kodySdetHistoryBack'){if(sdetSession?.historyAt>0){sdetSession.historyAt--;render(true);}else if(sdetSession){sdetSession.historyAt=null;screen={type:'sdetStudy',id:sdetSession.id};kodySdetPage=SDET_BY_ID[sdetSession.id].items.length-1;render(true);}return;}
+ if(action==='kodySdetHistoryNext'){if(!sdetSession)return;sdetSession.historyAt=sdetSession.historyAt+1>=sdetSession.at?null:sdetSession.historyAt+1;render(true);return;}
+ if(action==='kodyLabQuestionBack'){if(kodyLabSession?.index>0){kodyLabSession.historyAt=kodyLabSession.index-1;render(true);}else notify('This is the first lab decision.');return;}
+ if(action==='kodyLabHistoryBack'){if(kodyLabSession?.historyAt>0){kodyLabSession.historyAt--;render(true);}return;}
+ if(action==='kodyLabHistoryNext'){if(!kodyLabSession)return;kodyLabSession.historyAt=kodyLabSession.historyAt+1>=kodyLabSession.index?null:kodyLabSession.historyAt+1;render(true);return;}
+ if(action==='kodySheetContinue'){if(!kodyAnswerSheet)return;const next=kodyAnswerSheet.nextAction;kodyAnswerSheet=null;if(kodyQueuedMilestone){kodyMilestone=kodyQueuedMilestone;kodyQueuedMilestone=null;kodyQueuedAdvance=next;play(kodyMilestone.kind==='mistakes'?'wrong':'complete');if(kodyMilestone.kind==='combo')confetti();render();}else act(next);return;}
+ if(action==='kodyMilestoneDone'){kodyMilestone=null;const next=kodyQueuedAdvance;kodyQueuedAdvance=null;if(next)act(next);else render();return;}
+ if(kodyAnswerSheet||kodyMilestone)return;
+ if(action==='kodyStep'){const step=KODY_TRACK[Number(arg)];if(step?.kind==='ctfl'&&kodyComplete(step))kodyReadPage=0;if(step?.kind==='sdet'){kodySdetPageId='';kodySdetPage=0;}}
+ if(action==='kodyModuleCheck'){kodySdetPageId='';}
+ if(action==='kodyDailyNext'&&p.daily?.state==='active'&&p.daily.checked){
+  const d=p.daily,question=kodyDailyPrompt(d.queue[d.index]);
+  if(d.selected!==question.correct){d.queue.push({...d.queue[d.index]});d.baseCount||=d.queue.length-1;save();}
+ }
+ const snapshot=kodyAnswerSnapshot(action);
+ const wasTrack=kodyActive();let finishing=null;
+ if(action==='nextQuestion'&&session?.mode==='lesson'&&session.answered&&session.at===session.items.length-1){finishing={lid:session.lid,wasCompleted:!!p.completed[session.lid]};}
+ const outcome=kodyBeforeUIAct(action,arg);
+ if(action==='kodyDailyNext'&&p.daily?.state==='done'&&!p.daily.essentialCounted){
+  if(p.daily.origin==='essential'){kodyState().essentialCursor=(Number(kodyState().essentialCursor)||0)+(p.daily.baseCount||p.daily.queue.length);}
+  p.daily.essentialCounted=true;save();
+ }
+ if(snapshot){kodyAnswerSheet=snapshot;kodyRecordCombo(snapshot.correct);render();return outcome;}
+ if(finishing&&!finishing.wasCompleted&&p.completed[finishing.lid]){const lesson=LESSONS.find(l=>l.id===finishing.lid),c=lesson?.c;const last=LESSONS.filter(l=>l.c===c).at(-1);
+  kodyTrackLessonDay();if(last?.id===finishing.lid&&!kodyState().chapterCelebrations?.[c]){kodyState().chapterCelebrations||={};kodyState().chapterCelebrations[c]=true;save();kodyMilestone={kind:'chapter',kicker:`CTFL · CHAPTER ${c} COMPLETE`,title:`You mastered ${CHAPTERS[c-1].name}!`,description:'Every lesson in this chapter is complete. Your next chapter is now one step closer.'};play('complete');confetti();render();}}
+ if(kodyActive()>wasTrack){const step=KODY_TRACK[wasTrack];if(step?.kind==='sdet'&&kodyComplete(step))kodyTrackLessonDay();}
+ return outcome;
+};
+
+
+/* Kody Academy update: historical mistakes only, contextual recall, useful coaching, simplified navigation. */
+const KODY_COACHING = [
+ {keys:['requirements','acceptance','traceability','story','business rule'],trap:'Teams sometimes start testing a vague story, then debate what “done” means during release meetings.',practice:'Ask for measurable acceptance criteria; link each change to affected tests and its owner.'},
+ {keys:['defect','bug','triage','severity','priority','failure'],trap:'A meeting without reproduction steps, impact, and ownership is usually a discussion—not a defect decision.',practice:'Bring expected vs. actual behavior, data, evidence, impact, and a clear next action.'},
+ {keys:['boundary','equivalence','decision table','state transition','test design'],trap:'Adding more overlapping test cases does not guarantee better coverage.',practice:'Choose partitions, boundaries, state changes, and business rules based on risk.'},
+ {keys:['risk','release','management','planning','metric'],trap:'A green dashboard or a long status meeting cannot prove that untested risks disappeared.',practice:'Report covered risks, missing evidence, residual risk, and explicit release owners.'},
+ {keys:['sql','database','query','join','transaction'],trap:'A passing API status code can hide incorrect database values or broken transaction rules.',practice:'Check joins, NULLs, aggregates, constraints, and end-to-end data reconciliation.'},
+ {keys:['oop','object','class','inheritance','polymorphism','interface'],trap:'Over-engineering page objects and adding inheritance everywhere creates brittle test code.',practice:'Favor clear responsibilities, composition, and small reusable interfaces.'},
+ {keys:['api','http','rest','status code','contract','response'],trap:'Checking only HTTP 200 misses wrong payloads, permissions, side effects, and inconsistent state.',practice:'Verify response semantics, schema, negative cases, authorization, and data consistency.'},
+ {keys:['automation','selenium','cypress','playwright','locator','ui'],trap:'Unstable waits and brittle selectors create flaky suites that waste triage meetings.',practice:'Wait for meaningful application state and use stable accessible locators and focused assertions.'},
+ {keys:['ci','pipeline','coverage','runner','fixture','framework'],trap:'A giant suite that nobody trusts or owns can delay releases without improving confidence.',practice:'Keep a fast, reliable signal; isolate failures; publish actionable evidence.'},
+ {keys:['security','authorization','identity','access','mfa','agent','ai'],trap:'Valid login and passing happy-path tests do not prove the right permissions are enforced.',practice:'Test unauthorized actions, least privilege, misuse cases, safe fallbacks, and auditability.'},
+ {keys:['static','review','shift-left','sdlc'],trap:'Finding every ambiguity in late-stage QA creates expensive rework and more alignment meetings.',practice:'Review requirements and designs early, and ask for testability before implementation.'},
+ {keys:['test','testing','quality','principle'],trap:'A large pass count can still hide major risk when the team tested the wrong things.',practice:'Tie the test objective to decisions, realistic failure modes, and observable evidence.'}
+];
+const KODY_STUDY_QUOTES=[
+ 'You are training a skill that distinguishes evidence-driven testers from people who only execute scripts: explain the risk and the reason.',
+ 'A precise question in refinement can prevent a week of rework after deployment.',
+ 'Reliable evidence moves a team forward faster than another status meeting.',
+ 'Your advantage is not remembering more buzzwords. It is knowing which test will change a real decision.',
+ 'Experienced testers stay curious about what a passing test does not prove.',
+ 'A mistake you can explain becomes a tool you can reuse in the next project.',
+ 'Quality improves when you connect a failure to a reproducible scenario and a decision owner.',
+ 'A small, trusted test suite can be more valuable than a huge, flaky dashboard.'
+];
+function kodyCoaching(topic='',index=null){
+ const value=String(topic||'').toLowerCase();
+ const result=KODY_COACHING.find(row=>row.keys.some(key=>value.includes(key)))||KODY_COACHING.at(-1);
+ const k=index===null?((Number(kodyState().coachCursor)||0)+kodyActive()):index;
+ return {...result,quote:KODY_STUDY_QUOTES[Math.abs(k)%KODY_STUDY_QUOTES.length]};
+}
+function kodyCoachCard(topic='',style='standard'){
+ const c=kodyCoaching(topic);
+ return `<aside class="kody-fieldnote ${style==='compact'?'compact':''}" aria-label="Practical QA coaching"><div class="kody-fieldnote-head">${robot('smol')}<div><span class="kody-fieldnote-kicker">KODY'S FIELD NOTES</span><h3>Real-world QA insight</h3></div></div><div class="kody-fieldnote-part"><b>⚠ Common anti-pattern</b><p>${esc(c.trap)}</p></div><div class="kody-fieldnote-part"><b>✓ Better practice</b><p>${esc(c.practice)}</p></div><p class="kody-fieldnote-quote">“${esc(c.quote)}”</p></aside>`;
+}
+function kodyHistoricallyFailed(item){
+ if(!item||!item.id)return false;
+ let stat;
+ if(item.kind==='ctfl'){if(!QUESTIONS.some(q=>q.id===item.id))return false;stat=p.stats?.[item.id];
+  return Number(stat?.attempts||0)>0&&(typeof stat.lastCorrect==='boolean'?!stat.lastCorrect:Number(stat.streak||0)===0&&Number(stat.attempts)>Number(stat.correct||0));}
+ if(item.kind==='sdet'){if(!SDET_Q_BY_ID[item.id])return false;stat=sdetState().stats[item.id];
+  return Number(stat?.attempts||0)>0&&(typeof stat.lastCorrect==='boolean'?!stat.lastCorrect:(kodyState().sdetMastery[item.id]===false||Number(stat.attempts)>Number(stat.correct||0)));}
+ if(item.kind==='lab'){const [id,n]=item.id.split(':');if(!KODY_LAB_BY_ID[id]?.questions?.[Number(n)])return false;stat=kodyState().labStats[item.id];
+  return Number(stat?.attempts||0)>0&&(typeof stat.lastCorrect==='boolean'?!stat.lastCorrect:Number(stat.attempts)>Number(stat.correct||0));}
+ return false;
+}
+// Never use unseen or previously-correct questions as a fallback.
+kodyDailyCandidates=function(){return kodyFailedOnlyCandidates().filter(kodyHistoricallyFailed);};
+const kodyBeforeStrictOpenDay=kodyOpenDay;
+kodyOpenDay=function(){
+ // Old versions may have left a daily "essential" or unseen-question session in local storage.
+ // Discard only that stale recall queue; preserve actual failed-question sessions.
+ const d=p.daily;
+ if(d?.state==='active'&&d.queue?.length){
+  const invalid=d.origin==='essential'||d.queue.some(item=>{
+   const exists=(item.kind==='ctfl'?p.stats?.[item.id]:item.kind==='sdet'?sdetState().stats?.[item.id]:kodyState().labStats?.[item.id]);
+   return !exists||Number(exists.attempts||0)===0;
+  });
+  if(invalid){p.daily=null;save();}
+ }
+ kodyBeforeStrictOpenDay();
+ if(p.daily?.state==='active'){
+  p.daily.origin='mistakes';p.daily.baseCount=p.daily.baseCount||p.daily.queue.length;save();
+ }
+};
+function kodyRecallContext(item,q){
+ if(item.kind==='lab'){
+  const lab=KODY_LAB_BY_ID[item.id.split(':')[0]];
+  return {source:'PREVIOUSLY FAILED LAB · '+lab.title,scenario:lab.intro,need:'Use the evidence and constraints from the original field lab.',topic:lab.title};
+ }
+ if(item.kind==='sdet'){
+  const raw=SDET_Q_BY_ID[item.id],module=SDET_MODULES.find(x=>x.questions.some(t=>t.id===item.id)),topic=module?.items?.[raw?.topic];
+  const scenario=topic?.scenario||module?.description||'';
+  const repeat=q.text.toLowerCase().includes(scenario.toLowerCase().slice(0,45));
+  return {source:'PREVIOUSLY FAILED · '+(module?.title||'SDET engineering'),scenario:repeat?(module?.description||'Think about the original problem and its evidence.'):scenario,need:'Recall the situation you studied, then choose one defensible answer.',topic:module?.title||'SDET engineering'};
+ }
+ const raw=QUESTIONS.find(x=>x.id===item.id),lesson=LESSONS.find(x=>x.id===raw?.l);
+ const scenario=lesson?.example||'Think about the situation described by the question.';
+ return {source:'PREVIOUSLY FAILED · '+(lesson?.title||'CTFL Foundation'),scenario,need:'Think through the testing objective and the project context before choosing.',topic:lesson?.title||'CTFL testing'};
+}
+// Context-rich recall card. The explanation is deliberately hidden until the learner checks the answer.
+kodyDailyView=function(){const d=p.daily;if(!d||d.state!=='active')return kodyDailyDoneView();
+ const item=d.queue[d.index],q=kodyDailyPrompt(item),ctx=kodyRecallContext(item,q);
+ return `<div class="kody-center kody-recall-context"><div class="kody-kicker">EVERY OPENING · PREVIOUS MISTAKES ONLY</div><div class="kody-hero"><div><span class="kody-eyebrow">KODY'S RECALL MISSION</span><h2>Fix what you missed before.</h2><p>These questions come from your own previous incorrect answers. Unseen questions are never included.</p></div>${robot('small')}</div><div class="kody-bar"><span style="width:${d.index/d.queue.length*100}%"></span></div><div class="kody-question"><small>${esc(ctx.source)} · ${d.index+1} / ${d.queue.length}</small><section class="kody-recall-scenario"><span>CONTEXT FROM YOUR EARLIER LESSON</span><p>${esc(ctx.scenario)}</p><small>${esc(ctx.need)}</small></section><h3>${esc(q.text)}</h3><div class="kody-answers">${q.opts.map((opt,i)=>`<button data-action="kodyDailyPick" data-arg="${i}" ${d.checked?'disabled':''} class="choice ${d.selected===i?'selected':''} ${d.checked&&i===q.correct?'correct':''} ${d.checked&&d.selected===i&&i!==q.correct?'incorrect':''}"><span class="choice-key">${String.fromCharCode(65+i)}</span><span>${esc(opt)}</span></button>`).join('')}</div>${d.checked?`<div class="sdet-feedback ${d.selected===q.correct?'':'bad'}"><b>${d.selected===q.correct?'✓ Correct reasoning — mistake resolved':'↺ Review this distinction'}</b><p>${esc(q.why)}</p><p>${esc(q.wrong||'Use the original context to eliminate the incorrect alternatives.')}</p></div>`:''}${d.checked?kodyCoachCard(ctx.topic,'compact'):''}<div class="kody-actions"><button class="sdet-btn primary" data-action="${d.checked?'kodyDailyNext':'kodyDailyCheck'}" ${d.selected===null?'disabled':''}>${d.checked?(d.index===d.queue.length-1?'Finish opening recall →':'Next question →'):'Check answer →'}</button></div></div></div>`;
+};
+kodyDailyDoneView=function(){const d=p.daily;if(!d||!d.queue)return kodyHome();return `<div class="kody-center"><div class="kody-done kody-lesson-result">${robot('small')}<div class="kody-eyebrow">OPENING RECALL COMPLETE</div><h2>Your previous mistakes became useful feedback.</h2><strong>${d.correct}/${d.baseCount||d.queue.length}</strong><p>You resolved the mistakes in this session. New mistakes from lessons will become recall questions on a later opening.</p><div class="kody-quote">Progress comes from explaining why an answer works, not memorizing its letter.</div><button class="sdet-btn primary" data-action="kodyBackHome">Continue learning →</button></div></div>`;};
+// Remove duplicate floating reward popup. Keep original audio, feedback sheet, and chapter milestones.
+kodyReward=function(){document.querySelectorAll('.kody-celebrate').forEach(el=>el.remove());};
+// The answer drawer already contains the positive/negative feedback; add specific field notes there.
+kodyFeedbackMarkup=function(){const f=kodyAnswerSheet;if(!f)return '';
+ let topic='testing';
+ if(screen.type==='kodyDaily'){const item=p.daily?.queue?.[p.daily?.index];if(item)topic=kodyRecallContext(item,kodyDailyPrompt(item)).topic;}
+ else if(screen.type==='kodyLab'){topic=KODY_LAB_BY_ID[kodyLabSession?.id]?.title||'quality';}
+ else if(screen.type==='sdetQuiz'){topic=SDET_BY_ID[sdetSession?.id]?.title||'engineering';}
+ else if(screen.type==='session'){topic=LESSONS.find(x=>x.id===session?.lid)?.title||'testing';}
+ return `<div class="kody-sheet-scrim" role="presentation"><section class="kody-feedback-sheet ${f.correct?'success':'error'}" role="dialog" aria-modal="true" aria-label="Answer feedback"><div class="kody-sheet-handle"></div><div class="kody-sheet-hero">${robot('smol')}<div><div class="kody-sheet-tag">${f.correct?'✓ ANSWER CORRECT':'↺ USE THIS AS A LEARNING SIGNAL'}</div><h2>${f.correct?'Correct — +12 XP':'Not yet — inspect the evidence'}</h2><p>${f.correct?'That decision is backed by evidence.':'The explanation will help you reject the misleading option next time.'}</p></div></div><div class="kody-sheet-answer"><b>Correct answer</b><p>${esc(f.answer)}</p><b>Why it works</b><p>${esc(f.explanation)}</p>${f.wrong?`<div class="kody-sheet-trap"><b>Common misconception</b><p>${esc(f.wrong)}</p></div>`:''}${kodyCoachCard(topic,'compact')}</div><button class="kody-sheet-continue" data-action="kodySheetContinue">${f.nextLabel||'Continue'} →</button></section></div>`;
+};
+// Replace redundant Journey nav with three purposeful destinations.
+mobileNav=function(){return `<nav class="mobile-nav" aria-label="Main navigation">${[['home','learn','Learn'],['exam','exam','Exams'],['profile','profile','Profile']].map(([id,ic,label])=>`<button data-action="nav" data-arg="${id}" class="${screen.type==='tab'&&screen.tab===id?'active':''}"><span>${SVG_ICONS[ic]}</span>${label}</button>`).join('')}</nav>`;};
+renderSidebar=function(){return `<aside class="sidebar"><div class="brand"><div class="logo">${robot('smol')}</div><div>Kody <span style="color:var(--blue)">Academy</span><small>YOUR TESTING MASTERY PATH</small></div></div><nav class="menu">${navButton('home','learn','Learn & chapters')}${navButton('exam','exam','Final assessments')}${navButton('profile','profile','Profile')}</nav><div class="side-note"><b>✦ ONLY YOUR MISSED QUESTIONS</b>Recall runs on each opening when unresolved mistakes exist. No unseen or random questions are added.</div></aside>`;};
+renderRight=function(){const active=kodyActive(),count=kodyDailyCandidates().length;
+ return `<aside class="right"><div class="panel"><h4 class="mini-title">YOUR PROGRESS</h4><div style="font-size:29px;font-weight:950;color:#319b0f">${active}<span style="font-size:14px;color:#87939d"> / ${KODY_TRACK.length}</span></div>${progressBar(active/KODY_TRACK.length*100)}<p class="tiny">Lessons, knowledge checks and field labs in one journey, accessible from Home.</p></div><div class="panel"><h4 class="mini-title">OPENING RECALL</h4><p class="tiny">${p.daily?.state==='active'?'Complete your previously missed questions to continue.':count?`${count} unresolved mistakes will be reviewed on your next opening.`:'No unresolved mistakes. Keep learning; recall will resume when needed.'}</p><div class="achievement"><span>↺</span> Only previously incorrect answers</div><div class="achievement"><span>✓</span> Correct recall clears a mistake</div><div class="achievement"><span>🔒</span> No random drills before learning</div></div>${kodyCoachCard(kodyCurrent()?kodyStepName(kodyCurrent()):'testing','compact')}</aside>`;};
+const kodyCoachOldHome=kodyHome;
+kodyHome=function(){let html=kodyCoachOldHome();
+ const topic=kodyCurrent()?kodyStepName(kodyCurrent()):'quality';
+ const anchor='<div class="section-heading"><h3>All chapters';
+ if(html.includes(anchor))html=html.replace(anchor,kodyCoachCard(topic)+anchor);
+ // Home already includes all chapters; no redundant journey button.
+ html=html.replace(/<button[^>]*data-action="nav" data-arg="path"[^>]*>[^<]*<\/button>/g,'');
+ return html;
+};home=kodyHome;
+const kodyOldGoNoJourney=go;
+go=function(tab){return kodyOldGoNoJourney(tab==='path'||tab==='interview'||tab==='review'?'home':tab);};
+// Add practical anti-patterns to original lesson concept pages and SDET topic screens.
+const kodyOldCtflTheory=kodyCtflTheoryUI;
+kodyCtflTheoryUI=function(l,page,review=false){const html=kodyOldCtflTheory(l,page,review);if(page!==1&&page!==5)return html;return html.replace('</div></div><footer class="kody-lesson-footer">',`${kodyCoachCard(l.title,'compact')}</div></div><footer class="kody-lesson-footer">`);};
+const kodyOldSdetStudy=kodySdetStudy;
+kodySdetStudy=function(id){const html=kodyOldSdetStudy(id),m=SDET_BY_ID[id];if(!m)return html;return html.replace('<div class="kody-learning-tips">',`${kodyCoachCard(m.title+' '+(m.items?.[kodySdetPage]?.name||''),'compact')}<div class="kody-learning-tips">`);};sdetStudy=kodySdetStudy;
+// Avoid the words "Excellent" in extra completion screens, while keeping success celebration.
+const kodyOldMilestone=kodyMilestoneMarkup;
+kodyMilestoneMarkup=function(){return kodyOldMilestone().replaceAll('BRILLIANT REASONING','STRONG REASONING');};
+// Core CTFL and SDET question banks, exam scoring, training state, progress storage, music, and icons remain unchanged.
+
+
+
+function kodyWhatsNewDone(){
+ kodyWhatsNewPage=0;
+ try{localStorage.setItem(KODY_WHATS_NEW_KEY,'done');}catch(e){}
+ render(true);
+}
+function kodyWhatsNewHtml(){
+ // Only one tutorial at a time: first-install welcome takes precedence.
+ if(!kodyWhatsNewPage || onboardingStep)return '';
+ const page=kodyWhatsNewPage;
+ const dots=[1,2,3].map(n=>`<span class="${n===page?'on':''}" aria-hidden="true"></span>`).join('');
+ const card=(heading,body)=>`<div class="kwn-detail"><span class="mark">✓</span><div><b>${heading}</b><p>${body}</p></div></div>`;
+ let title='',description='',symbol='',details='',note='',flow='';
+ if(page===1){
+  title='Your learning path, simplified';
+  description="The curriculum is now easier to explore without losing the step-by-step progression.";
+  symbol=SVG_ICONS.learn;
+  flow='<div class="kwn-flow"><span>Learn</span><span>Exams</span><span>Profile</span></div>';
+  details=card('Three centered tabs','Learn, Exams and Profile are easier to reach on your phone.')+
+          card('All chapters on Home','Expand each chapter to see all lessons. Completed lessons and the current step are available; future steps stay locked.')+
+          card('Distraction-free lessons','Use Back and Forward inside a lesson. Global navigation stays hidden until you finish or exit.');
+  note='You can explore the full curriculum without accidentally skipping required learning.';
+ }else if(page===2){
+  title='Recall your real mistakes';
+  description='On every app opening, Kody checks mistakes you have already made—not random or unseen questions.';
+  symbol=SVG_ICONS.practice;
+  details=card('Previously failed questions only','The opening review selects answers you got wrong earlier in CTFL, SDET or labs.')+
+          card('Useful context stays attached','Scenario details and explanations help you understand why an answer works.')+
+          card('Correct before you continue','Fix each recalled mistake to return to your study path. This review does not count as a completed lesson.');
+  note='No prior mistakes? You enter the learning path directly—there is no filler quiz.';
+ }else{
+  title='Learn from the feedback';
+  description='More meaningful practice feedback and stronger learning milestones help you improve real testing judgment.';
+  symbol=SVG_ICONS.exam;
+  details=card('Explanations, not just scores','Review correct reasoning, misconceptions and real-world testing anti-patterns.')+
+          card('Progress worth celebrating','Chapter milestones and learning streaks recognize completed lessons—not opening recall.')+
+          card('Choose your intensity','Normal = 1, Aggressive = 3, Hardcore = 5 new lessons per day to earn a daily streak.');
+  note='A useful QA habit: clarify risk and expected results before adding tests. More tests do not automatically mean better testing.';
+ }
+ return `<div class="kwn-backdrop" role="presentation"><section class="kwn-panel" role="dialog" aria-modal="true" aria-label="What's new in Kody Academy, slide ${page} of 3">
+  <div class="kwn-head"><button class="kwn-back" data-action="kodyWhatsNewPrev" ${page===1?'disabled':''} aria-label="Previous update slide">←</button><div class="kwn-dots" aria-label="Page ${page} of 3">${dots}</div><button class="kwn-skip" data-action="kodyWhatsNewSkip">Skip</button></div>
+  <div class="kwn-hero">${robot('small')}<div class="kwn-symbol">${symbol}</div></div>
+  <div class="kwn-label">Kody Academy · What's new · ${page}/3</div>
+  <h2 class="kwn-title">${title}</h2><p class="kwn-desc">${description}</p>${flow}
+  <div class="kwn-list">${details}</div>
+  <div class="kwn-note">${note}</div>
+  <div class="kwn-footer"><button class="kwn-next" data-action="${page===3?'kodyWhatsNewFinish':'kodyWhatsNewNext'}">${page===3?'Start studying':'Next'} →</button></div>
+ </section></div>`;
+}
+// These controls must be available even when the mandatory recall gate is active.
+const kodyBeforeReleaseWalkthroughAct=act;
+act=function(action,arg){
+ if(action==='kodyWhatsNewNext'){kodyWhatsNewPage=Math.min(3,kodyWhatsNewPage+1);play('slide');render(true);return;}
+ if(action==='kodyWhatsNewPrev'){kodyWhatsNewPage=Math.max(1,kodyWhatsNewPage-1);play('tap');render(true);return;}
+ if(action==='kodyWhatsNewSkip'||action==='kodyWhatsNewFinish'){play('correct');kodyWhatsNewDone();return;}
+ if(kodyWhatsNewPage===1||kodyWhatsNewPage===2||kodyWhatsNewPage===3){
+  // Do not let taps behind the update tutorial change lesson or recall state.
+  if(!onboardingStep)return;
+ }
+ kodyBeforeReleaseWalkthroughAct(action,arg);
+};
+
+
+// Focus screens such as mandatory opening recall have a specialized renderer.
+// Layer the release walkthrough above *both* that renderer and regular tabs.
+const kodyReleaseBeforeRender=render;
+render=function(scroll=false){
+ kodyReleaseBeforeRender(scroll);
+ const host=$('root');
+ if(!host)return;
+ if(onboardingStep && !host.querySelector('.onboard-backdrop')){
+   host.insertAdjacentHTML('beforeend',onboardingHtml());
+ }
+ if(kodyWhatsNewPage && !onboardingStep && !host.querySelector('.kwn-backdrop')){
+   host.insertAdjacentHTML('beforeend',kodyWhatsNewHtml());
+ }
+};
 
 kodyOpenDay();
 

@@ -1,5 +1,5 @@
-// Kody Academy PWA — v3 (offline-first app shell; update-aware navigations)
-const CACHE_NAME='kody-academy-open-recall-v3';
+// Kody Academy PWA — v4 (offline-first app shell; update-aware navigations)
+const CACHE_NAME='kody-academy-whats-new-v7';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/kody-192.png','./icons/kody-512.png','./icons/kody-maskable-512.png','./icons/kody-apple-180.png','./icons/kody-favicon-64.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('kody-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
