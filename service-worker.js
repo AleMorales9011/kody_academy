@@ -1,6 +1,6 @@
 // Kody Academy PWA — v4 (offline-first app shell; update-aware navigations)
-const CACHE_NAME='kody-academy-whats-new-v7';
-const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/kody-192.png','./icons/kody-512.png','./icons/kody-maskable-512.png','./icons/kody-apple-180.png','./icons/kody-favicon-64.png'];
+const CACHE_NAME='kody-story-mastery-v8';
+const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/kody-192.png','./icons/kody-512.png','./icons/kody-maskable-512.png','./icons/kody-apple-180.png','./icons/kody-favicon-64.png','./skins/kody-stage-1.webp','./skins/kody-stage-2.webp','./skins/kody-stage-3.webp','./skins/kody-stage-4.webp','./skins/kody-stage-5.webp','./skins/kody-stage-6.webp','./skins/kody-stage-7.webp','./skins/kody-stage-8.webp'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('kody-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',event=>{

@@ -1,19 +1,19 @@
-KODY ACADEMY — WHAT’S NEW RELEASE
+KODY ACADEMY — CONNECTED MASTERY + EVOLVING KODY SKINS
 
-Changes
-- Adds a three-page “What’s New” walkthrough after this update.
-- Shows once per browser installation when the user next opens the updated site.
-- Existing first-install onboarding remains unchanged and appears first for brand-new users.
-- After the release walkthrough, any mandatory recall of previously missed questions continues normally.
-- Preserves the course, streak modes, sound, feedback, centered three-tab navigation, and saved progress.
+Upload all files from this ZIP into your existing GitHub Pages repository ROOT.
+Keep the folder names "icons" and "skins" lowercase.
 
-Install on GitHub Pages
-1. Back up your progress from Profile before deploying.
-2. Extract this ZIP. Upload the contents of this directory to the root of your existing kody_academy repository (not a surrounding folder).
-3. Keep the icons folder spelled lowercase: icons/.
-4. Ensure index.html, manifest.webmanifest, and service-worker.js are at repository root.
-5. Commit and allow GitHub Pages to publish. Open the installed PWA again.
-6. View the three update slides, or use Skip. The walkthrough will not repeat on subsequent opens of this release.
+Changes:
+- The same 8 chapter groups visible on Learn/Home now control Kody skin unlocks.
+- Finish every lesson/module AND field lab in a chapter to trigger its level-up animation.
+- Completed chapters from existing saved progress automatically unlock matching outfits.
+- Profile includes an 8-outfit wardrobe; future outfits remain visually locked.
+- Home chapters and lessons explicitly connect previous concepts to upcoming concepts.
+- Kody's Field Notes appear only on Home; misconceptions remain in the answer feedback sheet.
+- The final, 8th outfit is the Jedi-inspired Kody.
 
-Do not clear Chrome's site data; that could erase progress.
-Note: The tour is tracked in localStorage per browser/site origin. It is distinct from the saved course progress.
+Progress uses the unchanged localStorage key: ctfl_quest_offline_v1.
+Export your progress JSON before uploading; do not clear browser site data.
+Update the same GitHub Pages URL to retain local storage origin.
+
+Browser notes: Reacting to downloads, the installed PWA may initially show cached assets. Close/reopen the installed app after GitHub Pages deploys. Do not remove site data.
