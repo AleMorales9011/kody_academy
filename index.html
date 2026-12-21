@@ -635,7 +635,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 .kody-first-term strong{display:block;margin-bottom:4px;color:#276c77}
 
 
-/* Kody Academy v1.1.2 — unified celebration direction and home polish */
+/* Kody Academy v1.1.3 — unified celebration direction and home polish */
 .kody-joy-screen{position:fixed;inset:0;z-index:2400;overflow:auto;overscroll-behavior:contain;background:radial-gradient(ellipse at 50% 25%,#ddffc5 0%,#f7fff5 46%,#f6fbfd 75%,#ffffff 100%);display:flex;justify-content:center;align-items:center;padding:max(24px,env(safe-area-inset-top)) 20px max(30px,env(safe-area-inset-bottom));color:#1b3326;isolation:isolate}
 .kody-joy-screen:before{content:"";position:absolute;z-index:-1;left:-45vw;right:-45vw;top:-18vh;height:72vh;background:repeating-conic-gradient(from 0deg at 50% 55%,transparent 0deg 14deg,#a8fa7029 15deg 21deg,transparent 22deg 36deg);animation:kodyJoyRotate 33s linear infinite;pointer-events:none}
 .kody-joy-main{width:min(100%,620px);margin:auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;min-height:calc(100dvh - 80px);justify-content:center}
@@ -666,7 +666,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 .kody-feedback-sheet .kody-sheet-continue{position:sticky;bottom:-14px;z-index:3}
 
 
-/* Kody Academy v1.1.2 — unified celebrations, wardrobe labels, and desktop logo fit */
+/* Kody Academy v1.1.3 — unified celebrations, wardrobe labels, and desktop logo fit */
 .brand{padding:14px 14px 10px;align-items:flex-start;gap:12px}
 .brand>div:last-child{min-width:0;display:flex;flex-direction:column;justify-content:center}
 .logo{width:54px;height:54px;flex:0 0 54px;overflow:visible;transform:none;border-radius:18px;background:linear-gradient(145deg,#f6fff0,#ffffff);border:1px solid #ddf0d4;box-shadow:0 10px 24px rgba(106,201,58,.16);padding:4px}
@@ -693,6 +693,24 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 .kody-joy-screen.goal .kody-joy-affirm{background:#f5ffeb;border-color:#d8f2c7;color:#42723f}
 @media(max-width:720px){.brand{padding:12px 10px}.brand small{max-width:none}.kody-joy-panel{padding:16px}.kody-joy-actions{width:100%}}
 
+
+/* v1.1.4: large, responsive mascot mastery card */
+.kody-mastery-showcase{display:grid;grid-template-columns:minmax(185px,44%) minmax(0,1fr);align-items:center;gap:12px;min-height:315px;padding:14px 22px 16px 4px;margin:22px 0 28px;border-radius:30px;border:1px solid #d5eecb;background:linear-gradient(125deg,#f6fff2 0%,#fff 58%,#eaffde 100%);box-shadow:0 11px 0 #e5f7dd,0 19px 34px rgba(74,146,57,.12);overflow:hidden;isolation:isolate}
+.kody-showcase-visual{position:relative;min-width:0;width:100%;height:100%;min-height:270px;display:grid;place-items:center;align-self:stretch}
+.kody-showcase-glow{position:absolute;width:100%;height:90%;background:radial-gradient(ellipse,#c4ff9785 0%,#e4ffcc40 47%,transparent 76%);filter:blur(4px);z-index:-1}
+.kody-showcase-visual img{display:block;width:100%;max-width:320px;height:100%;max-height:345px;object-fit:contain;filter:drop-shadow(0 18px 16px rgba(79,143,42,.24));animation:kodyFloat 3s ease-in-out infinite alternate}
+.kody-showcase-copy{min-width:0;padding:18px 0;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.kody-showcase-kicker{display:inline-flex;background:#e9ffd9;border:1px solid #c9efb8;border-radius:999px;padding:7px 12px;color:#398b27;font-size:11px;font-weight:1000;letter-spacing:.7px}
+.kody-showcase-copy h3{color:#193626;font-size:clamp(26px,3vw,38px);line-height:1.08;letter-spacing:-1px;font-weight:1000;margin:3px 0 0}
+.kody-showcase-copy>p{color:#57715f;font-size:clamp(13px,1.5vw,16px);line-height:1.58;margin:0}
+.kody-showcase-next{background:linear-gradient(110deg,#e3ffd5,#f2ffed);border:1px solid #ccefbf;border-radius:18px;padding:13px 15px;width:100%;margin-top:5px}
+.kody-showcase-next span{display:block;font-size:10px;font-weight:1000;letter-spacing:1.1px;color:#499533;margin-bottom:5px}
+.kody-showcase-next strong{display:block;color:#27552d;font-size:14px;line-height:1.45}
+.kody-showcase-progress{display:flex;justify-content:space-between;align-self:stretch;color:#65866a;font-size:12px;font-weight:800;margin-top:8px}
+.kody-showcase-copy>.progress{width:100%;height:9px}
+@media(max-width:720px){.kody-mastery-showcase{grid-template-columns:minmax(0,1fr);padding:12px 18px 22px;gap:0}.kody-showcase-visual{min-height:260px;height:clamp(260px,80vw,420px)}.kody-showcase-visual img{width:100%;max-width:360px;max-height:420px}.kody-showcase-copy{padding:0 0 6px;gap:11px}.kody-showcase-copy h3{font-size:32px}.kody-showcase-copy>p{font-size:15px}}
+@media(min-width:721px) and (max-width:1180px){.kody-mastery-showcase{grid-template-columns:minmax(155px,43%) minmax(0,1fr);gap:10px;padding-right:16px}.kody-showcase-copy h3{font-size:26px}.kody-showcase-next{padding:11px 12px}}
+@media(prefers-reduced-motion:reduce){.kody-showcase-visual img{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="64x64" href="icons/kody-favicon-64.png">
@@ -702,7 +720,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 <meta name="apple-mobile-web-app-title" content="Kody Academy">
 </head><body><div id="root"></div><script>
 /* KODY_RELEASE_BUILD_START - generated from version.json */
-const APP_RELEASE={"version":"1.1.2","releaseDate":"2026-12-21","releaseName":"Unified Celebrations & Wardrobe Labels","notes":[{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."},{"title":"Desktop home polish","detail":"The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."},{"title":"Skin names and levels","detail":"Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."},{"title":"Joyful milestones preserved","detail":"Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."}]};
+const APP_RELEASE={"version":"1.1.4","releaseDate":"2026-12-21","releaseName":"Mastery Showcase","notes":[{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."},{"title":"Desktop home polish","detail":"The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."},{"title":"Skin names and levels","detail":"Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."},{"title":"Joyful milestones preserved","detail":"Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."}]};
 /* KODY_RELEASE_BUILD_END */
 
 const CHAPTERS=[
@@ -1409,8 +1427,73 @@ kodyHome=function(){const base=kodyPrevHome();const start=base.indexOf('<div cla
  return base.slice(0,start)+kodyGoalUI()+kodyChapterAccordions()+base.slice(end);
 };home=kodyHome;
 const kodyPrevProfile=kodyProfile;
-kodyProfile=function(){let out=kodyStoryBeforeProfile();const earned=kodyFinishedStages();const currentLevel=Math.max(0,earned),currentLabel=earned?KODY_STAGE_STORY[earned-1].outfit:'Base Kody · Getting Started';const wardrobe=`<section class="kody-skin-panel"><h3>Kody's wardrobe</h3><p>${earned} of 8 chapter outfits unlocked. Complete the lessons and the final applied lab in each Home chapter to evolve Kody.</p><div class="kody-skin-card" style="margin-top:10px"><div><span class="kody-skin-level">Current look · LVL ${currentLevel}</span><b>ACTIVE SKIN</b><strong>${esc(currentLabel)}</strong><span class="kody-skin-meta">Every chapter unlocks a new full-body skin. The wardrobe below shows both the current mastery level and each look's chapter origin.</span></div></div><div class="kody-wardrobe">${KODY_STAGE_STORY.map((story,i)=>`<div class="kody-wardrobe-item ${i<earned?'':'locked'}" title="${esc(story.outfit)}"><img src="${KODY_SKIN_DATA[i]}" alt="${esc(story.outfit)}"><span class="skin-level">LVL ${i+1}</span><strong>${esc(kodySkinShortNameFromOutfit(story.outfit))}</strong><small>Chapter ${i+1} · ${esc(kodySkinPathNameFromOutfit(story.outfit))}</small><span class="status">${i<earned?'Unlocked':'Locked'}</span></div>`).join('')}</div></section>`;
- const anchor='<div class="section-heading"><h3>Unified learning progress';return out.includes(anchor)?out.replace(anchor,wardrobe+anchor):wardrobe+out;
+kodyProfile=function(){let base=kodyPrevProfile();const anchor='<div class="section-heading"><h3>Unified learning progress</h3>';
+ if(base.includes(anchor))base=base.replace(anchor,kodyGoalUI()+anchor);else base=kodyGoalUI()+base;return base;};profile=kodyProfile;
+
+function kodyLessonExit(){return `<button class="kody-lesson-exit" type="button" data-action="kodyLessonExit" aria-label="Leave lesson">×</button>`;}
+function kodyLessonProgress(current,total){return `<div class="kody-lesson-progress" aria-label="Screen ${current} of ${total}"><span style="width:${Math.max(2,Math.min(100,current/Math.max(1,total)*100))}%"></span></div>`;}
+function kodyCtflConcepts(l){return [
+ {label:'WHAT IT IS',title:'Understand the concept',text:l.what,tip:'Explain this term without looking at the definition.'},
+ {label:'WHY IT MATTERS',title:'Connect it to quality',text:l.why,tip:'What could go wrong if your team ignores this idea?'},
+ {label:'WHEN TO USE IT',title:'Choose the right moment',text:l.when,tip:'Imagine a real project: when would you apply this?'},
+ {label:'HOW IT WORKS',title:'Learn the process',text:l.how,tip:'Summarize the steps in your own words.'},
+ {label:'REAL-WORLD EXAMPLE',title:'Apply your knowledge',text:l.example,tip:'Can you create a different example?'},
+ {label:'COMMON EXAM TRAP',title:'Spot the distinction',text:l.trap,tip:'What tempting wrong answer would you reject?'}
+ ];}
+function kodyCtflTheoryUI(l,page,review=false){const concepts=kodyCtflConcepts(l),c=concepts[Math.min(Math.max(0,page),concepts.length-1)],n=concepts.length;
+ return `<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(page+1,n)}<span class="kody-lesson-counter">${page+1}/${n}</span></header><div class="kody-lesson-main"><div class="kody-lesson-caption">${review?'REVIEW · ':'CTFL · '} ${esc(l.title)}</div><div class="kody-lesson-visual">${robot('small')}</div><span class="kody-lesson-eyebrow">${page+1} · ${c.label}</span><h2>${esc(c.title)}</h2><p class="kody-lesson-text">${esc(c.text)}</p><div class="kody-lesson-hint">✦ ${esc(c.tip)}</div></div><footer class="kody-lesson-footer"><button class="kody-lesson-back" data-action="${review?'kodyReadPrev':'kodyTheoryPrev'}" ${page===0?'disabled':''}>← Back</button><button class="kody-lesson-next" data-action="${review?'kodyReadNext':'kodyTheoryNext'}">${page===n-1?(review?'Finish review':'Start questions'):'Skip / Forward'} →</button></footer></div>`;}
+const kodyPrevIntro=renderLessonIntro;
+renderLessonIntro=function(){if(session?.mode!=='lesson')return kodyPrevIntro();const l=LESSONS.find(x=>x.id===session.lid);if(!l)return kodyPrevIntro();return kodyCtflTheoryUI(l,session.lessonPage||0,false);};
+const kodyPrevSessionRender=renderSession;
+function kodyQuestionHeader(current,total){return `<header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(current,total)}<span class="kody-lesson-counter">${current}/${total}</span></header><div class="kody-question-nav"><button data-action="kodyQuestionBack">← Back</button><span>Answer to unlock the next question</span><button data-action="kodyQuestionForward" disabled>Forward →</button></div>`;}
+function kodyReadOnlyQuestion(q,ans,current,total,backAction,forwardAction){const correct=ans?.selected===q.answer;return `<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(current,total)}<span class="kody-lesson-counter">${current}/${total}</span></header><div class="kody-question-review"><div class="kody-lesson-eyebrow">REVIEWING AN ANSWER</div><h2>${esc(q.text)}</h2><div class="kody-review-options">${q.options.map((opt,i)=>`<div class="kody-review-choice ${i===q.answer?'right':i===ans?.selected?'wrong':''}">${String.fromCharCode(65+i)}. ${esc(opt)}${i===q.answer?' ✓':''}</div>`).join('')}</div><p><b>${correct?'Correct reasoning.':'Review the distinction.'}</b> ${esc(q.why)}</p><div class="kody-lesson-hint">${esc(q.wrong||'')}</div></div><footer class="kody-lesson-footer"><button class="kody-lesson-back" data-action="${backAction}">← Back</button><button class="kody-lesson-next" data-action="${forwardAction}">Forward →</button></footer></div>`;}
+renderSession=function(){if(session?.mode!=='lesson'||session.phase==='learn'||session.phase==='finish')return kodyPrevSessionRender();
+ if(Number.isInteger(session.historyAt)&&session.historyAt>=0){const q=session.items[session.historyAt],a=session.answerHistory?.[session.historyAt];return kodyReadOnlyQuestion(q,a,session.historyAt+1,session.items.length,'kodyHistoryBack','kodyHistoryNext');}
+ const html=kodyPrevSessionRender();return html.replace(/<div class="back-row">[\s\S]*?<\/div>/,kodyQuestionHeader(session.at+1,session.items.length));};
+const kodyPrevRead=kodyReadLesson;
+kodyReadLesson=function(id){const l=LESSONS.find(x=>x.id===id);return l?kodyCtflTheoryUI(l,kodyReadPage,true):kodyPrevRead(id);};
+const kodyPrevSdet=kodySdetStudy;
+kodySdetStudy=function(id){const m=SDET_BY_ID[id];if(!m)return kodyPrevSdet(id);
+ if(kodySdetPageId!==id){kodySdetPageId=id;kodySdetPage=0;}
+ const i=Math.min(kodySdetPage,m.items.length-1),topic=m.items[i],done=!!sdetState().completed[id];
+ return `<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(i+1,m.items.length)}<span class="kody-lesson-counter">${i+1}/${m.items.length}</span></header><div class="kody-lesson-main"><div class="kody-lesson-caption">${done?'COMPLETED · ':'SDET · '}${esc(m.title)}</div><div class="kody-lesson-visual">${robot('small')}</div><div class="kody-lesson-eyebrow">CONCEPT ${i+1} · ${esc(m.title)}</div><h2>${esc(topic.name)}</h2><p class="kody-lesson-text">${esc(topic.detail)}</p><div class="kody-lesson-hint"><b>QA SCENARIO</b><p>${esc(topic.scenario)}</p></div><div class="kody-learning-tips">Understand what it is, when you use it, and why it matters before continuing.</div></div><footer class="kody-lesson-footer"><button class="kody-lesson-back" data-action="kodyTopicPrev" ${i===0?'disabled':''}>← Back</button><button class="kody-lesson-next" data-action="kodyTopicNext">${i===m.items.length-1?(done?'Finish review':'Start checkpoint'):'Skip / Forward'} →</button></footer></div>`;};sdetStudy=kodySdetStudy;
+
+function kodySdetHeader(current,total){return `<header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(current,total)}<span class="kody-lesson-counter">${current}/${total}</span></header><div class="kody-question-nav"><button data-action="kodySdetQuestionBack">← Back</button><span>Finish the current checkpoint to move ahead</span><button disabled>Forward →</button></div>`;}
+const kodyPrevSdetQuestion=sdetQuestion;
+sdetQuestion=function(){if(sdetSession?.historyAt>=0){const ss=sdetSession,q=SDET_Q_BY_ID[ss.ids[ss.historyAt]],a=ss.answerHistory?.[ss.historyAt];return kodyReadOnlyQuestion({...q,options:q.opts,answer:q.correct},a,ss.historyAt+1,ss.ids.length,'kodySdetHistoryBack','kodySdetHistoryNext');}
+ const html=kodyPrevSdetQuestion();return html.replace(/<button class="sdet-topback"[\s\S]*?<\/button>/,kodySdetHeader((sdetSession?.at||0)+1,sdetSession?.ids?.length||1));};
+const kodyPrevLabView=kodyLabView;
+kodyLabView=function(){if(kodyLabSession?.historyAt>=0){const ss=kodyLabSession,q=KODY_LAB_BY_ID[ss.id].questions[ss.historyAt],a=ss.answerHistory?.[ss.historyAt];return kodyReadOnlyQuestion({...q,options:q.opts,answer:q.correct},a,ss.historyAt+1,KODY_LAB_BY_ID[ss.id].questions.length,'kodyLabHistoryBack','kodyLabHistoryNext');}
+ const html=kodyPrevLabView();if(!kodyLabSession)return html;
+ return html.replace('<div class="lesson-screen">',`<div class="lesson-screen kody-screen"><header class="kody-lesson-header">${kodyLessonExit()}${kodyLessonProgress(kodyLabSession.index+1,KODY_LAB_BY_ID[kodyLabSession.id].questions.length)}<span class="kody-lesson-counter">${kodyLabSession.index+1}/${KODY_LAB_BY_ID[kodyLabSession.id].questions.length}</span></header><div class="kody-question-nav"><button data-action="kodyLabQuestionBack">← Back</button><span>Decision must be checked to move forward</span><button disabled>Forward →</button></div>`);};
+
+function kodyFocusScreen(){return ['session','sdetStudy','sdetQuiz','sdetFinish','kodyRead','kodyLab','kodyLabDone','kodyDaily','kodyDailyDone'].includes(screen.type);}
+function kodyFeedbackMarkup(){const f=kodyAnswerSheet;if(!f)return '';
+ return `<div class="kody-sheet-scrim" role="presentation"><section class="kody-feedback-sheet ${f.correct?'success':'error'}" role="dialog" aria-modal="true" aria-label="Answer feedback"><div class="kody-sheet-handle"></div><div class="kody-sheet-hero">${robot('smol')}<div><div class="kody-sheet-tag">${f.correct?'✓ ANSWER CORRECT':'↺ LET’S LEARN FROM THIS'}</div><h2>${f.correct?'Excellent work!':'Almost there!'}</h2><p>${f.correct?'Your reasoning is getting stronger.': 'A missed answer is evidence for your next improvement.'}</p></div></div><div class="kody-sheet-answer"><b>Correct answer</b><p>${esc(f.answer)}</p><b>Why it works</b><p>${esc(f.explanation)}</p>${f.wrong?`<div class="kody-sheet-trap"><b>Remember</b><p>${esc(f.wrong)}</p></div>`:''}</div><button class="kody-sheet-continue" data-action="kodySheetContinue">${f.nextLabel||'Continue'} →</button></section></div>`;}
+function kodyMilestoneMarkup(){const m=kodyMilestone;if(!m)return '';
+ const isWarning=m.kind==='mistakes';return `<div class="kody-milestone" role="dialog" aria-modal="true" aria-label="Achievement"><div class="kody-milestone-inner"><div class="kody-milestone-spark">${isWarning?'✧':'✦'}</div><div class="kody-milestone-robot">${robot('small')}</div><span class="kody-lesson-eyebrow">${m.kicker||'KODY ACADEMY'}</span><h2>${esc(m.title)}</h2><p>${esc(m.description)}</p>${m.kind==='chapter'?`<div class="kody-milestone-award">★ Chapter badge earned ★</div>`:`<div class="kody-milestone-award">${isWarning?'Your next correct answer starts a new streak.':'Great momentum — keep understanding, not guessing.'}</div>`}<button data-action="kodyMilestoneDone" class="kody-sheet-continue">${m.kind==='chapter'?'See chapter results':'Continue learning'} →</button></div></div>`;}
+function kodyRecordCombo(right){const t=kodyState();t.combos||={correct:0,incorrect:0};if(right){t.combos.correct++;t.combos.incorrect=0;if(t.combos.correct%5===0)kodyQueuedMilestone={kind:'combo',title:`${t.combos.correct} correct in a row!`,kicker:'BRILLIANT REASONING',description:'You are recognizing the distinctions that matter. Keep applying them without hints.'};}
+ else {t.combos.incorrect++;t.combos.correct=0;if(t.combos.incorrect%5===0)kodyQueuedMilestone={kind:'mistakes',title:'Five mistakes. Five insights.',kicker:'KEEP GROWING',description:'These answers show exactly what to revisit. Understanding the explanations is progress.'};}save();}
+function kodyAnswerSnapshot(action){let q,selected,correct,answer,explanation,wrong,nextAction,nextLabel;
+ if(action==='checkAnswer'&&screen.type==='session'&&session?.phase==='question'&&!session.answered&&session.selected!==null){q=session.items[session.at];selected=session.selected;correct=q.answer;answer=q.options[correct];explanation=q.why;wrong=q.wrong;nextAction='nextQuestion';nextLabel=session.at===session.items.length-1?'See results':'Next question';session.answerHistory||={};session.answerHistory[session.at]={selected};}
+ else if(action==='sdetCheck'&&screen.type==='sdetQuiz'&&sdetSession&&!sdetSession.checked&&sdetSession.choice!==null){q=SDET_Q_BY_ID[sdetSession.ids[sdetSession.at]];selected=sdetSession.choice;correct=q.correct;answer=q.opts[correct];explanation=q.why;wrong=q.wrong;nextAction='sdetNext';nextLabel=sdetSession.at===sdetSession.ids.length-1?'See results':'Next question';sdetSession.answerHistory||={};sdetSession.answerHistory[sdetSession.at]={selected};}
+ else if(action==='kodyLabCheck'&&kodyLabSession&&!kodyLabSession.checked&&kodyLabSession.selected!==null){q=KODY_LAB_BY_ID[kodyLabSession.id].questions[kodyLabSession.index];selected=kodyLabSession.selected;correct=q.correct;answer=q.opts[correct];explanation=q.why;wrong='Connect the decision to the scenario evidence.';nextAction='kodyLabNext';nextLabel=kodyLabSession.index===KODY_LAB_BY_ID[kodyLabSession.id].questions.length-1?'Complete lab':'Next decision';kodyLabSession.answerHistory||={};kodyLabSession.answerHistory[kodyLabSession.index]={selected};}
+ else if(action==='kodyDailyCheck'&&p.daily?.state==='active'&&!p.daily.checked&&p.daily.selected!==null){q=kodyDailyPrompt(p.daily.queue[p.daily.index]);selected=p.daily.selected;correct=q.correct;answer=q.opts[correct];explanation=q.why;wrong=q.wrong;nextAction='kodyDailyNext';nextLabel=p.daily.index===p.daily.queue.length-1?'Finish recall':'Next question';}
+ else return null;
+ return {correct:selected===correct,answer:String(answer||''),explanation:String(explanation||''),wrong:String(wrong||''),nextAction,nextLabel};
+}
+
+// Require real recall mastery: wrong items return at the end of the opening quiz.
+// If the mistake bank is empty, review essential material from completed lessons.
+const kodyFailedOnlyCandidates=kodyDailyCandidates;
+kodyDailyCandidates=function(){const mistakes=kodyFailedOnlyCandidates();if(mistakes.length)return mistakes;
+ const pool=[];
+ for(const q of QUESTIONS){if(p.completed[q.l])pool.push({kind:'ctfl',id:q.id,priority:q.level==='K3'?0:1,due:p.stats[q.id]?.due||0,last:p.stats[q.id]?.last||0});}
+ for(const m of SDET_MODULES){if(!sdetState().completed[m.id])continue;for(const q of m.questions)pool.push({kind:'sdet',id:q.id,priority:q.level==='K3'?1:2,due:sdetState().stats[q.id]?.due||0,last:sdetState().stats[q.id]?.last||0});}
+ for(const lab of KODY_LABS){if(!kodyState().labs[lab.id])continue;for(let i=0;i<lab.questions.length;i++){const id=lab.id+':'+i,st=kodyState().labStats[id];pool.push({kind:'lab',id,priority:1,due:st?.due||0,last:st?.last||0});}}
+ pool.sort((a,b)=>a.priority-b.priority||a.last-b.last||a.id.localeCompare(b.id));
+ const position=(kodyState().essentialCursor||0)%Math.max(1,pool.length);
+ return Array.from({length:Math.min(5,pool.length)},(_,i)=>pool[(position+i)%pool.length]).map(q=>({kind:q.kind,id:q.id}));
 };
 const kodyPrevOpenDay=kodyOpenDay;
 kodyOpenDay=function(){const wasActive=p.daily?.state==='active',hasMistakes=kodyFailedOnlyCandidates().length>0;kodyPrevOpenDay();
@@ -1716,11 +1799,25 @@ function kodyChapterStories(){return KODY_STAGES.map((stage,index)=>{
  }).join('');}
 kodyChapterAccordions=function(){return `<div class="section-heading"><h3>All chapters</h3><span>One connected mastery journey</span></div><div class="kody-chapter-stack">${kodyChapterStories()}</div>`;};
 const kodyStoryPreviousHome=kodyHome;
+const KODY_SKIN_STORY=[
+ {name:'Curious Tester',description:'You are a Curious Tester. You are learning why software testing matters, how errors become defects, and how to recognize product risk before it reaches users.'},
+ {name:'Test Designer',description:'You are a Test Designer. You can explain why testing matters. Now you are learning to choose useful test cases, spot important boundaries, and avoid redundant checks.'},
+ {name:'QA Strategist',description:'You are a QA Strategist. You are learning how to prioritize risk, plan coverage, and use evidence to help teams decide what matters most.'},
+ {name:'Quality Investigator',description:'You are a Quality Investigator. You can reason about coverage and now investigate APIs, data, and contract failures below the user interface.'},
+ {name:'Automation Builder',description:'You are an Automation Builder. You are learning to automate reliable user journeys using strong assertions and maintainable page objects.'},
+ {name:'DevOps Collaborator',description:'You are a DevOps Collaborator. You are learning how to run dependable tests in pipelines, diagnose failures, and share trusted quality signals.'},
+ {name:'Risk Guardian',description:'You are a Risk Guardian. You are learning to identify security, AI, and non-functional risks that happy-path testing misses.'},
+ {name:'QA Jedi',description:'You are a QA Jedi. You can connect design, automation, data, and risk to make evidence-based release decisions.'}
+];
+function kodySkinShowcase(){
+ const completed=kodyFinishedStages(),displayIndex=Math.min(completed,7),now=KODY_SKIN_STORY[displayIndex],next=KODY_SKIN_STORY[Math.min(completed+1,7)],chapter=KODY_STAGES[Math.min(completed,7)];
+ const nextChapterName=chapter?chapter.name.replace(/^\d+\s*·\s*/,''):'your next chapter';
+ const upcoming=completed>=8?'All eight chapters complete. You have unlocked Kody’s final mastery look.':`Complete ${nextChapterName} to become a ${next.name}.`;
+ return `<section class="kody-mastery-showcase" aria-label="Kody’s current mastery skin"><div class="kody-showcase-visual"><div class="kody-showcase-glow"></div><img src="${KODY_SKIN_DATA[displayIndex]}" alt="Kody dressed as ${esc(now.name)}" loading="eager" draggable="false"></div><div class="kody-showcase-copy"><span class="kody-showcase-kicker">CURRENT KODY SKIN · LEVEL ${completed}</span><h3>${esc(now.name)}</h3><p>${esc(now.description)}</p><div class="kody-showcase-next"><span>YOUR NEXT EVOLUTION</span><strong>${esc(upcoming)}</strong></div><div class="kody-showcase-progress"><span>Mastery journey</span><b>${completed}/8 chapters</b></div>${progressBar(completed/8*100)}</div></section>`;
+}
 kodyHome=function(){let page=kodyStoryPreviousHome(),current=kodyCurrent();
  if(current){const story=kodyStoryCard(current);const mark='<div class="kody-overview">';const i=page.indexOf(mark);if(i>=0)page=page.slice(0,i)+story+page.slice(i);}
- const earned=kodyFinishedStages(),level=Math.max(0,earned),activeIndex=Math.min(Math.max(level-1,0),KODY_STAGE_STORY.length-1),story=KODY_STAGE_STORY[activeIndex],label=earned?story.outfit:'Base Kody · Getting Started';
- const skin=`<section class="kody-skin-card current-home-skin"><div><span class="kody-skin-level">Current Kody skin · LVL ${level}</span><b>${earned?'MASTERY LOOK UNLOCKED':'STARTER LOOK'}</b><strong>${esc(label)}</strong><span class="kody-skin-meta">${earned?'Kody now wears your latest unlocked mastery look. Finish the next chapter to level up the outfit.':'As you complete chapters, Kody evolves into more advanced mastery skins. Your next unlock comes from Chapter 1.'}</span></div></section>`;
- return page.replace('<div class="section-heading"><h3>Monthly study calendar',skin+'<div class="section-heading"><h3>Monthly study calendar');
+ return page.replace('<div class="section-heading"><h3>Monthly study calendar',kodySkinShowcase()+'<div class="section-heading"><h3>Monthly study calendar');
 };home=kodyHome;
 // Field notes live only on Home. Answer popups retain misconception feedback, not unrelated field notes.
 const kodyOriginalFieldNotes=kodyCoachCard;

@@ -1,0 +1,39 @@
+{
+  "version": "1.1.4",
+  "releaseDate": "2026-12-21",
+  "releaseName": "Mastery Showcase",
+  "notes": [
+    {
+      "title": "Larger current Kody skin card",
+      "detail": "Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."
+    },
+    {
+      "title": "Restored app startup",
+      "detail": "Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."
+    },
+    {
+      "title": "Complete PWA assets",
+      "detail": "Restored icons, skins, manifest, and offline service worker into the release package."
+    },
+    {
+      "title": "Unified finish experiences",
+      "detail": "The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."
+    },
+    {
+      "title": "Concepts Connected refresh",
+      "detail": "Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."
+    },
+    {
+      "title": "Desktop home polish",
+      "detail": "The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."
+    },
+    {
+      "title": "Skin names and levels",
+      "detail": "Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."
+    },
+    {
+      "title": "Joyful milestones preserved",
+      "detail": "Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."
+    }
+  ]
+}

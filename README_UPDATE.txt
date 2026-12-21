@@ -1,19 +1,15 @@
-KODY ACADEMY — CONNECTED MASTERY + EVOLVING KODY SKINS
+Kody Academy v1.1.0 — Stories and Hands-on Mastery
 
-Upload all files from this ZIP into your existing GitHub Pages repository ROOT.
-Keep the folder names "icons" and "skins" lowercase.
+Upload all files and folders, including /skins and /icons, to the same GitHub Pages repository.
 
-Changes:
-- The same 8 chapter groups visible on Learn/Home now control Kody skin unlocks.
-- Finish every lesson/module AND field lab in a chapter to trigger its level-up animation.
-- Completed chapters from existing saved progress automatically unlock matching outfits.
-- Profile includes an 8-outfit wardrobe; future outfits remain visually locked.
-- Home chapters and lessons explicitly connect previous concepts to upcoming concepts.
-- Kody's Field Notes appear only on Home; misconceptions remain in the answer feedback sheet.
-- The final, 8th outfit is the Jedi-inspired Kody.
+Export a JSON backup before updating. Do not clear site data.
 
-Progress uses the unchanged localStorage key: ctfl_quest_offline_v1.
-Export your progress JSON before uploading; do not clear browser site data.
-Update the same GitHub Pages URL to retain local storage origin.
+Opening recall still uses previously failed questions only.
 
-Browser notes: Reacting to downloads, the installed PWA may initially show cached assets. Close/reopen the installed app after GitHub Pages deploys. Do not remove site data.
+16 OOP lessons have replaced the former single OOP track step; past completed OOP module progress is migrated.
+
+SQL builder: 5 required query-construction tasks before the SQL checkpoint.
+
+Historical stories are skippable and appear on first arrival at the middle of a chapter. They cite documented incidents.
+
+Daily finish date assumes pace is maintained and excludes variable lab/review time.
