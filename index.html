@@ -755,7 +755,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 <meta name="apple-mobile-web-app-title" content="Kody Academy">
 </head><body><div id="root"></div><script>
 /* KODY_RELEASE_BUILD_START - generated from version.json */
-const APP_RELEASE={"version":"1.1.6","releaseDate":"2026-12-22","releaseName":"History Story & Navigation Reliability","notes":[{"title":"History stories are now full-screen and recoverable","detail":"Chapter stories open in a dedicated view with visible Skip and Continue buttons, and can be replayed from any chapter."},{"title":"Equivalence Partitioning lesson reliability","detail":"Strengthened the Chapter 2 history-story to lesson handoff and recovery into its six lesson screens."},{"title":"Study session history","detail":"A separate on-device activity journal records completed CTFL, SDET and lab sessions, plus recall and exam sessions."},{"title":"Streak recovery","detail":"Review dated study records and restore completed lessons from the separate activity journal when progress records are missing."},{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."}]};
+const APP_RELEASE={"version":"1.1.7","releaseDate":"2026-12-24","releaseName":"Android Widgets Companion Sync","notes":[{"title":"Android home-screen widgets","detail":"Profile now offers a one-tap share action to sync dated study activity, streak, daily goal and XP with the native Kody Widgets companion (installed separately)."},{"title":"Private, user-controlled sync","detail":"The widget snapshot uses Android Share; no cloud account required. Tap Sync after studying to refresh widget data."},{"title":"Stable chapter history interstitials","detail":"A dedicated full-screen story prevents invisible overlays from trapping controls and adds replay per chapter."},{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."},{"title":"Desktop home polish","detail":"The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."},{"title":"Skin names and levels","detail":"Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."},{"title":"Joyful milestones preserved","detail":"Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."}]};
 /* KODY_RELEASE_BUILD_END */
 
 const CHAPTERS=[
@@ -2238,6 +2238,26 @@ document.addEventListener('change',function(e){if(e.target?.id==='importFile'){t
 // Migrate any existing dated completions into the separate journal, without changing XP or streak.
 kodyJournalCommit();
 
+
+
+/* Kody Android companion sync: explicit user-initiated, private, no server. */
+function kodyWidgetSnapshot(){
+ const perDate={};const dateOf=value=>{const n=Number(value);if(!Number.isFinite(n)||n<1e12)return null;return dayKey(new Date(n));};
+ for(const collection of [p.completed||{},sdetState().completed||{}])for(const value of Object.values(collection)){const d=dateOf(value);if(d)perDate[d]=(perDate[d]||0)+1;}
+ const active=new Set(Object.entries(p.dayMap||{}).filter(([,v])=>Number(v)>0).map(([k])=>k));
+ Object.keys(perDate).forEach(d=>active.add(d));
+ return {format:'kody-widgets-v1',xp:Math.max(0,Number(p.xp)||0),today:kodyCountLessons(),goal:kodyGoalTarget(),streak:kodyLessonStreak(),dayCounts:perDate,activeDays:[...active].slice(-400),exportedAt:new Date().toISOString()};
+}
+async function kodyShareWidgetSnapshot(){
+ const snapshot=JSON.stringify(kodyWidgetSnapshot());
+ if(navigator.share){try{await navigator.share({title:'Kody Widgets sync',text:snapshot});return;}catch(e){if(e.name==='AbortError')return;}}
+ if(navigator.clipboard?.writeText){try{await navigator.clipboard.writeText(snapshot);notify('Snapshot copied. Open Kody Widgets and import via Android Share.');return;}catch(e){}}
+ notify('Sharing is not available here. Use Android Chrome or import a JSON backup in the companion.');
+}
+const kodyAndroidWidgetsBeforeAct=act;
+act=function(action,arg){if(action==='kodySyncWidgets'){kodyShareWidgetSnapshot();return;}return kodyAndroidWidgetsBeforeAct(action,arg);};
+const kodyAndroidWidgetsBeforeProfile=profile;
+profile=function(){const page=kodyAndroidWidgetsBeforeProfile();const widgetCard=`<section class="kody-skin-panel" aria-label="Android home screen widgets"><h3>Android home-screen widgets</h3><p>Sync your actual study calendar, daily lesson goal, streak and XP to the Kody Widgets companion. No server or account required.</p><button class="kody-history-btn primary" data-action="kodySyncWidgets">Sync Android widgets ↗</button><p style="font-size:12px;line-height:1.5;color:#66806b;margin-top:12px">Android: tap Sync, choose <strong>Kody Widgets</strong> in the Share sheet. Sync again after studying to refresh your widgets. Chrome cannot update them silently.</p></section>`;const where='<section class="kody-release-about"';return page.includes(where)?page.replace(where,widgetCard+where):widgetCard+page;};
 
 kodyOpenDay();
 

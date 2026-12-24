@@ -1,7 +1,15 @@
-# Kody Academy v1.1.6 — History Story & Navigation Reliability
+# Kody Academy — Change Log
 
-- Fixed potential invisible history-overlay lock at the midpoint of chapters, including Equivalence Partitioning.
-- Story uses a dedicated full-screen view; learners can skip or proceed into the original lesson.
-- Added a replay button inside all eight expanded Home chapters, even after a story was previously dismissed.
-- Updated offline cache and centralized version metadata.
-- Preserved local progress, activity journal, all skins, lesson progress and recall.
+## v1.1.7 — Android Widgets Companion Sync (2026-12-24)
+
+- **Android home-screen widgets:** Profile now offers a one-tap share action to sync dated study activity, streak, daily goal and XP with the native Kody Widgets companion (installed separately).
+- **Private, user-controlled sync:** The widget snapshot uses Android Share; no cloud account required. Tap Sync after studying to refresh widget data.
+- **Stable chapter history interstitials:** A dedicated full-screen story prevents invisible overlays from trapping controls and adds replay per chapter.
+- **Larger current Kody skin card:** Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress.
+- **Restored app startup:** Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally.
+- **Complete PWA assets:** Restored icons, skins, manifest, and offline service worker into the release package.
+- **Unified finish experiences:** The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows.
+- **Concepts Connected refresh:** Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries.
+- **Desktop home polish:** The Kody Academy brand area on desktop has more room, so the logo and label no longer clip.
+- **Skin names and levels:** Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow.
+- **Joyful milestones preserved:** Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place.

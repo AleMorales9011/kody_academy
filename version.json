@@ -1,8 +1,16 @@
 {
-  "version": "1.1.6",
-  "releaseDate": "2026-12-22",
-  "releaseName": "History Story & Navigation Reliability",
+  "version": "1.1.7",
+  "releaseDate": "2026-12-24",
+  "releaseName": "Android Widgets Companion Sync",
   "notes": [
+    {
+      "title": "Android home-screen widgets",
+      "detail": "Profile now offers a one-tap share action to sync dated study activity, streak, daily goal and XP with the native Kody Widgets companion (installed separately)."
+    },
+    {
+      "title": "Private, user-controlled sync",
+      "detail": "The widget snapshot uses Android Share; no cloud account required. Tap Sync after studying to refresh widget data."
+    },
     {
       "title": "Stable chapter history interstitials",
       "detail": "A dedicated full-screen story prevents invisible overlays from trapping controls and adds replay per chapter."
