@@ -23,13 +23,18 @@ class StreakProvider:BaseWidget()
 class QuoteProvider:BaseWidget()
 object Widgets {
  private val quotes=arrayOf(
-  "A passing test matters only when it checks the right risk.",
-  "A flaky test is a signal to improve the test, not ignore the failure.",
-  "Know what can go wrong before you decide what to test.",
-  "Strong QA means evidence, not the largest possible test count.",
-  "Reliable software comes from clear expectations and observable results.",
-  "A good bug report makes the next engineering decision easier.",
-  "Automate stable critical paths before chasing edge-case volume."
+  "Small steps, repeated daily, create remarkable progress.",
+  "Consistency beats intensity. Show up again today.",
+  "You do not need to be perfect. Just keep learning.",
+  "Your future skills are built one session at a time.",
+  "Every page you study brings your goal closer.",
+  "Motivation begins the journey. Habits keep it moving.",
+  "One focused lesson today is progress worth making.",
+  "Be proud of your effort, then build on it tomorrow.",
+  "You are closer than you were yesterday.",
+  "Make time for the person you are becoming.",
+  "A little progress is still progress.",
+  "Study with purpose. Rest without guilt. Return tomorrow."
  )
  private fun openKody(ctx:Context):PendingIntent {
   val i=Intent(Intent.ACTION_VIEW,Uri.parse("https://alemorales9011.github.io/kody_academy/"))
@@ -40,7 +45,7 @@ object Widgets {
   val layout=when(cls){WidgetProvider::class.java->R.layout.widget_calendar;GoalProvider::class.java->R.layout.widget_goal;StreakProvider::class.java->R.layout.widget_streak;else->R.layout.widget_quote}
   val v=RemoteViews(ctx.packageName,layout)
   when(cls){
-   GoalProvider::class.java->{v.setTextViewText(R.id.value,if(s==null)"— / —" else "${s.today} / ${s.goal}");v.setTextViewText(R.id.caption,"Lessons today") ;v.setTextViewText(R.id.foot,if(s==null)"Sync from Kody Profile" else "Last sync ${s.syncedAt}")}
+   GoalProvider::class.java->{v.setTextViewText(R.id.value,if(s==null)"— / —" else "${s.today} / ${s.goal}");v.setTextViewText(R.id.caption,"Lessons today") ;v.setTextViewText(R.id.foot,if(s==null)"Sync in Kody Profile" else "Updated from Kody")}
    StreakProvider::class.java->{v.setTextViewText(R.id.value,if(s==null)"— days" else "${s.streak} days");v.setTextViewText(R.id.foot,if(s==null)"Sync from Kody Profile" else "Keep learning")}
    QuoteProvider::class.java->{val cal=Calendar.getInstance();v.setTextViewText(R.id.quote,quotes[cal.get(Calendar.DAY_OF_YEAR)%quotes.size])}
    WidgetProvider::class.java->{
