@@ -1,8 +1,12 @@
 {
-  "version": "1.1.4",
-  "releaseDate": "2026-12-21",
-  "releaseName": "Mastery Showcase",
+  "version": "1.1.6",
+  "releaseDate": "2026-12-22",
+  "releaseName": "History Story & Navigation Reliability",
   "notes": [
+    {
+      "title": "Stable chapter history interstitials",
+      "detail": "A dedicated full-screen story prevents invisible overlays from trapping controls and adds replay per chapter."
+    },
     {
       "title": "Larger current Kody skin card",
       "detail": "Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."

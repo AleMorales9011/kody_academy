@@ -711,6 +711,41 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 @media(max-width:720px){.kody-mastery-showcase{grid-template-columns:minmax(0,1fr);padding:12px 18px 22px;gap:0}.kody-showcase-visual{min-height:260px;height:clamp(260px,80vw,420px)}.kody-showcase-visual img{width:100%;max-width:360px;max-height:420px}.kody-showcase-copy{padding:0 0 6px;gap:11px}.kody-showcase-copy h3{font-size:32px}.kody-showcase-copy>p{font-size:15px}}
 @media(min-width:721px) and (max-width:1180px){.kody-mastery-showcase{grid-template-columns:minmax(155px,43%) minmax(0,1fr);gap:10px;padding-right:16px}.kody-showcase-copy h3{font-size:26px}.kody-showcase-next{padding:11px 12px}}
 @media(prefers-reduced-motion:reduce){.kody-showcase-visual img{animation:none}}
+
+/* Kody Academy 1.1.5: trustworthy dated activity and repairable study progress */
+.kody-history{margin:18px 0 24px;padding:20px;border-radius:25px;background:linear-gradient(155deg,#f6fff0,#fff);border:1px solid #d8edcd;box-shadow:0 10px 26px #74ad5b16}
+.kody-history-head{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.kody-history-head h3{margin:0;font-size:22px;color:#1b4025}
+.kody-history-head p{font-size:13px;color:#678169;margin:4px 0 0;line-height:1.45}
+.kody-history-count{display:inline-flex;padding:9px 12px;border-radius:15px;background:#e2fbd2;color:#2e8624;font-weight:950}
+.kody-history-actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+.kody-history-btn{appearance:none;border:1px solid #bfdfad;background:#efffe5;color:#316b28;padding:11px 15px;border-radius:15px;font-weight:900;cursor:pointer}
+.kody-history-btn.primary{background:linear-gradient(#a1fa3e,#68e10e);color:#153923;border-color:#7edb3e;box-shadow:0 4px 0 #53b525}
+.kody-history-btn:disabled{opacity:.45}
+.kody-history-alert{background:#fff9e6;border:1px solid #ecdca1;border-radius:15px;color:#796124;padding:14px;margin:12px 0;font-size:13px;line-height:1.5}
+.kody-history-list{display:grid;gap:9px;max-height:440px;overflow:auto;scrollbar-width:thin;padding-right:4px}
+.kody-history-item{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px;border-radius:16px;background:white;border:1px solid #e5f0df}
+.kody-history-item b{display:block;color:#294a32;font-size:13px;overflow-wrap:anywhere}
+.kody-history-item small{display:block;color:#7d8b7e;font-size:11px;margin-top:4px}
+.kody-history-item .kind{white-space:nowrap;color:#408c26;font-size:10px;letter-spacing:.35px;font-weight:950;padding:5px 8px;border-radius:30px;background:#efffe8;text-transform:uppercase}
+.kody-history-note{font-size:12px;color:#718478;line-height:1.5;margin:12px 0 0}
+@media(max-width:430px){.kody-history{padding:15px;margin:15px 0}.kody-history-item{padding:10px}.kody-history-head h3{font-size:20px}}
+
+/* v1.1.6: safe full-screen teaching flows (particularly Android Chrome custom tabs). */
+.kody-modal-only{position:fixed;inset:0;z-index:99990;display:block;width:100%;height:100dvh;overflow:hidden;background:#f7fff3}
+.kody-modal-only .kody-tale-veil{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 24%,#e4ffc9,#fafff5 66%);backdrop-filter:none;padding:max(14px,env(safe-area-inset-top)) 12px max(14px,env(safe-area-inset-bottom))}
+.kody-modal-only .kody-tale{width:min(100%,540px);max-height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;box-shadow:0 18px 65px #34752b27;border:1px solid #d7edce;border-radius:29px;background:linear-gradient(145deg,#ffffff,#f6fff0);padding:clamp(15px,3vw,25px)}
+.kody-modal-only .kody-history-gate .kody-tale{display:flex;flex-direction:column;align-items:stretch;gap:2px}
+.kody-modal-only .kody-history-gate .kody-tale-figure{height:clamp(110px,24dvh,205px);min-height:110px;margin:0 auto 5px}
+.kody-modal-only .kody-history-gate .kody-tale-figure .mascot{height:100%!important;width:min(60vw,215px)!important}
+.kody-modal-only .kody-history-gate .kody-tale h2{font-size:clamp(24px,6vw,36px);margin:7px 0}
+.kody-modal-only .kody-history-gate .kody-tale p{font-size:clamp(14px,3.7vw,17px);line-height:1.48;margin:7px 0}
+.kody-modal-only .kody-history-gate .kody-tale-insight{margin:8px 0;padding:12px 14px}
+.kody-modal-only .kody-history-gate .kody-tale-steps{margin:10px 0}
+.kody-modal-only .kody-history-gate .kody-tale-primary{margin-top:8px;min-height:52px;flex-shrink:0}
+.kody-replay-story{display:block;width:100%;margin:12px 0 4px;border:1px solid #bceba3;border-radius:15px;padding:13px 14px;background:#e9ffdd;color:#28751c;font-size:13px;line-height:1.35;font-weight:900;text-align:center;box-shadow:0 4px 0 #d5f0c6;cursor:pointer}
+@media(max-height:650px){.kody-modal-only .kody-history-gate .kody-tale-figure{height:100px;min-height:100px}.kody-modal-only .kody-tale{padding:12px 16px}.kody-modal-only .kody-history-gate .kody-tale h2{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.kody-modal-only .kody-tale{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="64x64" href="icons/kody-favicon-64.png">
@@ -720,7 +755,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 <meta name="apple-mobile-web-app-title" content="Kody Academy">
 </head><body><div id="root"></div><script>
 /* KODY_RELEASE_BUILD_START - generated from version.json */
-const APP_RELEASE={"version":"1.1.4","releaseDate":"2026-12-21","releaseName":"Mastery Showcase","notes":[{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."},{"title":"Desktop home polish","detail":"The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."},{"title":"Skin names and levels","detail":"Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."},{"title":"Joyful milestones preserved","detail":"Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."}]};
+const APP_RELEASE={"version":"1.1.6","releaseDate":"2026-12-22","releaseName":"History Story & Navigation Reliability","notes":[{"title":"History stories are now full-screen and recoverable","detail":"Chapter stories open in a dedicated view with visible Skip and Continue buttons, and can be replayed from any chapter."},{"title":"Equivalence Partitioning lesson reliability","detail":"Strengthened the Chapter 2 history-story to lesson handoff and recovery into its six lesson screens."},{"title":"Study session history","detail":"A separate on-device activity journal records completed CTFL, SDET and lab sessions, plus recall and exam sessions."},{"title":"Streak recovery","detail":"Review dated study records and restore completed lessons from the separate activity journal when progress records are missing."},{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."}]};
 /* KODY_RELEASE_BUILD_END */
 
 const CHAPTERS=[
@@ -1795,7 +1830,7 @@ function kodyStoryCard(step,kind='home'){
 }
 function kodyChapterStories(){return KODY_STAGES.map((stage,index)=>{
  const story=kodyStoryOfStage(index),first=KODY_TRACK.findIndex(x=>x.stageIndex===index),steps=KODY_TRACK.slice(first,first+stage.items.length),finished=steps.filter(kodyComplete).length,open=kodyUIExpanded.has(index),earned=kodyFinishedStages()>=index+1;
- return `<section class="kody-chapter"><button class="kody-chapter-toggle" type="button" data-action="kodyToggleStage" data-arg="${index}" aria-expanded="${open}" aria-controls="kody-stage-${index}"><span class="kody-chapter-number">${String(index+1).padStart(2,'0')}</span><span class="kody-chapter-name"><small>CHAPTER ${index+1} · ${finished}/${steps.length} COMPLETE ${earned?'· OUTFIT UNLOCKED':''}</small><strong>${esc(stage.name.replace(/^\d+\s*·\s*/,''))}</strong><em>${esc(stage.sub)}</em></span><span class="kody-chapter-chevron ${open?'open':''}">⌄</span></button>${open?`<div id="kody-stage-${index}" class="kody-chapter-items"><div class="kody-chapter-story"><p><strong>Why this chapter:</strong> ${esc(story.why)}</p><p><strong>Now you will:</strong> ${esc(story.now)}</p><p><strong>Then:</strong> ${esc(story.after)}</p><div class="kody-skin-hint">${earned?'✓ Unlocked: ':'Unlock outfit: '}${esc(story.outfit)}</div></div>${steps.map((s,j)=>kodyStepCard(s,first+j)).join('')}</div>`:''}</section>`;
+ return `<section class="kody-chapter"><button class="kody-chapter-toggle" type="button" data-action="kodyToggleStage" data-arg="${index}" aria-expanded="${open}" aria-controls="kody-stage-${index}"><span class="kody-chapter-number">${String(index+1).padStart(2,'0')}</span><span class="kody-chapter-name"><small>CHAPTER ${index+1} · ${finished}/${steps.length} COMPLETE ${earned?'· OUTFIT UNLOCKED':''}</small><strong>${esc(stage.name.replace(/^\d+\s*·\s*/,''))}</strong><em>${esc(stage.sub)}</em></span><span class="kody-chapter-chevron ${open?'open':''}">⌄</span></button>${open?`<div id="kody-stage-${index}" class="kody-chapter-items"><div class="kody-chapter-story"><p><strong>Why this chapter:</strong> ${esc(story.why)}</p><p><strong>Now you will:</strong> ${esc(story.now)}</p><p><strong>Then:</strong> ${esc(story.after)}</p><div class="kody-skin-hint">${earned?'✓ Unlocked: ':'Unlock outfit: '}${esc(story.outfit)}</div><button type="button" class="kody-replay-story" data-action="kodyReplayStory" data-arg="${index}">✦ Hear the real testing story for this chapter →</button></div>${steps.map((s,j)=>kodyStepCard(s,first+j)).join('')}</div>`:''}</section>`;
  }).join('');}
 kodyChapterAccordions=function(){return `<div class="section-heading"><h3>All chapters</h3><span>One connected mastery journey</span></div><div class="kody-chapter-stack">${kodyChapterStories()}</div>`;};
 const kodyStoryPreviousHome=kodyHome;
@@ -1915,14 +1950,25 @@ const KODY_REAL_CASES=[
 const KODY_STAGE_HISTORY=[0,1,2,3,4,2,5,0];
 let kodyTale=null,kodyTalePending=null,kodyGoalCelebration=false;
 function kodyTaleOverlay(){if(!kodyTale)return '';
- const d=KODY_REAL_CASES[KODY_STAGE_HISTORY[kodyTale.stage]],slide=kodyTale.slide,pre=slide===0;
- return `<div class="kody-tale-veil"><section class="kody-tale" role="dialog" aria-modal="true" aria-label="Testing history, slide ${slide+1} of 4"><div class="kody-tale-top"><span>HISTORY BEHIND CHAPTER ${kodyTale.stage+1}</span><button class="kody-tale-skip" data-action="kodyTaleSkip">Skip story</button></div>
+ const d=KODY_REAL_CASES[KODY_STAGE_HISTORY[kodyTale.stage]];
+ if(!d){kodyTale=null;kodyTalePending=null;return '<div class="kody-tale-veil"><button class="kody-tale-primary" data-action="kodyBackHome">Return to Home</button></div>';}
+ const slide=Math.max(0,Math.min(3,Number(kodyTale.slide)||0)),pre=slide===0;
+ return `<div class="kody-tale-veil kody-history-gate"><section class="kody-tale" role="dialog" aria-modal="true" aria-label="Testing history, slide ${slide+1} of 4"><div class="kody-tale-top"><span>HISTORY BEHIND CHAPTER ${kodyTale.stage+1}</span><button class="kody-tale-skip" data-action="kodyTaleSkip">Skip and start lesson →</button></div>
  <div class="kody-tale-figure">${robot('small')}</div>
  ${pre?`<h2>Pssst... quick testing story?</h2><p>Would you like to hear what happened when software quality became a real-world problem?</p><div class="kody-tale-insight">${esc(d.title)}</div>`:
  `<small style="color:#348b27;font-weight:950">${esc(d.year)}</small><h2>${slide===1?esc(d.title):slide===2?'What went wrong?':'What can you learn?'}</h2><p>${esc(d.steps[slide-1])}</p>${slide===3?`<div class="kody-tale-insight"><strong>Bring this into your chapter:</strong> ${esc(d.lesson)}</div>`:''}<small class="kody-tale-source">Verified case: <a target="_blank" rel="noopener noreferrer" href="${d.source}">${esc(d.year.split(' · ')[1])} — primary account</a></small>`}
  <div class="kody-tale-steps">${[0,1,2,3].map(i=>`<span class="${i===slide?'active':''}"></span>`).join('')}</div><button class="kody-tale-primary" data-action="${slide===3?'kodyTaleDone':'kodyTaleNext'}">${pre?'Tell me the story':slide===3?'Back to learning':'Continue'} →</button></section></div>`;
 }
-function kodyTaleFinish(){const st=kodyState();st.storiesSeen||={};if(kodyTale)st.storiesSeen[kodyTale.stage]=true;kodyTale=null;save();const next=kodyTalePending;kodyTalePending=null;render();if(next)kodyV110OriginalAct('kodyStep',next);}
+function kodyTaleFinish(){
+ const st=kodyState();st.storiesSeen||={};if(kodyTale)st.storiesSeen[kodyTale.stage]=true;
+ const pending=kodyTalePending;kodyTale=null;kodyTalePending=null;save();
+ // The lesson launch is a direct call; it must not be re-intercepted by the story gate.
+ const idx=pending===null||pending===undefined?-1:Number(pending);
+ if(idx>=0&&KODY_TRACK[idx]&&kodyCanOpen(KODY_TRACK[idx].kind,KODY_TRACK[idx].id)){
+  try{kodyStepOpen(idx);return;}catch(error){console.error('Kody story-to-lesson recovery',error);}
+ }
+ screen={type:'tab',tab:'home'};render(true);
+}
 function kodyGoalEstimate(mode=kodyGoalTarget()){
  const remaining=KODY_TRACK.filter(step=>(step.kind==='ctfl'||step.kind==='sdet')&&!kodyComplete(step)).length;
  const estimatedDays=Math.ceil(remaining/mode);const target=new Date();target.setDate(target.getDate()+estimatedDays);
@@ -2055,6 +2101,11 @@ kodySdetStudy=function(id){let out=kodyV110BeforeTerms(id);const m=SDET_BY_ID[id
 
 const kodyV110OriginalAct=act;
 act=function(action,arg){
+ if(action==='kodyReplayStory'){
+  const stage=Number(arg);
+  if(!Number.isInteger(stage)||stage<0||stage>=KODY_STAGES.length)return;
+  kodyTale={stage,slide:0};kodyTalePending=null;play('slide');render(true);return;
+ }
  if(action==='kodyTaleNext'){kodyTale.slide=Math.min(3,kodyTale.slide+1);play('slide');render();return;}
  if(action==='kodyTaleSkip'||action==='kodyTaleDone'){play('tap');kodyTaleFinish();return;}
  if(action==='kodyGoalClose'){kodyGoalCelebration=false;render();return;}
@@ -2087,10 +2138,14 @@ act=function(action,arg){
  return result;
 };
 const kodyV110OriginalRender=render;
-render=function(scroll=false){kodyV110OriginalRender(scroll);const root=$('root');if(!root)return;
- if(kodyTale)root.insertAdjacentHTML('beforeend',kodyTaleOverlay());
- else if(kodyGoalCelebration)root.insertAdjacentHTML('beforeend',kodyGoalOverlay());
- else if(kodySqlSession)root.insertAdjacentHTML('beforeend',kodySqlView());
+render=function(scroll=false){
+ const root=$('root');if(!root)return;
+ // Critical: blocking teaching surfaces render INSTEAD of Home, not on top of it.
+ // This avoids an invisible overlay trapping all taps on some Android browsers.
+ if(kodyTale){root.innerHTML=`<main class="kody-modal-only" id="kody-story-root">${kodyTaleOverlay()}</main>`;if(scroll)window.scrollTo(0,0);return;}
+ if(kodySqlSession){root.innerHTML=`<main class="kody-modal-only" id="kody-sql-root">${kodySqlView()}</main>`;if(scroll)window.scrollTo(0,0);return;}
+ if(kodyGoalCelebration){root.innerHTML=`<main class="kody-modal-only" id="kody-goal-root">${kodyGoalOverlay()}</main>`;if(scroll)window.scrollTo(0,0);return;}
+ kodyV110OriginalRender(scroll);
 };
 /* KODY_V110_FEATURE_END */
 
@@ -2130,6 +2185,59 @@ kodyFeedbackMarkup=function(){
  const showMisconception=!!specific&&!KODY_111_GENERIC_MISCONCEPTION.test(specific);
  return `<div class="kody-sheet-scrim" role="presentation"><section class="kody-feedback-sheet ${f.correct?'success':'error'}" role="dialog" aria-modal="true" aria-label="Answer feedback"><div class="kody-sheet-handle"></div><div class="kody-sheet-hero"><div class="kody-sheet-tag">${f.correct?'✓ ANSWER CORRECT':'↺ ANSWER INCORRECT'}</div><h2>${f.correct?'Correct — +12 XP':'Not quite yet.'}</h2><p>${f.correct?'That decision is backed by evidence.':'Use this explanation to strengthen the distinction.'}</p></div><div class="kody-sheet-answer"><b>Correct answer</b><p>${esc(f.answer)}</p><b>Why it works</b><p>${esc(f.explanation)}</p>${showMisconception?`<div class="kody-sheet-trap"><b>Common misconception</b><p>${esc(specific)}</p></div>`:''}</div><button class="kody-sheet-continue" data-action="kodySheetContinue">${esc(f.nextLabel||'Continue')} →</button></section></div>`;
 };
+
+
+/* Verified completion journal: independent localStorage mirror, unchanged app progress key. */
+const KODY_ACTIVITY_KEY=STORAGE_KEY+'_activity_v1';
+const KODY_ACTIVITY_KIND={ctfl:'CTFL lesson',sdet:'SDET module',lab:'Applied lab',recall:'Opening recall',exam:'Mock exam'};
+let kodyHistoryExpanded=false,kodyRecoveryConfirm=false;
+function kodyJournalValid(e){return e&&typeof e.key==='string'&&e.key.length<160&&typeof e.kind==='string'&&KODY_ACTIVITY_KIND[e.kind]&&Number.isFinite(Number(e.at))&&Number(e.at)>1e12&&Number(e.at)<=Date.now()+864e5;}
+function kodyJournalRead(){try{const raw=JSON.parse(localStorage.getItem(KODY_ACTIVITY_KEY)||'[]');return Array.isArray(raw)?raw.filter(kodyJournalValid):[];}catch(e){return [];}}
+function kodyJournalEntries(){const merged=new Map();for(const e of [...kodyJournalRead(),...(Array.isArray(p.activityJournal)?p.activityJournal:[])])if(kodyJournalValid(e))merged.set(e.key,{...e,at:Number(e.at)});return [...merged.values()].sort((a,b)=>b.at-a.at).slice(0,1400);}
+function kodyJournalObserved(){const data=[];const stamp=(kind,id,title,at,extra={})=>{if(!Number.isFinite(Number(at))||Number(at)<=1e12||Number(at)>Date.now()+864e5)return;data.push({key:kind+':'+id,kind,id,title,at:Number(at),...extra});};
+ for(const [id,at] of Object.entries(p.completed||{})){const l=LESSONS.find(x=>x.id===id);if(l)stamp('ctfl',id,l.title,at,{goal:kodyDayGoal(dayKey(new Date(Number(at))))});}
+ for(const [id,at] of Object.entries(sdetState().completed||{})){const mod=SDET_BY_ID[id];if(mod)stamp('sdet',id,mod.title,at,{goal:kodyDayGoal(dayKey(new Date(Number(at))))});}
+ for(const [id,at] of Object.entries(kodyState().labs||{})){const lab=KODY_LAB_BY_ID[id];if(lab)stamp('lab',id,lab.title,at);}
+ if(p.daily?.state==='done'&&Number(p.daily.ended)>1e12)stamp('recall',p.daily.ended,'Opening recall — '+Number(p.daily.correct||0)+' correct',p.daily.ended);
+ for(const e of p.examHistory||[])if(Number(e.ended)>1e12)stamp('exam',e.ended,'CTFL mock — '+e.score+'/40',e.ended);
+ return data;
+}
+function kodyJournalCommit(){const existing=kodyJournalEntries();const merged=new Map(existing.map(e=>[e.key,e]));for(const e of kodyJournalObserved())if(!merged.has(e.key))merged.set(e.key,e);
+ const result=[...merged.values()].sort((a,b)=>b.at-a.at).slice(0,1400);
+ p.activityJournal=result;try{localStorage.setItem(KODY_ACTIVITY_KEY,JSON.stringify(result));}catch(e){}return result;
+}
+const kodyOriginalSaveV115=save;
+save=function(){kodyJournalCommit();return kodyOriginalSaveV115();};
+function kodyRecoverableSessions(){return kodyJournalEntries().filter(e=>{
+ if(e.kind==='ctfl')return LESSONS.some(l=>l.id===e.id)&&!p.completed[e.id];
+ if(e.kind==='sdet')return !!SDET_BY_ID[e.id]&&!sdetState().completed[e.id];
+ if(e.kind==='lab')return !!KODY_LAB_BY_ID[e.id]&&!kodyState().labs[e.id];
+ return false;
+});}
+function kodyRestoreRecordedSessions(){const missing=kodyRecoverableSessions();if(!missing.length)return 0;
+ for(const e of missing){if(e.kind==='ctfl')p.completed[e.id]=e.at;else if(e.kind==='sdet')sdetState().completed[e.id]=e.at;else if(e.kind==='lab')kodyState().labs[e.id]=e.at;
+ if((e.kind==='ctfl'||e.kind==='sdet')&&[1,3,5].includes(Number(e.goal))){const date=dayKey(new Date(e.at));kodyState().goalHistory||={};kodyState().goalHistory[date]??=Number(e.goal);}}
+ save();return missing.length;}
+function kodyHistoryUI(){const entries=kodyJournalEntries(),missing=kodyRecoverableSessions(),count=entries.length;
+ const intro=`<section class="kody-history" aria-label="Your study session history"><div class="kody-history-head"><div><h3>Study session history</h3><p>Completed sessions by date, saved separately to help protect your learning streak.</p></div><span class="kody-history-count">${count} recorded</span></div>`;
+ const warning=missing.length?`<div class="kody-history-alert"><b>Recoverable progress found:</b> ${missing.length} recorded completion${missing.length===1?'':'s'} ${missing.length===1?'is':'are'} missing from the main progress data. You can restore only those verified records.</div>`:'';
+ const buttons=`<div class="kody-history-actions"><button class="kody-history-btn" data-action="kodyHistoryToggle">${kodyHistoryExpanded?'Hide history':'View all sessions'}</button><button class="kody-history-btn" data-action="export">Export full progress backup</button>${missing.length?`<button class="kody-history-btn primary" data-action="kodyHistoryRecover">${kodyRecoveryConfirm?'Confirm restoration':'Restore recorded completions'}</button>`:''}</div>`;
+ const rows=kodyHistoryExpanded?`<div class="kody-history-list">${entries.slice(0,240).map(e=>`<div class="kody-history-item"><div><b>${esc(e.title||e.id)}</b><small>${new Date(e.at).toLocaleString(undefined,{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})} · ${kodyRecoverableSessions().some(x=>x.key===e.key)?'Needs restoration':'Recorded'}</small></div><span class="kind">${esc(KODY_ACTIVITY_KIND[e.kind]||e.kind)}</span></div>`).join('')||'<p>No sessions recorded yet. Completed lessons will appear here automatically.</p>'}</div>`:'';
+ return intro+warning+buttons+rows+`<p class="kody-history-note">The journal captures existing dated completions and future sessions. Restoring a genuine lesson completion also restores its original completion date; recall and labs never count as a daily lesson. This backup lives on this device—export a file to protect against clearing site data or device loss.</p></section>`;
+}
+const kodyBeforeHistoryProfile=profile;
+profile=function(){const out=kodyBeforeHistoryProfile();const section=kodyHistoryUI();const anchor='<section class="kody-release-about"';const index=out.indexOf(anchor);return index===-1?out+section:out.slice(0,index)+section+out.slice(index);};
+const kodyBeforeHistoryAct=act;
+act=function(action,arg){
+ if(action==='kodyHistoryToggle'){kodyHistoryExpanded=!kodyHistoryExpanded;kodyRecoveryConfirm=false;play('tap');render();return;}
+ if(action==='kodyHistoryRecover'){if(!kodyRecoveryConfirm){kodyRecoveryConfirm=true;render();return;}const n=kodyRestoreRecordedSessions();kodyRecoveryConfirm=false;kodyHistoryExpanded=true;render();notify(n?`${n} recorded completion${n===1?'':'s'} restored using original dates.`:'No missing completions to restore.');return;}
+ if(action==='doReset'){try{localStorage.removeItem(KODY_ACTIVITY_KEY);}catch(e){}p.activityJournal=[];}
+ return kodyBeforeHistoryAct(action,arg);
+};
+document.addEventListener('change',function(e){if(e.target?.id==='importFile'){try{localStorage.removeItem(KODY_ACTIVITY_KEY);}catch(err){}}},true);
+// Migrate any existing dated completions into the separate journal, without changing XP or streak.
+kodyJournalCommit();
+
 
 kodyOpenDay();
 
