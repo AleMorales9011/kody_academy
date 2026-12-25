@@ -746,6 +746,23 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 .kody-replay-story{display:block;width:100%;margin:12px 0 4px;border:1px solid #bceba3;border-radius:15px;padding:13px 14px;background:#e9ffdd;color:#28751c;font-size:13px;line-height:1.35;font-weight:900;text-align:center;box-shadow:0 4px 0 #d5f0c6;cursor:pointer}
 @media(max-height:650px){.kody-modal-only .kody-history-gate .kody-tale-figure{height:100px;min-height:100px}.kody-modal-only .kody-tale{padding:12px 16px}.kody-modal-only .kody-history-gate .kody-tale h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.kody-modal-only .kody-tale{animation:none}}
+
+/* v1.1.8 — Kody's native-styled widget sync confirmation and recall celebration */
+.kw-sync-shade{position:fixed;inset:0;z-index:5000;background:rgba(13,37,23,.56);backdrop-filter:blur(10px);display:grid;place-items:center;padding:18px;overflow:auto}
+.kw-sync-dialog{width:min(100%,480px);max-height:calc(100dvh - 36px);overflow:auto;text-align:center;background:radial-gradient(circle at 50% 10%,#e3ffc6,#f6fff0 53%,#fff);border:2px solid #cbf7b0;border-radius:32px;padding:20px 20px 28px;box-shadow:0 30px 100px #081e1840;animation:kodyJoyArrive .38s ease both;color:#213622}
+.kw-sync-visual{height:clamp(146px,28dvh,222px);position:relative;display:flex;align-items:center;justify-content:center}
+.kw-sync-visual img{height:100%;max-width:88%;object-fit:contain;filter:drop-shadow(0 12px 16px #39863033)}
+.kw-sync-icon{position:absolute;right:15%;bottom:6%;width:43px;height:43px;display:grid;place-items:center;border-radius:50%;font-size:25px;font-weight:950;color:#11350a;background:#94ed37;box-shadow:0 5px 0 #44b113}
+.kw-sync-kicker{font-size:12px;font-weight:900;letter-spacing:.14em;color:#31951b}
+.kw-sync-dialog h2{font-size:clamp(29px,6vw,39px);line-height:1.1;letter-spacing:-.045em;margin:10px 0;color:#182e24}
+.kw-sync-dialog p{font-size:15px;line-height:1.55;color:#506855;margin:0 auto 16px;max-width:370px}
+.kw-sync-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#e9fbdc;border:1px solid #caeeb4;border-radius:20px;margin:18px 0;padding:14px 4px;gap:2px}
+.kw-sync-stats span{display:flex;flex-direction:column;gap:3px}.kw-sync-stats b{font-size:clamp(18px,4vw,24px);color:#26960c}.kw-sync-stats small{color:#53705a;font-size:11px}
+.kw-sync-done{width:100%;border:0;min-height:58px;border-radius:19px;background:linear-gradient(#a3fa3c,#62db09);box-shadow:0 6px 0 #39ad05;color:#20351e;font-size:19px;font-weight:950;cursor:pointer}
+.kw-recall-finish{z-index:1}.kw-recall-finish .kody-joy-main{padding:16px 0}.kw-recall-finish .kody-joy-score{font-variant-numeric:tabular-nums}
+@media(max-height:680px){.kw-sync-visual{height:125px}.kw-recall-finish .kody-joy-mascot-wrap{height:clamp(160px,29dvh,240px)}.kw-recall-finish .kody-joy-title{font-size:clamp(28px,7vw,44px)!important}}
+@media(prefers-reduced-motion:reduce){.kw-sync-dialog{animation:none}}
+
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="64x64" href="icons/kody-favicon-64.png">
@@ -755,7 +772,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#82df30}
 <meta name="apple-mobile-web-app-title" content="Kody Academy">
 </head><body><div id="root"></div><script>
 /* KODY_RELEASE_BUILD_START - generated from version.json */
-const APP_RELEASE={"version":"1.1.7","releaseDate":"2026-12-24","releaseName":"Android Widgets Companion Sync","notes":[{"title":"Android home-screen widgets","detail":"Profile now offers a one-tap share action to sync dated study activity, streak, daily goal and XP with the native Kody Widgets companion (installed separately)."},{"title":"Private, user-controlled sync","detail":"The widget snapshot uses Android Share; no cloud account required. Tap Sync after studying to refresh widget data."},{"title":"Stable chapter history interstitials","detail":"A dedicated full-screen story prevents invisible overlays from trapping controls and adds replay per chapter."},{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."},{"title":"Desktop home polish","detail":"The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."},{"title":"Skin names and levels","detail":"Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."},{"title":"Joyful milestones preserved","detail":"Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."}]};
+const APP_RELEASE={"version":"1.1.8","releaseDate":"2026-12-24","releaseName":"Silent Widget Sync & Recall Celebration","notes":[{"title":"Android home-screen widgets","detail":"Profile now offers a one-tap share action to sync dated study activity, streak, daily goal and XP with the native Kody Widgets companion (installed separately)."},{"title":"Private, user-controlled sync","detail":"The widget snapshot uses Android Share; no cloud account required. Tap Sync after studying to refresh widget data."},{"title":"Stable chapter history interstitials","detail":"A dedicated full-screen story prevents invisible overlays from trapping controls and adds replay per chapter."},{"title":"Larger current Kody skin card","detail":"Home now displays a large active skin, a personalized mastery description, the next evolution and chapter progress."},{"title":"Restored app startup","detail":"Restored missing curriculum, lesson navigation, and feedback functions so the app launches normally."},{"title":"Complete PWA assets","detail":"Restored icons, skins, manifest, and offline service worker into the release package."},{"title":"Unified finish experiences","detail":"The old mission-complete and daily-goal screens now use the same joyful full-screen visual language as the newer celebration flows."},{"title":"Concepts Connected refresh","detail":"Lesson completion now uses a larger mascot, brighter styling, and clearer earned-progress summaries."},{"title":"Desktop home polish","detail":"The Kody Academy brand area on desktop has more room, so the logo and label no longer clip."},{"title":"Skin names and levels","detail":"Home and wardrobe now show Kody's current mastery skin name and level, making progression easier to follow."},{"title":"Joyful milestones preserved","detail":"Module-complete celebrations, combo celebrations, chapter level-ups, and answer feedback improvements remain in place."}]};
 /* KODY_RELEASE_BUILD_END */
 
 const CHAPTERS=[
@@ -2248,16 +2265,47 @@ function kodyWidgetSnapshot(){
  Object.keys(perDate).forEach(d=>active.add(d));
  return {format:'kody-widgets-v1',xp:Math.max(0,Number(p.xp)||0),today:kodyCountLessons(),goal:kodyGoalTarget(),streak:kodyLessonStreak(),dayCounts:perDate,activeDays:[...active].slice(-400),exportedAt:new Date().toISOString()};
 }
+let kodyWidgetSyncStatus=null;
+function kodyWidgetSyncDialog(){
+ if(!kodyWidgetSyncStatus)return '';
+ const done=kodyWidgetSyncStatus==='shared',snap=kodyWidgetSnapshot();
+ return `<div class="kw-sync-shade" role="presentation"><section class="kw-sync-dialog" role="dialog" aria-modal="true" aria-labelledby="kw-sync-title"><div class="kw-sync-visual"><img src="${kodyJoySkinUrl()}" alt="Kody giving a thumbs up" /><span class="kw-sync-icon">${done?'✓':'↗'}</span></div><span class="kw-sync-kicker">KODY WIDGETS · SYNC</span><h2 id="kw-sync-title">${done?'Sync sent to Android!':'Finish widget sync'}</h2><p>${done?'Your progress was shared with Android. If you selected Kody Widgets, the companion can now refresh your home-screen widgets.':'Choose <b>Kody Widgets</b> from the Android Share menu to update your home-screen widgets.'}</p><div class="kw-sync-stats"><span><b>${snap.xp.toLocaleString()}</b><small>XP</small></span><span><b>${snap.streak}</b><small>Day streak</small></span><span><b>${snap.today}/${snap.goal}</b><small>Today</small></span></div><button class="kw-sync-done" data-action="kodySyncDismiss">Done</button></section></div>`;
+}
 async function kodyShareWidgetSnapshot(){
- const snapshot=JSON.stringify(kodyWidgetSnapshot());
- if(navigator.share){try{await navigator.share({title:'Kody Widgets sync',text:snapshot});return;}catch(e){if(e.name==='AbortError')return;}}
- if(navigator.clipboard?.writeText){try{await navigator.clipboard.writeText(snapshot);notify('Snapshot copied. Open Kody Widgets and import via Android Share.');return;}catch(e){}}
- notify('Sharing is not available here. Use Android Chrome or import a JSON backup in the companion.');
+ if(!navigator.share){notify('Android Share is unavailable. Open Kody in Chrome on Android to sync widgets.');return;}
+ try{
+  await navigator.share({title:'Kody Widgets sync',text:JSON.stringify(kodyWidgetSnapshot())});
+  // Share completion does not prove the companion accepted the data; avoid claiming confirmed delivery.
+  kodyWidgetSyncStatus='shared';render();
+ }catch(e){if(e?.name==='AbortError')return;notify('Widget sync was not sent. Try again from Android Chrome.');}
 }
 const kodyAndroidWidgetsBeforeAct=act;
-act=function(action,arg){if(action==='kodySyncWidgets'){kodyShareWidgetSnapshot();return;}return kodyAndroidWidgetsBeforeAct(action,arg);};
+act=function(action,arg){
+ if(action==='kodySyncWidgets'){kodyShareWidgetSnapshot();return;}
+ if(action==='kodySyncDismiss'){kodyWidgetSyncStatus=null;render();return;}
+ return kodyAndroidWidgetsBeforeAct(action,arg);
+};
 const kodyAndroidWidgetsBeforeProfile=profile;
-profile=function(){const page=kodyAndroidWidgetsBeforeProfile();const widgetCard=`<section class="kody-skin-panel" aria-label="Android home screen widgets"><h3>Android home-screen widgets</h3><p>Sync your actual study calendar, daily lesson goal, streak and XP to the Kody Widgets companion. No server or account required.</p><button class="kody-history-btn primary" data-action="kodySyncWidgets">Sync Android widgets ↗</button><p style="font-size:12px;line-height:1.5;color:#66806b;margin-top:12px">Android: tap Sync, choose <strong>Kody Widgets</strong> in the Share sheet. Sync again after studying to refresh your widgets. Chrome cannot update them silently.</p></section>`;const where='<section class="kody-release-about"';return page.includes(where)?page.replace(where,widgetCard+where):widgetCard+page;};
+profile=function(){const page=kodyAndroidWidgetsBeforeProfile();const widgetCard=`<section class="kody-skin-panel" aria-label="Android home screen widgets"><h3>Android home-screen widgets</h3><p>Your study calendar, goal and streak — right on your phone's home screen.</p><button class="kody-history-btn primary" data-action="kodySyncWidgets">Sync my widgets ↗</button><p style="font-size:12px;line-height:1.5;color:#66806b;margin-top:12px">Choose <strong>Kody Widgets</strong> from Android Share. Your study progress stays safe in Kody.</p></section>`;const where='<section class="kody-release-about"';return page.includes(where)?page.replace(where,widgetCard+where):widgetCard+page;};
+
+// Reuse Kody's current celebration system instead of the deprecated white result card.
+kodyDailyDoneView=function(){
+ const d=p.daily;
+ if(!d?.queue?.length)return kodyHome();
+ const correct=Number(d.correct)||0,total=Number(d.baseCount)||d.queue.length;
+ const allClear=correct>=total;
+ return `<section class="kody-joy-screen kw-recall-finish" role="main" aria-label="Opening recall completed"><div class="kody-joy-main">${kodyJoyFlecks()}${kodyJoyCharacter()}<div class="kody-joy-kicker">OPENING RECALL COMPLETE</div><h1 class="kody-joy-title">${allClear?'You turned mistakes into progress.':'Every attempt builds mastery.'}</h1><div class="kody-joy-score" aria-label="${correct} of ${total} correct">${correct}/${total}</div><p class="kody-joy-copy">${allClear?'Your previously missed concepts are becoming strengths. Well done.':'You strengthened your recall. Keep applying what you have learned.'}</p><div class="kody-joy-affirm">Real learning is understanding why an answer works — not memorising its letter.</div><button class="kody-joy-btn" data-action="kodyBackHome">Continue learning →</button></div></section>`;
+};
+// Render these two screens as exclusive surfaces. No old sidebar, bottom nav or invisible overlay.
+const kwPreviousRender=render;
+render=function(scroll=false){
+ const root=$('root');if(!root)return;
+ if(screen.type==='kodyDailyDone'&&p.daily?.queue?.length&&!onboardingStep&&!kodyWhatsNewPage){
+  root.innerHTML=kodyDailyDoneView();if(scroll)window.scrollTo(0,0);return;
+ }
+ kwPreviousRender(scroll);
+ if(kodyWidgetSyncStatus&&!root.querySelector('.kw-sync-shade'))root.insertAdjacentHTML('beforeend',kodyWidgetSyncDialog());
+};
 
 kodyOpenDay();
 

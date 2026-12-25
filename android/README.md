@@ -1,3 +1,7 @@
+## Widget companion 0.3.0
+
+Share receiver silently imports study snapshots. Manual launch opens a branded status centre. Four compact widgets remain unchanged.
+
 # Kody Widgets companion — v0.1.0
 
 Android Studio project. Open this `android/` folder as a project, not the repository root.

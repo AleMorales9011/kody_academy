@@ -1,8 +1,16 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "releaseDate": "2026-12-24",
-  "releaseName": "Android Widgets Companion Sync",
+  "releaseName": "Silent Widget Sync & Recall Celebration",
   "notes": [
+    {
+      "title": "Invisible widget sync",
+      "detail": "Android receives shared progress without opening its utility UI. Kody shows a branded share-complete confirmation."
+    },
+    {
+      "title": "Full-screen recall celebration",
+      "detail": "The Opening Recall Complete screen now uses the current Kody mascot skin, full-screen reward styling and one continue action."
+    },
     {
       "title": "Android home-screen widgets",
       "detail": "Profile now offers a one-tap share action to sync dated study activity, streak, daily goal and XP with the native Kody Widgets companion (installed separately)."

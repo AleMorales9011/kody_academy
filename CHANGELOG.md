@@ -1,3 +1,12 @@
+## v1.1.8 · 2026-12-24 — Silent widget sync and recall celebration
+
+- Android companion v0.3.0 uses a transparent share receiver; normal sync does not open its dashboard.
+- Companion launcher is a small branded Widget Centre, with no Open Academy button or automatic recall redirect.
+- Kody Profile offers a compact widget sync button and in-app branded confirmation after Android Share completes.
+- Rebuilt Opening Recall Complete as a full-viewport Kody celebration with the active skin.
+- Study records, XP, streak, and recall selection remain unchanged.
+- Note: Android Share completion is not a delivery receipt; confirmation says the snapshot was sent, not that installation was verified.
+
 # Kody Academy — Change Log
 
 ## v1.1.7 — Android Widgets Companion Sync (2026-12-24)
