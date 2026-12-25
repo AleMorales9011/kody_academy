@@ -61,10 +61,7 @@ class MainActivity : Activity() {
 
   card(Color.WHITE) {
    label("How to sync", 17f, Color.rgb(31, 61, 39), true, 10)
-   label("1. Open Kody Academy
-2. Go to Profile
-3. Tap Sync my widgets
-4. Choose Kody Widgets in Android Share", 15f, Color.rgb(76, 98, 82), false, 14)
+   label("1. Open Kody Academy\n2. Go to Profile\n3. Tap Sync my widgets\n4. Choose Kody Widgets in Android Share", 15f, Color.rgb(76, 98, 82), false, 14)
    val button = Button(this@MainActivity).apply {
     text = "Refresh home-screen widgets"
     isAllCaps = false
