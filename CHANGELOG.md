@@ -1,3 +1,9 @@
+## v1.2.0 - 2026-12-25
+- Added coding focus timer with 30-minute and 60-minute presets, countdown controls, progress tracking, and a celebration screen.
+- Added code-box styling for commands and code-like snippets.
+- Fixed false SQL glossary highlights for common words like FROM.
+- Refreshed widget companion design, launcher branding, and motivational widget quotes.
+
 ## v1.1.8 · 2026-12-24 — Silent widget sync and recall celebration
 
 - Android companion v0.3.0 uses a transparent share receiver; normal sync does not open its dashboard.

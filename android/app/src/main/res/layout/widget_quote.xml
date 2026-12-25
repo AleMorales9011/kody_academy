@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/panel" android:orientation="vertical" android:padding="7dp">
   <TextView android:id="@+id/brand" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="KODY • DAILY MOTIVATION" android:textColor="#A1F253" android:textSize="9sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
-  <TextView android:id="@+id/quote" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consistency beats intensity." android:textColor="#F7FFF5" android:textSize="15sp" android:textStyle="bold" android:maxLines="2" android:ellipsize="end" />
+  <TextView android:id="@+id/quote" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Keep showing up. Your future is built in sessions like this." android:textColor="#F7FFF5" android:textSize="15sp" android:textStyle="bold" android:maxLines="2" android:ellipsize="end" />
   <TextView android:id="@+id/foot" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="#A1F253" android:textSize="9sp" android:visibility="gone" />
 </LinearLayout>
