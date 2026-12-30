@@ -11,6 +11,7 @@ import android.net.Uri
 import android.widget.RemoteViews
 import java.text.SimpleDateFormat
 import java.util.Calendar
+import java.util.Date
 import java.util.Locale
 
 open class BaseWidget:AppWidgetProvider(){
@@ -22,18 +23,18 @@ class StreakProvider:BaseWidget()
 class QuoteProvider:BaseWidget()
 object Widgets {
  private val quotes=arrayOf(
-  "Keep going. The skills you want are built in sessions like this.",
-  "A focused half hour today is a gift to your future self.",
-  "Show up, study well, and let consistency do the heavy lifting.",
-  "Small sessions count. Finished sessions change you.",
-  "Stay patient. Strong careers are built one lesson at a time.",
-  "Discipline is quiet, but its results are loud.",
-  "Your progress is real, even when it feels gradual.",
+  "Discipline is the bridge between the life you have and the life you are building.",
+  "One focused hour can change the direction of a year.",
+  "You are not behind. You are building skill with every session.",
+  "Your future self is relying on the work you do today.",
+  "Focus on your next small step. Momentum follows action.",
+  "The difficult chapter is where your confidence begins to grow.",
+  "Consistency is a superpower you can practise daily.",
+  "Your progress is the sum of all the times you showed up.",
   "Study with purpose. Rest without guilt. Return tomorrow.",
-  "One honest session today is better than waiting for perfect motivation.",
-  "You are becoming more capable every time you return to the work.",
-  "Confidence grows after the timer starts, not before.",
-  "Do the session in front of you. Let tomorrow handle itself."
+  "Quiet effort today becomes visible capability tomorrow.",
+  "Learning is an investment in the freedom to choose.",
+  "Mastery starts with the courage to be a beginner."
  )
  private fun openKody(ctx:Context):PendingIntent {
   val i=Intent(Intent.ACTION_VIEW,Uri.parse("https://alemorales9011.github.io/kody_academy/"))
@@ -44,20 +45,9 @@ object Widgets {
   val layout=when(cls){WidgetProvider::class.java->R.layout.widget_calendar;GoalProvider::class.java->R.layout.widget_goal;StreakProvider::class.java->R.layout.widget_streak;else->R.layout.widget_quote}
   val v=RemoteViews(ctx.packageName,layout)
   when(cls){
-   GoalProvider::class.java->{
-    v.setTextViewText(R.id.value,if(s==null)"— / —" else "${s.today} / ${s.goal}")
-    v.setTextViewText(R.id.caption,"LESSONS TODAY")
-    v.setTextViewText(R.id.foot,if(s==null)"Sync from Kody Academy" else "Daily goal progress")
-   }
-   StreakProvider::class.java->{
-    v.setTextViewText(R.id.value,if(s==null)"— days" else "${s.streak} days")
-    v.setTextViewText(R.id.caption,"CURRENT STREAK")
-    v.setTextViewText(R.id.foot,if(s==null)"Open companion to connect" else "Keep your momentum alive")
-   }
-   QuoteProvider::class.java->{
-    val cal=Calendar.getInstance()
-    v.setTextViewText(R.id.quote,quotes[cal.get(Calendar.DAY_OF_YEAR)%quotes.size])
-   }
+   GoalProvider::class.java->{v.setTextViewText(R.id.value,if(s==null)"— / —" else "${s.focusToday} / ${s.focusGoal}");v.setTextViewText(R.id.caption,"Focus minutes") ;v.setTextViewText(R.id.foot,if(s==null)"Sync in Kody Profile" else "Coding minutes")}
+   StreakProvider::class.java->{v.setTextViewText(R.id.value,if(s==null)"— days" else "${s.streak} days");v.setTextViewText(R.id.foot,if(s==null)"Sync from Kody Profile" else "Keep learning")}
+   QuoteProvider::class.java->{val cal=Calendar.getInstance();v.setTextViewText(R.id.quote,quotes[cal.get(Calendar.DAY_OF_YEAR)%quotes.size])}
    WidgetProvider::class.java->{
     val cal=Calendar.getInstance();val month=SimpleDateFormat("MMMM yyyy",Locale.ENGLISH).format(cal.time)
     v.setTextViewText(R.id.month,month)

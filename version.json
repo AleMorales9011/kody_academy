@@ -1,8 +1,64 @@
 {
-  "version": "1.1.8",
-  "releaseDate": "2026-12-24",
-  "releaseName": "Silent Widget Sync & Recall Celebration",
+  "version": "1.1.9",
+  "releaseDate": "2026-12-30",
+  "releaseName": "Focus Studio, Concept Maps & Lab Companion",
   "notes": [
+    {
+      "title": "Focus Studio",
+      "detail": "New 30/60-minute coding timer tab, session history, milestone celebration and time-led daily goal. Existing lesson streak records remain separate."
+    },
+    {
+      "title": "Connected mental map",
+      "detail": "Eight chapter branches connect concepts from foundations to applied decisions, with WHAT, WHY and HOW."
+    },
+    {
+      "title": "Better code presentation",
+      "detail": "Examples and explicit commands use code blocks; HTTP methods and status codes get contextual explanations. No SQL glossary matches for ordinary prose."
+    },
+    {
+      "title": "One-install Android launcher",
+      "detail": "The Android APK provides the Kody launcher and native widgets; the launcher opens the hosted academy using your existing browser profile."
+    },
+    {
+      "title": "Sync after lessons",
+      "detail": "After a newly completed lesson, Kody offers optional Android widget syncing; progress remains local and never uploads automatically."
+    },
+    {
+      "title": "Android widgets v0.4.0",
+      "detail": "Daily focus minutes instead of lessons, Kody mascot icon, smaller calendar, inspirational quotes and a redesigned widget centre."
+    },
+    {
+      "title": "Desktop Chrome lab extension",
+      "detail": "A separate, opt-in browser extension reads a limited local mastery summary and prepares interactive chapter labs in your own ChatGPT project."
+    },
+    {
+      "title": "Music and mascot consistency",
+      "detail": "Music runs on Home only; Profile hero now matches Kody’s current unlocked skin."
+    },
+    {
+      "title": "Focus Studio",
+      "detail": "30/60 minute timestamp-based coding countdown with persistent session history and celebration."
+    },
+    {
+      "title": "Time-led daily goal",
+      "detail": "30 minutes for normal/aggressive; 60 minutes for hardcore. Lessons remain a separate checkpoint."
+    },
+    {
+      "title": "Widget sync after lessons",
+      "detail": "Offer optional Android share after newly completed lessons."
+    },
+    {
+      "title": "Home-only music",
+      "detail": "Pauses outside Home, including focus, recall, lessons and exams."
+    },
+    {
+      "title": "Skin continuity",
+      "detail": "Profile hero reuses active unlocked Kody skin."
+    },
+    {
+      "title": "Concept glossary safeguard",
+      "detail": "SQL syntax terms only recognized in SQL/query/database contexts."
+    },
     {
       "title": "Invisible widget sync",
       "detail": "Android receives shared progress without opening its utility UI. Kody shows a branded share-complete confirmation."

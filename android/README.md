@@ -1,19 +1,13 @@
-## Widget companion 0.3.0
+# Kody Academy Android Widgets v0.4.0
 
-Share receiver silently imports study snapshots. Manual launch opens a branded status centre. Four compact widgets remain unchanged.
+Native Android 26+ widgets, built with GitHub Actions. App icon shares the Kody Academy mascot.
 
-# Kody Widgets companion — v0.1.0
+## Compatibility
 
-Android Studio project. Open this `android/` folder as a project, not the repository root.
+One APK now installs both a Kody Academy launcher and the native Android widgets. Tapping its launcher icon opens the hosted PWA using the existing Android browser profile, preserving the same website storage. No second PWA installation is needed. The web curriculum is still hosted on GitHub Pages and is not embedded inside the APK. A fullscreen Trusted Web Activity shell would be a future enhancement requiring Android Digital Asset Links/signing verification.
 
-The root of this repository is the Kody Academy PWA; this folder contains the independent native Android home-screen companion.
+## Synchronization
 
-### Build APK using GitHub Actions
+Complete a lesson, tap Update widgets or visit Profile → Sync my widgets, choose Kody Widgets in Android Share. The share receiver updates widget data in the background. The manual Widget Centre is a fallback and shows the last saved snapshot.
 
-Go to **Actions → Build Kody Widgets Android APK → Run workflow**. After it succeeds, download `KodyWidgets-v0.1.0-debug-APK` and extract `app-debug.apk`. Install on your Android phone, then add widgets through the home-screen widget picker.
-
-### Study-data sharing
-
-From **Kody Academy → Profile → Sync Android widgets** use the Android share sheet and select Kody Widgets. This is manual synchronization; Chrome storage is not automatically available to native Android apps. The imported snapshot does not change your study progress.
-
-This companion is a source project. It has not been compiled or device-tested in this environment.
+The Focus Minutes widget displays coding time from the PWA (instead of lesson count), and the calendar includes logged focus days.

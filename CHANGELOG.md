@@ -1,8 +1,23 @@
-## v1.2.0 - 2026-12-25
-- Added coding focus timer with 30-minute and 60-minute presets, countdown controls, progress tracking, and a celebration screen.
-- Added code-box styling for commands and code-like snippets.
-- Fixed false SQL glossary highlights for common words like FROM.
-- Refreshed widget companion design, launcher branding, and motivational widget quotes.
+# Kody Academy Changelog
+
+## v1.1.9 — 2026-12-30 — Focus Studio, Concept Maps & Lab Companion
+
+- Added a **Focus Studio** with 30-/60-minute wall-clock countdowns, completion celebration and per-day session log. A session only counts if the timer expires; ending early does not credit minutes. Focus history included in full progress JSON backup.
+- Reframed daily targets: **focus minutes primary (30 or 60)** and **new lessons secondary (1/3/5)**; preserved existing lesson-streak history rather than rewriting it.
+- Added an optional **Update Android widgets** prompt after newly completed lessons, using Android Share. The PWA cannot verify the receiver successfully saved the snapshot.
+- Updated native daily-goal widget to use focus minutes; included focus session days in the study calendar; fixed saved last-sync timestamp; smaller calendar, motivational quote rotation and matching mascot app icon.
+- Added an **Android launcher** to the same companion APK. It launches the hosted PWA on its original origin, so it uses existing browser progress. Not a fully offline embedded native app.
+- Added **desktop Chrome Lab Companion v0.1.0**, a separate unpacked extension: reads only chapter/progress/missed-question summaries on explicit click, copies a tailored lab prompt and opens the user-configured ChatGPT project URL. Requires desktop Chrome; no mobile extension support.
+- Added **Concept Map** in the learning path, with 8 general-to-specific conceptual branches and practical lab targets.
+- Added code formatting for explicit fenced and inline code; syntax boxes for SQL/API examples and expanded WHAT/WHY/HOW for HTTP methods and common status codes. Prevented common English words from being introduced as SQL clauses.
+- Limited background music to the Home page, and matched Profile hero mascot to the active unlocked skin.
+
+### Validation status
+
+- JavaScript syntax and browser simulation: Home, Concept Map, Profile, Focus timer, celebration, back-navigation and mobile widths checked.
+- XML resources and ZIP structure: validated.
+- Android APK: **not compiled here**. Build via GitHub Actions and device-test before uninstalling/replacing a working version.
+- Desktop Chrome extension: static validation; live installation and ChatGPT handoff need a browser test.
 
 ## v1.1.8 · 2026-12-24 — Silent widget sync and recall celebration
 

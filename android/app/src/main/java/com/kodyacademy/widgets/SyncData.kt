@@ -8,9 +8,9 @@ import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
 
-data class Snapshot(val xp:Int,val streak:Int,val today:Int,val goal:Int,val activeDays:Set<String>,val dayCounts:Map<String,Int>,val syncedAt:String){
+data class Snapshot(val xp:Int,val streak:Int,val today:Int,val goal:Int,val activeDays:Set<String>,val dayCounts:Map<String,Int>,val syncedAt:String,val focusToday:Int=0,val focusGoal:Int=30){
  fun json():JSONObject=JSONObject().apply{
-  put("format","kody-widgets-v1");put("xp",xp);put("streak",streak);put("today",today);put("goal",goal);put("syncedAt",syncedAt)
+  put("format","kody-widgets-v1");put("focusToday",focusToday);put("focusGoal",focusGoal);put("xp",xp);put("streak",streak);put("today",today);put("goal",goal);put("syncedAt",syncedAt)
   val days=JSONObject();dayCounts.forEach{(k,v)->days.put(k,v)};put("dayCounts",days)
   val active=org.json.JSONArray();activeDays.forEach{active.put(it)};put("activeDays",active)
  }
@@ -29,7 +29,7 @@ object SyncData {
   for(k in days.keys()){if(k.matches(Regex("\\d{4}-\\d{2}-\\d{2}")))counts[k]=days.optInt(k,0).coerceIn(0,1000)}
   val a=j.optJSONArray("activeDays");val active=mutableSetOf<String>()
   if(a!=null)for(i in 0 until a.length()){val d=a.optString(i);if(d.matches(Regex("\\d{4}-\\d{2}-\\d{2}")))active.add(d)}
-  return Snapshot(j.optInt("xp").coerceIn(0,100000000),j.optInt("streak").coerceIn(0,10000),j.optInt("today").coerceIn(0,100),j.optInt("goal",1).let {if(it==3||it==5)it else 1},active,counts,now())
+  return Snapshot(j.optInt("xp").coerceIn(0,100000000),j.optInt("streak").coerceIn(0,10000),j.optInt("today").coerceIn(0,100),j.optInt("goal",1).let {if(it==3||it==5)it else 1},active,counts,j.optString("syncedAt",now()),j.optInt("focusToday",0).coerceIn(0,10000),j.optInt("focusGoal",30).let{if(it==60)60 else 30})
  }
  fun fromBackup(j:JSONObject):Snapshot {
   val p=if(j.has("progress"))j.getJSONObject("progress") else j
