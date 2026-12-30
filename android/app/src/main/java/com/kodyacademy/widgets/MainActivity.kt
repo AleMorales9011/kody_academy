@@ -33,7 +33,7 @@ class MainActivity : Activity() {
   val col=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;setPadding(dp(22),dp(32),dp(22),dp(28))}
   scroller.addView(col)
   val header=LinearLayout(this).apply{orientation=LinearLayout.HORIZONTAL;gravity=Gravity.CENTER_VERTICAL}
-  header.addView(ImageView(this).apply{setImageResource(R.mipmap.ic_launcher);scaleType=ImageView.ScaleType.FIT_CENTER},LinearLayout.LayoutParams(dp(84),dp(84)))
+  header.addView(ImageView(this).apply{setImageResource(R.mipmap.ic_widgets);scaleType=ImageView.ScaleType.FIT_CENTER},LinearLayout.LayoutParams(dp(84),dp(84)))
   val title=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;setPadding(dp(12),0,0,0)}
   title.addView(label("KODY ACADEMY",12f,true,Color.rgb(44,151,26)))
   title.addView(label("Widget Centre",25f,true))

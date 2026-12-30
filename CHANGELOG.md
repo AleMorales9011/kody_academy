@@ -1,3 +1,11 @@
+## v1.2.0 — Neon Focus and Widget Refresh (2026-12-30)
+
+- Focus Studio redesigned with Kody mascot, neon lime progress ring, focus minute goal, motivational quote, 30/60-minute selector, and session-history control.
+- Main tabs standardized: Home, Focus, Exams, Practice, Profile.
+- Android calendar has circular study days and prev/next month navigation; quote widget has clean two-line study motivation layout.
+- Android Widget Centre gains a separate gear icon and launcher entry, while Academy retains its own icon.
+- Existing study progress, widget sync format and timer history preserved.
+
 # Kody Academy Changelog
 
 ## v1.1.9 — 2026-12-30 — Focus Studio, Concept Maps & Lab Companion
