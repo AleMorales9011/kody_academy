@@ -13,7 +13,7 @@ chapters.forEach(([title],i)=>select.add(new Option(`${i+1}. ${title}`,String(i)
 let context={chapter:null,completed:0,steps:0,weakAreas:[]};
 chrome.storage.local.get(['projectUrl','lastChapter'],data=>{el('project').value=data.projectUrl||'';if(data.lastChapter!=null)select.value=String(data.lastChapter);});
 select.addEventListener('change',()=>chrome.storage.local.set({lastChapter:Number(select.value)}));
-el('project').addEventListener('change',()=>{const url=el('project').value.trim();if(url&&(!url.startsWith('https://chatgpt.com/')&&!url.startsWith('https://chat.openai.com/'))){el('status').textContent='Use a ChatGPT project URL on chatgpt.com.';return;}chrome.storage.local.set({projectUrl:url});});
+el('project').addEventListener('change',()=>{const url=el('project').value.trim();if(url&&(!url.startsWith('https://chatgpt.com/')&&!url.startsWith('https://chat.openai.com/'))){el('status').textContent='Use a ChatGPT project URL on chatgpt.com.';return;}chrome.storage.local.set({projectUrl:url,projectId:projectIdFromUrl(url)});});
 el('readProgress').addEventListener('click',async()=>{
  const [tab]=await chrome.tabs.query({active:true,currentWindow:true});
  if(!tab?.url?.startsWith('https://alemorales9011.github.io/kody_academy/')){el('status').textContent='First open your Kody Academy page in this Chrome window.';return;}
@@ -30,5 +30,24 @@ el('launch').addEventListener('click',async()=>{
  const prompt=`Act as my interactive Kody Academy SDET laboratory instructor. Chapter ${n+1}: ${title}. Practical lab: ${task}\n\nMy Kody Academy track progress: ${context.steps?`${context.completed}/${context.steps} steps`:'not synchronized'}. Known weak areas from previous missed questions: ${context.weakAreas?.length?context.weakAreas.join(' | '):'none provided'}. Prioritize these gaps when relevant to this chapter; do not invent new mistakes.\n\nUse beginner-friendly English. Teach in this order: concept map (general to specific), WHAT it is, WHY it matters, WHEN to choose it, HOW to implement it, a real-world QA example, then one tiny coding task at a time. Require me to type the code and explain what it does. Do not reveal the full solution before I attempt. Use fenced code blocks for code and terminal commands. Spot confusing concepts and assess my reasoning. End with an applied lab checkpoint and five retrieval questions based on mistakes. Never assume a tool or locator exists without checking. Start with the conceptual map and first question.`;
  try{await navigator.clipboard.writeText(prompt);el('status').textContent='Lab prompt copied. Paste it into the ChatGPT window.';}catch(e){el('status').textContent='Clipboard blocked. Copy permission may be required.';return;}
  const url=el('project').value.trim();const safe=/^https:\/\/(chatgpt\.com|chat\.openai\.com)\//.test(url)?url:'https://chatgpt.com/';
- chrome.storage.local.set({projectUrl:url,lastChapter:n});chrome.tabs.create({url:safe});
+ chrome.storage.local.set({projectUrl:url,projectId:projectIdFromUrl(url),lastChapter:n});chrome.tabs.create({url:safe});
 });
+
+// Toggle the decorative ChatGPT project HUD without touching conversation data.
+chrome.storage.local.get(["enabled"],v=>{el("hudEnabled").checked=v.enabled!==false;});
+el("hudEnabled").addEventListener("change",()=>chrome.storage.local.set({enabled:el("hudEnabled").checked}));
+
+// Bind the HUD to the project ID, rather than the landing page's exact URL.
+el('useCurrentProject').addEventListener('click',async()=>{
+ const [tab]=await chrome.tabs.query({active:true,currentWindow:true});
+ const match=tab?.url?.match(/^https:\/\/(?:chatgpt\.com|chat\.openai\.com)\/g\/(g-p-[a-f0-9]{32})(?:-[^\/]*)?(?:\/|$)/i);
+ if(!match){el('status').textContent='Open your Kody ChatGPT Project or a chat inside it first.';return;}
+ const origin=new URL(tab.url).origin;
+ const url=origin+'/g/'+match[1]+'/project';
+ el('project').value=url;
+ await chrome.storage.local.set({projectUrl:url,projectId:match[1].toLowerCase(),enabled:true});
+ el('enabled').checked=true;
+ el('status').textContent='Kody Project linked. Refresh ChatGPT to display the HUD.';
+});
+
+function projectIdFromUrl(url){try{const u=new URL(url);return u.hostname==='chatgpt.com'?u.pathname.match(/^\/g\/(g-p-[a-f0-9]{32})(?:-[^/]*)?(?:\/|$)/i)?.[1].toLowerCase()||null:null;}catch{return null;}}
