@@ -1,3 +1,7 @@
+# Kody Academy v1.2.6
+
+Expanded questions and deeper technical lessons. See CHANGELOG.md.
+
 # Kody Academy v1.1.9 · One-repository release
 
 **One repository hosts three modules:** root PWA, `android/` native widget + launcher APK, and `extension/` desktop Chrome hands-on lab companion.

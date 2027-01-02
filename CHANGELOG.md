@@ -1,3 +1,47 @@
+## v1.2.6 — Lesson UI Restoration and Content Audit (2027-01-01)
+- Removed visual mental-model panel and Home link; chapters remain accessible.
+- Removed the Keep improving card from Exams.
+- Removed large REVISIT labels from completed step cards.
+- Fixed completed-lesson question and answer layouts, action buttons and feedback styles.
+- Added 15 applied OOP questions for weaker parts of the learning bank (359 total SDET questions).
+- Kept completion history, focus-minute streaks and exams unchanged.
+
+# Kody Academy v1.2.5 — Expanded Knowledge Bank and Technical Deep Dives
+
+- +54 original CTFL questions (81 → 135), including applied reasoning, boundary/decision/state/risk scenarios.
+- +32 SDET practice questions (312 → 344), across automation, HTTP, SQL, Java and security.
+- 43 command-level guides with WHAT/WHY/WHEN/HOW/VERIFY and formatted code.
+- Expanded applied reasoning in all 27 core CTFL lessons, including completed-lesson replay.
+- Old IDs, app progress, daily Focus goals, streaks, exams, widgets, and Chrome companion kept compatible.
+
+## v1.2.4 — Full exams and completed-lesson replay
+
+- Removed the separate 10-question diagnostic test.
+- Full-length CTFL and SDET tests rotate questions and answer positions from the available banks, subject to bank limits.
+- Completed CTFL, SDET and field-lab steps can be replayed, including knowledge-check questions. Replay leaves progression, original completion timestamps and XP unchanged.
+- Retained Focus Studio, progress storage, offline assets, and companions.
+
+## v1.2.3 — Unified Exams and fresh practice tests (2027-01-01)
+- Remove redundant Repeatable Knowledge Check card from Exams.
+- Add a single Start 10-question test action inside the main Exams hero.
+- Select a different set of CTFL questions on each attempt where possible, with order variation otherwise.
+- Preserve locked final mock exams, missed-answer tracking, and existing learning data.
+
+## v1.2.2 — Time-led study goals (2027-01-01)
+
+- Focus is the single daily goal and streak dashboard.
+- Choose daily target and countdown duration in increments of 15 minutes (15–240).
+- Multiple completed sessions contribute to the same day; stopped sessions earn no time.
+- Time-based streaks replace lesson-count streaks; saved lesson progress is retained.
+- Remove redundant Home goal and Profile goal planner/session journal screens.
+- Keep private saved completion metadata and exported progress backups to avoid data loss.
+
+## v1.2.1 — 2027-01-01
+- Separate Kody Widgets launcher from Kody PWA; one launcher icon in widget APK.
+- Four tabs: Home, Focus, Exams, Profile.
+- Repeatable CTFL diagnostic question mixes in Exams, with recorded weak areas; final mock still gated.
+- Light-theme Focus Studio with an actual remaining-time circular progress indicator.
+
 ## v1.2.0 — Neon Focus and Widget Refresh (2026-12-30)
 
 - Focus Studio redesigned with Kody mascot, neon lime progress ring, focus minute goal, motivational quote, 30/60-minute selector, and session-history control.

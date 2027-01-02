@@ -1,55 +1,123 @@
 {
-  "version": "1.2.0",
-  "releaseDate": "2026-12-30",
-  "releaseName": "Neon Focus and Kody Widgets Refresh",
+  "version": "1.2.6",
+  "releaseDate": "2027-01-01",
+  "releaseName": "Lesson Navigation and Quality Audit",
   "notes": [
     {
-      "title": "New focus design",
-      "detail": "High-contrast neon Kody timer with 30- or 60-minute session selector and time-led goal."
+      "title": "Remove obsolete visual panels",
+      "detail": "Removes the mental-model tree and the Keep improving after finishing the path card."
     },
     {
-      "title": "Five navigation tabs",
-      "detail": "Home, Focus, Exams, Practice and Profile."
+      "title": "Completed lessons open normally",
+      "detail": "Completed lessons use simple lesson review and question controls; no REVISIT badges or special promotional workflow."
     },
     {
-      "title": "Android home-screen widgets",
-      "detail": "Study calendar and motivational quote layouts follow compact reference format, with month navigation."
+      "title": "Question layouts repaired",
+      "detail": "Responsive, accessible full-width answer options with selected/correct/wrong states and contextual explanation feedback."
     },
     {
-      "title": "Independent Widget Centre icon",
-      "detail": "Kody Widgets uses a gear icon distinct from Kody Academy."
+      "title": "OOP bank enhanced",
+      "detail": "15 new implementation-oriented questions strengthen the OOP modules with minimal coverage; SDET bank grows to 359."
     },
     {
-      "title": "Focus Studio",
-      "detail": "New 30/60-minute coding timer tab, session history, milestone celebration and time-led daily goal. Existing lesson streak records remain separate."
+      "title": "Existing saved data preserved",
+      "detail": "Original lesson completions, XP, Focus minutes, time-earned streaks, settings, assessments and backups are not cleared."
     },
     {
-      "title": "Connected mental map",
-      "detail": "Eight chapter branches connect concepts from foundations to applied decisions, with WHAT, WHY and HOW."
+      "title": "Remove obsolete visual panels",
+      "detail": "Removes the mental-model tree and the Keep improving after finishing the path card."
     },
     {
-      "title": "Better code presentation",
-      "detail": "Examples and explicit commands use code blocks; HTTP methods and status codes get contextual explanations. No SQL glossary matches for ordinary prose."
+      "title": "Completed lessons open normally",
+      "detail": "Completed lessons use simple lesson review and question controls; no REVISIT badges or special promotional workflow."
     },
     {
-      "title": "One-install Android launcher",
-      "detail": "The Android APK provides the Kody launcher and native widgets; the launcher opens the hosted academy using your existing browser profile."
+      "title": "Question layouts repaired",
+      "detail": "Responsive, accessible full-width answer options with selected/correct/wrong states and contextual explanation feedback."
     },
     {
-      "title": "Sync after lessons",
-      "detail": "After a newly completed lesson, Kody offers optional Android widget syncing; progress remains local and never uploads automatically."
+      "title": "OOP bank enhanced",
+      "detail": "15 new implementation-oriented questions strengthen the OOP modules with minimal coverage; SDET bank grows to 359."
     },
     {
-      "title": "Android widgets v0.4.0",
-      "detail": "Daily focus minutes instead of lessons, Kody mascot icon, smaller calendar, inspirational quotes and a redesigned widget centre."
+      "title": "Existing saved data preserved",
+      "detail": "Original lesson completions, XP, Focus minutes, time-earned streaks, settings, assessments and backups are not cleared."
     },
     {
-      "title": "Desktop Chrome lab extension",
-      "detail": "A separate, opt-in browser extension reads a limited local mastery summary and prepares interactive chapter labs in your own ChatGPT project."
+      "title": "Remove obsolete visual panels",
+      "detail": "Removes the mental-model tree and the Keep improving after finishing the path card."
     },
     {
-      "title": "Music and mascot consistency",
-      "detail": "Music runs on Home only; Profile hero now matches Kody\u2019s current unlocked skin."
+      "title": "Completed lessons open normally",
+      "detail": "Completed lessons use simple lesson review and question controls; no REVISIT badges or special promotional workflow."
+    },
+    {
+      "title": "Question layouts repaired",
+      "detail": "Responsive, accessible full-width answer options with selected/correct/wrong states and contextual explanation feedback."
+    },
+    {
+      "title": "OOP bank enhanced",
+      "detail": "15 new implementation-oriented questions strengthen the OOP modules with minimal coverage; SDET bank grows to 359."
+    },
+    {
+      "title": "Existing saved data preserved",
+      "detail": "Original lesson completions, XP, Focus minutes, time-earned streaks, settings, assessments and backups are not cleared."
+    },
+    {
+      "title": "Remove obsolete visual panels",
+      "detail": "Removes the mental-model tree and the Keep improving after finishing the path card."
+    },
+    {
+      "title": "Completed lessons open normally",
+      "detail": "Completed lessons use simple lesson review and question controls; no REVISIT badges or special promotional workflow."
+    },
+    {
+      "title": "Question layouts repaired",
+      "detail": "Responsive, accessible full-width answer options with selected/correct/wrong states and contextual explanation feedback."
+    },
+    {
+      "title": "OOP bank enhanced",
+      "detail": "15 new implementation-oriented questions strengthen the OOP modules with minimal coverage; SDET bank grows to 359."
+    },
+    {
+      "title": "Existing saved data preserved",
+      "detail": "Original lesson completions, XP, Focus minutes, time-earned streaks, settings, assessments and backups are not cleared."
+    },
+    {
+      "title": "Expanded CTFL question bank",
+      "detail": "Added 54 original scenario-driven CTFL questions across every syllabus chapter, preserving all previous question IDs and the 40-question exam blueprint."
+    },
+    {
+      "title": "Expanded SDET practice",
+      "detail": "Added 32 new applied questions across HTTP, status codes, API tests, automation, SQL, Java and security. Existing modules and saved answers remain intact."
+    },
+    {
+      "title": "Technical command deep dives",
+      "detail": "Added 43 detailed command/code guides explaining WHAT, WHY, WHEN, HOW and HOW TO VERIFY with copy-friendly, scrollable code blocks."
+    },
+    {
+      "title": "Concept-to-decision explanations",
+      "detail": "Every core CTFL lesson now includes an application and reasoning section, also visible in completed-lesson replay."
+    },
+    {
+      "title": "Original progress preserved",
+      "detail": "Existing curriculum completion, XP, Focus minutes, time-based streaks, exam history and widget synchronization storage are unchanged."
+    },
+    {
+      "title": "Full-length exams only",
+      "detail": "Removed the separate 10-question diagnostic. Full CTFL and SDET mock exams remain gated by completing the learning track."
+    },
+    {
+      "title": "New attempt variation",
+      "detail": "CTFL and SDET mock attempts shuffle questions and answer choices and favor questions not selected in recent attempts where the finite question bank allows."
+    },
+    {
+      "title": "Lifetime replay of completed steps",
+      "detail": "Completed CTFL lessons, SDET modules and applied labs reopen their concepts and knowledge questions; no duplicate XP, no changes to original completion dates or unlocks."
+    },
+    {
+      "title": "No progress migration required",
+      "detail": "Preserves local learning records, Focus goals, streaks, and companion modules."
     }
   ]
 }

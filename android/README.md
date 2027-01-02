@@ -1,3 +1,6 @@
+## Kody Widgets v0.5.1
+Only the Kody Widgets launcher icon is shown. Kody Academy itself is the separately installable Chrome PWA; the companion retains background widget sync and refresh.
+
 # Kody Academy Android Widgets v0.4.0
 
 Native Android 26+ widgets, built with GitHub Actions. App icon shares the Kody Academy mascot.

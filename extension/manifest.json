@@ -1,48 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Kody Academy \u00b7 Jarvis V7 HUD & Labs",
-  "version": "0.4.0",
-  "description": "Kody's project-scoped Jarvis V7 side rails; preserves native ChatGPT and guided lab prompt handoff.",
-  "permissions": [
-    "storage",
-    "activeTab",
-    "scripting",
-    "clipboardWrite"
-  ],
-  "host_permissions": [
-    "https://alemorales9011.github.io/kody_academy/*"
-  ],
-  "background": {
-    "service_worker": "worker.js"
-  },
-  "action": {
-    "default_title": "Kody Academy Lab Companion",
-    "default_popup": "popup.html"
-  },
-  "icons": {
-    "128": "icon.png"
-  },
-  "content_scripts": [
-    {
-      "matches": [
-        "https://chatgpt.com/*"
-      ],
-      "js": [
-        "core.js",
-        "activity.js",
-        "hud.js"
-      ],
-      "run_at": "document_idle"
-    }
-  ],
-  "web_accessible_resources": [
-    {
-      "resources": [
-        "icon.png"
-      ],
-      "matches": [
-        "https://chatgpt.com/*"
-      ]
-    }
-  ]
+  "name": "Kody Academy · Lab Companion",
+  "version": "0.1.0",
+  "description": "Turns your Kody learning progress into guided hands-on labs in your own ChatGPT project.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "host_permissions": ["https://alemorales9011.github.io/kody_academy/*"],
+  "action": {"default_title": "Kody Lab Companion", "default_popup": "popup.html"},
+  "icons": {"128": "icon.png"}
 }
