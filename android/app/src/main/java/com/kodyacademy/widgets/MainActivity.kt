@@ -29,7 +29,7 @@ class MainActivity : Activity() {
  override fun onCreate(savedInstanceState:Bundle?){super.onCreate(savedInstanceState)
   window.statusBarColor=Color.rgb(246,255,242);window.navigationBarColor=Color.rgb(246,255,242)
   window.decorView.systemUiVisibility=android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR or android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
-  val scroller=ScrollView(this).apply{setBackgroundColor(Color.rgb(246,255,242));fillViewport=true}
+  val scroller=ScrollView(this).apply{setBackgroundColor(Color.rgb(246,255,242));setFillViewport(true)}
   val col=LinearLayout(this).apply{orientation=LinearLayout.VERTICAL;setPadding(dp(22),dp(32),dp(22),dp(28))}
   scroller.addView(col)
   val header=LinearLayout(this).apply{orientation=LinearLayout.HORIZONTAL;gravity=Gravity.CENTER_VERTICAL}
